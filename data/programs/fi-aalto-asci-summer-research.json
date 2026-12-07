@@ -67,7 +67,7 @@
       "level": "info"
     },
     {
-      "description": "薪资 €2,000/月为现行口径（2025 届官方宣传为 €1,800 起）；2027 届最终数字以 Aalto 当届 FAQ 为准。",
+      "description": "薪资 €2,000/月为二级来源转述口径（2025 届官方宣传为 €1,800 起）；aalto.fi 现行 FAQ 未载薪资数字（2026-12-07 直读），2027 届最终数字以 Aalto 当届正式公布为准。",
       "level": "info"
     }
   ],
@@ -107,6 +107,15 @@
       "publisher": "The University of Hong Kong",
       "type": "secondary",
       "url": "https://intlaffairs.hku.hk/news/aalto-university-science-institute-international-summer-research-programme-2027",
+      "verified_by": "eddieye1004"
+    },
+    {
+      "claim": "直读核实（2026-12-07）：现行 FAQ 全文未载任何具体薪资数字；仅 Other 条目称入选者以全职研究人员（full-time researcher）身份领取常规薪资（regular salary），旅费奖金与薪资须抵达芬兰并办完手续后才支付。项目主页、How to Apply 页、2026 届岗位页同样未载薪资数字",
+      "last_verified": "2026-12-07",
+      "name": "AScI International Summer Research Programme FAQ — Aalto 大学官网（页首 Updated 27.12.2025）",
+      "publisher": "Aalto University",
+      "type": "primary",
+      "url": "https://www.aalto.fi/en/aalto-university-science-institute-asci/faq",
       "verified_by": "eddieye1004"
     }
   ],
@@ -171,6 +180,6 @@
   },
   "verified_by": "eddieye1004",
   "work_conditions": {
-    "note": "项目期 12 周（6–8 月，Otaniemi 校区）。带薪研究助理雇佣：本科最低月薪 €2,000（硕士/博士更高，按学习年限）；旅费奖金 €400（欧洲内）/€800（欧洲外）；含 1 周带薪假期。薪资数字为 Aalto 官方 FAQ 口径，经多伦多大学、香港大学等官方渠道转述一致；本轮未直读到 aalto.fi FAQ 页，下轮保鲜轮检复核。"
+    "note": "项目期 12 周（6–8 月，Otaniemi 校区）。带薪研究助理雇佣：本科最低月薪 €2,000（硕士/博士更高，按学习年限）；旅费奖金 €400（欧洲内）/€800（欧洲外）；含 1 周带薪假期。薪资 €2,000 数字为多伦多大学、香港大学官方渠道转述 Aalto 当届通知的口径；2026-12-07 直读 aalto.fi 现行 FAQ 页（页首 Updated 27.12.2025、页脚 Updated 3.12.2026）及项目主页、How to Apply 页、2026 届岗位页，四页均未载具体薪资数字——现行 FAQ 仅称入选者以全职研究人员身份领取常规薪资（regular salary）。故该数字标注为「官网未载、二级来源待复核」，以 Aalto 当届正式公布为准。"
   }
 }
