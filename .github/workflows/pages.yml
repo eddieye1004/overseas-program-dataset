@@ -1,12 +1,14 @@
 name: Deploy web
 
-# 只发布 web 这一层：数据仓库本体（validate.yml）继续独立跑，两者互不阻塞。
+# 发布 web 这一层（工具站 site/ 作为静态子目录随同一产物带上）：
+# 数据仓库本体（validate.yml）继续独立跑，两者互不阻塞。
 on:
   push:
     branches: [main]
     paths:
       - 'web/**'
       - 'data/programs/**'
+      - 'site/**'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
@@ -62,6 +64,14 @@ jobs:
 
       - name: Build
         run: pnpm exec vite build
+
+      # 工具站 v1（site/）是纯静态产物：拷进 web/dist/site，随同一份
+      # Pages 产物发布到 /site/；web 应用本身与根路径不受影响。
+      - name: Copy tool site into dist
+        working-directory: ${{ github.workspace }}
+        run: |
+          mkdir -p web/dist/site
+          cp -r site/. web/dist/site/
 
       - uses: actions/configure-pages@v6
         with:
