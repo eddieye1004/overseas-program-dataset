@@ -4,18 +4,15 @@
 // 运行：node scripts/smoke-test.mjs
 import { readFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
-import { fileURLToPath, pathToFileURL } from 'node:url';
+import { fileURLToPath } from 'node:url';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const WEB = resolve(__dirname, '..');
 
-// esbuild 在 pnpm 里不是直接依赖（只是 vite 的传递依赖），从 .pnpm 目录按真实路径加载，
-// 这样脚本不用额外安装任何东西。
-const esbuildEntry = join(
-  WEB,
-  'node_modules/.pnpm/esbuild@0.21.5/node_modules/esbuild/lib/main.js',
-);
-const { build } = await import(pathToFileURL(esbuildEntry).href);
+// esbuild 是本项目的直接 devDependency（见 package.json），按包名加载。
+// 不要写死 node_modules/.pnpm 里的版本号路径：vite 升级会带动 esbuild 版本，
+// 写死的旧版本目录在 CI 里不存在，Unit checks 会直接 ERR_MODULE_NOT_FOUND。
+const { build } = await import('esbuild');
 
 // 把纯逻辑模块打包成可直接 import 的 ESM（不碰 React）
 const outfile = join(WEB, '.tmp-smoke.mjs');
