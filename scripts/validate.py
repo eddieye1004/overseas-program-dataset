@@ -238,6 +238,24 @@ OFFICIAL_GOV_FRAGMENTS = (
 OFFICIAL_ORG_FRAGMENTS = (
     "iaeste.org", "iaeste.at", "iaeste.de",
     "aiesec.org",
+    # 2026-12-07 新增 6 条（随首批高校/机构主办科研项目入库）：以下域名均为
+    # 项目本体自己的官网——该项目的资格、窗口、资助只在本体官网公布，不存在
+    # 政府或第三方一手来源。与 A 级白名单的点名逻辑同理：不收进 B 级，这类
+    # 项目的字段就只能永久无 A/B 支撑。逐个核对如下：
+    # mitacs.ca —— Mitacs 本体官网，Globalink 是其自有旗舰项目。
+    "mitacs.ca",
+    # caltech.edu —— SURF 由 Caltech 的 Student-Faculty Programs 办公室主办，
+    # sfp.caltech.edu 是项目本体站点。
+    "caltech.edu",
+    # ista.ac.at —— ISTA 本体官网，Scientific Internship 是其自有项目
+    #（页面位于 phd.pages.ista.ac.at 子域）。
+    "ista.ac.at",
+    # aalto.fi —— AScI 暑期科研由阿尔托大学 AScI 主办，aalto.fi 是学校本体官网。
+    "aalto.fi",
+    # vbc.ac.at —— 维也纳生物中心暑期学校本体站点（training.vbc.ac.at）。
+    "vbc.ac.at",
+    # hku.hk —— 港大暑期研究计划由港大研究生院主办（gradsch.hku.hk）。
+    "hku.hk",
 )
 
 # C 级里可核验但非政府的那一类：高校官网。分出来不是为了提级，而是为了让

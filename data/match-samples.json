@@ -48,6 +48,98 @@
   }
  },
  "verdicts": {
+  "at-ista-scientific-internship": {
+   "A": {
+    "state": "can",
+    "dims": [
+     {
+      "dim": "passport",
+      "kind": "pass",
+      "code": "passport_ok"
+     },
+     {
+      "dim": "age",
+      "kind": "na",
+      "code": "age_none"
+     },
+     {
+      "dim": "education",
+      "kind": "pass",
+      "code": "edu_ok"
+     },
+     {
+      "dim": "language",
+      "kind": "na",
+      "code": "lang_none"
+     },
+     {
+      "dim": "funds",
+      "kind": "na",
+      "code": "funds_none"
+     }
+    ]
+   },
+   "B": {
+    "state": "can",
+    "dims": [
+     {
+      "dim": "passport",
+      "kind": "pass",
+      "code": "passport_ok"
+     },
+     {
+      "dim": "age",
+      "kind": "na",
+      "code": "age_none"
+     },
+     {
+      "dim": "education",
+      "kind": "pass",
+      "code": "edu_ok"
+     },
+     {
+      "dim": "language",
+      "kind": "na",
+      "code": "lang_none"
+     },
+     {
+      "dim": "funds",
+      "kind": "na",
+      "code": "funds_none"
+     }
+    ]
+   },
+   "C": {
+    "state": "can",
+    "dims": [
+     {
+      "dim": "passport",
+      "kind": "pass",
+      "code": "passport_ok"
+     },
+     {
+      "dim": "age",
+      "kind": "na",
+      "code": "age_none"
+     },
+     {
+      "dim": "education",
+      "kind": "pass",
+      "code": "edu_ok"
+     },
+     {
+      "dim": "language",
+      "kind": "na",
+      "code": "lang_none"
+     },
+     {
+      "dim": "funds",
+      "kind": "na",
+      "code": "funds_none"
+     }
+    ]
+   }
+  },
   "at-rwr-card-vhq": {
    "A": {
     "state": "cannot",
@@ -136,6 +228,113 @@
       "dim": "funds",
       "kind": "na",
       "code": "funds_by_design"
+     }
+    ]
+   }
+  },
+  "at-vbc-summer-school": {
+   "A": {
+    "state": "unknown",
+    "dims": [
+     {
+      "dim": "passport",
+      "kind": "pass",
+      "code": "passport_ok"
+     },
+     {
+      "dim": "age",
+      "kind": "na",
+      "code": "age_none"
+     },
+     {
+      "dim": "education",
+      "kind": "silent",
+      "code": "edu_years_unknown"
+     },
+     {
+      "dim": "language",
+      "kind": "na",
+      "code": "lang_none"
+     },
+     {
+      "dim": "funds",
+      "kind": "na",
+      "code": "funds_none"
+     },
+     {
+      "dim": "precondition",
+      "kind": "pass",
+      "code": "pre_enrolled_ok"
+     }
+    ]
+   },
+   "B": {
+    "state": "cannot",
+    "dims": [
+     {
+      "dim": "passport",
+      "kind": "pass",
+      "code": "passport_ok"
+     },
+     {
+      "dim": "age",
+      "kind": "na",
+      "code": "age_none"
+     },
+     {
+      "dim": "education",
+      "kind": "fail",
+      "code": "edu_not_enrolled"
+     },
+     {
+      "dim": "language",
+      "kind": "na",
+      "code": "lang_none"
+     },
+     {
+      "dim": "funds",
+      "kind": "na",
+      "code": "funds_none"
+     },
+     {
+      "dim": "precondition",
+      "kind": "fail",
+      "code": "pre_not_enrolled"
+     }
+    ]
+   },
+   "C": {
+    "state": "cannot",
+    "dims": [
+     {
+      "dim": "passport",
+      "kind": "silent",
+      "code": "passport_missing"
+     },
+     {
+      "dim": "age",
+      "kind": "na",
+      "code": "age_none"
+     },
+     {
+      "dim": "education",
+      "kind": "fail",
+      "code": "edu_not_enrolled"
+     },
+     {
+      "dim": "language",
+      "kind": "na",
+      "code": "lang_none"
+     },
+     {
+      "dim": "funds",
+      "kind": "na",
+      "code": "funds_none"
+     },
+     {
+      "dim": "precondition",
+      "kind": "fail",
+      "code": "pre_not_enrolled"
      }
     ]
    }
@@ -716,6 +915,128 @@
       "dim": "funds",
       "kind": "pass",
       "code": "funds_ok"
+     }
+    ]
+   }
+  },
+  "ca-mitacs-globalink-research-internship": {
+   "A": {
+    "state": "unknown",
+    "dims": [
+     {
+      "dim": "passport",
+      "kind": "pass",
+      "code": "passport_ok"
+     },
+     {
+      "dim": "age",
+      "kind": "pass",
+      "code": "age_ok"
+     },
+     {
+      "dim": "education",
+      "kind": "pass",
+      "code": "edu_ok"
+     },
+     {
+      "dim": "language",
+      "kind": "silent",
+      "code": "lang_no_score"
+     },
+     {
+      "dim": "funds",
+      "kind": "na",
+      "code": "funds_none"
+     },
+     {
+      "dim": "precondition",
+      "kind": "pass",
+      "code": "pre_participation_none"
+     },
+     {
+      "dim": "precondition",
+      "kind": "pass",
+      "code": "pre_enrolled_ok"
+     }
+    ]
+   },
+   "B": {
+    "state": "cannot",
+    "dims": [
+     {
+      "dim": "passport",
+      "kind": "pass",
+      "code": "passport_ok"
+     },
+     {
+      "dim": "age",
+      "kind": "pass",
+      "code": "age_ok"
+     },
+     {
+      "dim": "education",
+      "kind": "fail",
+      "code": "edu_not_enrolled"
+     },
+     {
+      "dim": "language",
+      "kind": "gap",
+      "code": "lang_missing"
+     },
+     {
+      "dim": "funds",
+      "kind": "na",
+      "code": "funds_none"
+     },
+     {
+      "dim": "precondition",
+      "kind": "pass",
+      "code": "pre_participation_none"
+     },
+     {
+      "dim": "precondition",
+      "kind": "fail",
+      "code": "pre_not_enrolled"
+     }
+    ]
+   },
+   "C": {
+    "state": "cannot",
+    "dims": [
+     {
+      "dim": "passport",
+      "kind": "silent",
+      "code": "passport_missing"
+     },
+     {
+      "dim": "age",
+      "kind": "pass",
+      "code": "age_ok"
+     },
+     {
+      "dim": "education",
+      "kind": "fail",
+      "code": "edu_not_enrolled"
+     },
+     {
+      "dim": "language",
+      "kind": "silent",
+      "code": "lang_no_score"
+     },
+     {
+      "dim": "funds",
+      "kind": "na",
+      "code": "funds_none"
+     },
+     {
+      "dim": "precondition",
+      "kind": "pass",
+      "code": "pre_participation_none"
+     },
+     {
+      "dim": "precondition",
+      "kind": "fail",
+      "code": "pre_not_enrolled"
      }
     ]
    }
@@ -1362,6 +1683,98 @@
     ]
    }
   },
+  "fi-aalto-asci-summer-research": {
+   "A": {
+    "state": "unknown",
+    "dims": [
+     {
+      "dim": "passport",
+      "kind": "pass",
+      "code": "passport_ok"
+     },
+     {
+      "dim": "age",
+      "kind": "na",
+      "code": "age_none"
+     },
+     {
+      "dim": "education",
+      "kind": "silent",
+      "code": "edu_years_unknown"
+     },
+     {
+      "dim": "language",
+      "kind": "silent",
+      "code": "lang_no_score"
+     },
+     {
+      "dim": "funds",
+      "kind": "na",
+      "code": "funds_none"
+     }
+    ]
+   },
+   "B": {
+    "state": "cannot",
+    "dims": [
+     {
+      "dim": "passport",
+      "kind": "pass",
+      "code": "passport_ok"
+     },
+     {
+      "dim": "age",
+      "kind": "na",
+      "code": "age_none"
+     },
+     {
+      "dim": "education",
+      "kind": "fail",
+      "code": "edu_not_enrolled"
+     },
+     {
+      "dim": "language",
+      "kind": "gap",
+      "code": "lang_missing"
+     },
+     {
+      "dim": "funds",
+      "kind": "na",
+      "code": "funds_none"
+     }
+    ]
+   },
+   "C": {
+    "state": "cannot",
+    "dims": [
+     {
+      "dim": "passport",
+      "kind": "silent",
+      "code": "passport_missing"
+     },
+     {
+      "dim": "age",
+      "kind": "na",
+      "code": "age_none"
+     },
+     {
+      "dim": "education",
+      "kind": "fail",
+      "code": "edu_not_enrolled"
+     },
+     {
+      "dim": "language",
+      "kind": "silent",
+      "code": "lang_no_score"
+     },
+     {
+      "dim": "funds",
+      "kind": "na",
+      "code": "funds_none"
+     }
+    ]
+   }
+  },
   "fi-look-for-work": {
    "A": {
     "state": "cannot",
@@ -1766,6 +2179,113 @@
       "dim": "language",
       "kind": "na",
       "code": "lang_by_design"
+     },
+     {
+      "dim": "funds",
+      "kind": "na",
+      "code": "funds_none"
+     },
+     {
+      "dim": "precondition",
+      "kind": "fail",
+      "code": "pre_not_enrolled"
+     }
+    ]
+   }
+  },
+  "hk-hku-summer-research-programme": {
+   "A": {
+    "state": "unknown",
+    "dims": [
+     {
+      "dim": "passport",
+      "kind": "pass",
+      "code": "passport_ok"
+     },
+     {
+      "dim": "age",
+      "kind": "na",
+      "code": "age_none"
+     },
+     {
+      "dim": "education",
+      "kind": "pass",
+      "code": "edu_ok"
+     },
+     {
+      "dim": "language",
+      "kind": "silent",
+      "code": "lang_no_score"
+     },
+     {
+      "dim": "funds",
+      "kind": "na",
+      "code": "funds_none"
+     },
+     {
+      "dim": "precondition",
+      "kind": "pass",
+      "code": "pre_enrolled_ok"
+     }
+    ]
+   },
+   "B": {
+    "state": "cannot",
+    "dims": [
+     {
+      "dim": "passport",
+      "kind": "pass",
+      "code": "passport_ok"
+     },
+     {
+      "dim": "age",
+      "kind": "na",
+      "code": "age_none"
+     },
+     {
+      "dim": "education",
+      "kind": "fail",
+      "code": "edu_low"
+     },
+     {
+      "dim": "language",
+      "kind": "gap",
+      "code": "lang_missing"
+     },
+     {
+      "dim": "funds",
+      "kind": "na",
+      "code": "funds_none"
+     },
+     {
+      "dim": "precondition",
+      "kind": "fail",
+      "code": "pre_not_enrolled"
+     }
+    ]
+   },
+   "C": {
+    "state": "cannot",
+    "dims": [
+     {
+      "dim": "passport",
+      "kind": "silent",
+      "code": "passport_missing"
+     },
+     {
+      "dim": "age",
+      "kind": "na",
+      "code": "age_none"
+     },
+     {
+      "dim": "education",
+      "kind": "fail",
+      "code": "edu_low"
+     },
+     {
+      "dim": "language",
+      "kind": "silent",
+      "code": "lang_no_score"
      },
      {
       "dim": "funds",
@@ -3939,6 +4459,113 @@
       "dim": "precondition",
       "kind": "pass",
       "code": "pre_participation_none"
+     }
+    ]
+   }
+  },
+  "us-caltech-surf": {
+   "A": {
+    "state": "can",
+    "dims": [
+     {
+      "dim": "passport",
+      "kind": "pass",
+      "code": "passport_ok"
+     },
+     {
+      "dim": "age",
+      "kind": "na",
+      "code": "age_none"
+     },
+     {
+      "dim": "education",
+      "kind": "pass",
+      "code": "edu_ok"
+     },
+     {
+      "dim": "language",
+      "kind": "na",
+      "code": "lang_none"
+     },
+     {
+      "dim": "funds",
+      "kind": "na",
+      "code": "funds_none"
+     },
+     {
+      "dim": "precondition",
+      "kind": "pass",
+      "code": "pre_enrolled_ok"
+     }
+    ]
+   },
+   "B": {
+    "state": "cannot",
+    "dims": [
+     {
+      "dim": "passport",
+      "kind": "pass",
+      "code": "passport_ok"
+     },
+     {
+      "dim": "age",
+      "kind": "na",
+      "code": "age_none"
+     },
+     {
+      "dim": "education",
+      "kind": "fail",
+      "code": "edu_not_enrolled"
+     },
+     {
+      "dim": "language",
+      "kind": "na",
+      "code": "lang_none"
+     },
+     {
+      "dim": "funds",
+      "kind": "na",
+      "code": "funds_none"
+     },
+     {
+      "dim": "precondition",
+      "kind": "fail",
+      "code": "pre_not_enrolled"
+     }
+    ]
+   },
+   "C": {
+    "state": "cannot",
+    "dims": [
+     {
+      "dim": "passport",
+      "kind": "silent",
+      "code": "passport_missing"
+     },
+     {
+      "dim": "age",
+      "kind": "na",
+      "code": "age_none"
+     },
+     {
+      "dim": "education",
+      "kind": "fail",
+      "code": "edu_not_enrolled"
+     },
+     {
+      "dim": "language",
+      "kind": "na",
+      "code": "lang_none"
+     },
+     {
+      "dim": "funds",
+      "kind": "na",
+      "code": "funds_none"
+     },
+     {
+      "dim": "precondition",
+      "kind": "fail",
+      "code": "pre_not_enrolled"
      }
     ]
    }

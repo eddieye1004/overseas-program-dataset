@@ -1,7 +1,125 @@
 {
  "rules_version": 12,
- "total": 41,
+ "total": 47,
  "programs": {
+  "at-ista-scientific-internship": {
+   "country_code": "AT",
+   "passport": {
+    "mainland_china": "eligible",
+    "hong_kong_china": "eligible",
+    "taiwan_china": "eligible",
+    "note_open": false
+   },
+   "age": {
+    "min": 0,
+    "max": 99,
+    "unverified": false
+   },
+   "education": {
+    "level": "bachelor_in_progress",
+    "years_completed": null,
+    "years_required": null,
+    "paths": [
+     {
+      "level": "bachelor_in_progress",
+      "enrollment": "enrolled",
+      "graduated_within_months": null,
+      "min_years_experience": null,
+      "experience_region": null,
+      "min_months": null
+     },
+     {
+      "level": "bachelor_completed",
+      "enrollment": "graduated",
+      "graduated_within_months": null,
+      "min_years_experience": null,
+      "experience_region": null,
+      "min_months": null
+     },
+     {
+      "level": "master",
+      "enrollment": "graduated",
+      "graduated_within_months": null,
+      "min_years_experience": null,
+      "experience_region": null,
+      "min_months": null
+     }
+    ],
+    "min_duration_months": null,
+    "duration_required": false,
+    "recency_required": null,
+    "category_required": false,
+    "credential_required": null,
+    "place_constrained": false,
+    "by_sponsor": false
+   },
+   "language": {
+    "required": false,
+    "ielts_min": null,
+    "by_design": false,
+    "cefr": false,
+    "no_test": false
+   },
+   "funds": {
+    "required": false,
+    "cny_estimate": null,
+    "by_design": false,
+    "income_basis": false,
+    "monthly": false,
+    "months": null,
+    "amount_inferred": false
+   },
+   "precondition": {
+    "kind": null,
+    "kinds": [],
+    "job_placement": false,
+    "job_placement_flavor": null,
+    "government_support_letter": null,
+    "employer_offer": false,
+    "p1b2": {
+     "forbid_child": false,
+     "forbid_other": false,
+     "cannot_work": false,
+     "separate": false,
+     "allowed": false,
+     "declaration": false,
+     "participation": false,
+     "same_category_visa": false,
+     "specific_visa_required": false,
+     "enrollment": false,
+     "degree_completed": false,
+     "either": false,
+     "scoring_input": false,
+     "reads": {
+      "dependents": false,
+      "enrollment_status": true,
+      "months_since_graduation": false,
+      "prior_participation": false,
+      "prior_same_category_visa": false,
+      "study_months": false,
+      "work_experience_years": false
+     },
+     "reads_dims": {
+      "dependents": [],
+      "enrollment_status": [
+       "education"
+      ],
+      "months_since_graduation": [],
+      "prior_participation": [],
+      "prior_same_category_visa": [],
+      "study_months": [],
+      "work_experience_years": []
+     }
+    }
+   },
+   "window": {
+    "type": "rolling",
+    "status": "always_open",
+    "confidence": "unknown",
+    "open": null,
+    "close": null
+   }
+  },
   "at-rwr-card-vhq": {
    "country_code": "AT",
    "passport": {
@@ -102,6 +220,109 @@
     "confidence": "unknown",
     "open": null,
     "close": null
+   }
+  },
+  "at-vbc-summer-school": {
+   "country_code": "AT",
+   "passport": {
+    "mainland_china": "eligible",
+    "hong_kong_china": "missing",
+    "taiwan_china": "missing",
+    "note_open": false
+   },
+   "age": {
+    "min": 0,
+    "max": 99,
+    "unverified": false
+   },
+   "education": {
+    "level": "bachelor_in_progress",
+    "years_completed": 2,
+    "years_required": null,
+    "paths": [
+     {
+      "level": "bachelor_in_progress",
+      "enrollment": "enrolled",
+      "graduated_within_months": null,
+      "min_years_experience": null,
+      "experience_region": null,
+      "min_months": null
+     }
+    ],
+    "min_duration_months": null,
+    "duration_required": false,
+    "recency_required": null,
+    "category_required": false,
+    "credential_required": null,
+    "place_constrained": false,
+    "by_sponsor": false
+   },
+   "language": {
+    "required": false,
+    "ielts_min": null,
+    "by_design": false,
+    "cefr": false,
+    "no_test": false
+   },
+   "funds": {
+    "required": false,
+    "cny_estimate": null,
+    "by_design": false,
+    "income_basis": false,
+    "monthly": false,
+    "months": null,
+    "amount_inferred": false
+   },
+   "precondition": {
+    "kind": null,
+    "kinds": [],
+    "job_placement": false,
+    "job_placement_flavor": null,
+    "government_support_letter": null,
+    "employer_offer": false,
+    "p1b2": {
+     "forbid_child": false,
+     "forbid_other": false,
+     "cannot_work": false,
+     "separate": false,
+     "allowed": false,
+     "declaration": false,
+     "participation": false,
+     "same_category_visa": false,
+     "specific_visa_required": false,
+     "enrollment": true,
+     "degree_completed": false,
+     "either": false,
+     "scoring_input": false,
+     "reads": {
+      "dependents": false,
+      "enrollment_status": true,
+      "months_since_graduation": false,
+      "prior_participation": false,
+      "prior_same_category_visa": false,
+      "study_months": false,
+      "work_experience_years": false
+     },
+     "reads_dims": {
+      "dependents": [],
+      "enrollment_status": [
+       "education",
+       "precondition"
+      ],
+      "months_since_graduation": [],
+      "prior_participation": [],
+      "prior_same_category_visa": [],
+      "study_months": [],
+      "work_experience_years": []
+     }
+    }
+   },
+   "window": {
+    "type": "annual_cycle",
+    "status": "open",
+    "confidence": "confirmed",
+    "open": "2026-11-17",
+    "close": "2027-01-11"
    }
   },
   "au-407-training": {
@@ -613,6 +834,119 @@
     "type": "fixed_dates",
     "status": "unknown",
     "confidence": "unknown",
+    "open": null,
+    "close": null
+   }
+  },
+  "ca-mitacs-globalink-research-internship": {
+   "country_code": "CA",
+   "passport": {
+    "mainland_china": "eligible",
+    "hong_kong_china": "missing",
+    "taiwan_china": "missing",
+    "note_open": false
+   },
+   "age": {
+    "min": 18,
+    "max": 99,
+    "unverified": false
+   },
+   "education": {
+    "level": "bachelor_in_progress",
+    "years_completed": null,
+    "years_required": null,
+    "paths": [
+     {
+      "level": "bachelor_in_progress",
+      "enrollment": "enrolled",
+      "graduated_within_months": null,
+      "min_years_experience": null,
+      "experience_region": null,
+      "min_months": null
+     },
+     {
+      "level": "bachelor_in_progress",
+      "enrollment": "enrolled",
+      "graduated_within_months": null,
+      "min_years_experience": null,
+      "experience_region": null,
+      "min_months": null
+     }
+    ],
+    "min_duration_months": null,
+    "duration_required": false,
+    "recency_required": null,
+    "category_required": false,
+    "credential_required": null,
+    "place_constrained": false,
+    "by_sponsor": false
+   },
+   "language": {
+    "required": true,
+    "ielts_min": null,
+    "by_design": false,
+    "cefr": false,
+    "no_test": false
+   },
+   "funds": {
+    "required": false,
+    "cny_estimate": null,
+    "by_design": false,
+    "income_basis": false,
+    "monthly": false,
+    "months": null,
+    "amount_inferred": false
+   },
+   "precondition": {
+    "kind": null,
+    "kinds": [],
+    "job_placement": false,
+    "job_placement_flavor": null,
+    "government_support_letter": null,
+    "employer_offer": false,
+    "p1b2": {
+     "forbid_child": false,
+     "forbid_other": false,
+     "cannot_work": false,
+     "separate": false,
+     "allowed": false,
+     "declaration": false,
+     "participation": true,
+     "same_category_visa": false,
+     "specific_visa_required": false,
+     "enrollment": true,
+     "degree_completed": false,
+     "either": false,
+     "scoring_input": false,
+     "reads": {
+      "dependents": false,
+      "enrollment_status": true,
+      "months_since_graduation": false,
+      "prior_participation": true,
+      "prior_same_category_visa": false,
+      "study_months": false,
+      "work_experience_years": false
+     },
+     "reads_dims": {
+      "dependents": [],
+      "enrollment_status": [
+       "education",
+       "precondition"
+      ],
+      "months_since_graduation": [],
+      "prior_participation": [
+       "precondition"
+      ],
+      "prior_same_category_visa": [],
+      "study_months": [],
+      "work_experience_years": []
+     }
+    }
+   },
+   "window": {
+    "type": "annual_cycle",
+    "status": "closed",
+    "confidence": "inferred",
     "open": null,
     "close": null
    }
@@ -1229,6 +1563,108 @@
     "close": null
    }
   },
+  "fi-aalto-asci-summer-research": {
+   "country_code": "FI",
+   "passport": {
+    "mainland_china": "eligible",
+    "hong_kong_china": "missing",
+    "taiwan_china": "missing",
+    "note_open": false
+   },
+   "age": {
+    "min": 0,
+    "max": 99,
+    "unverified": false
+   },
+   "education": {
+    "level": "bachelor_in_progress",
+    "years_completed": 1,
+    "years_required": null,
+    "paths": [
+     {
+      "level": "bachelor_in_progress",
+      "enrollment": "enrolled",
+      "graduated_within_months": null,
+      "min_years_experience": null,
+      "experience_region": null,
+      "min_months": null
+     }
+    ],
+    "min_duration_months": null,
+    "duration_required": false,
+    "recency_required": null,
+    "category_required": false,
+    "credential_required": null,
+    "place_constrained": true,
+    "by_sponsor": false
+   },
+   "language": {
+    "required": true,
+    "ielts_min": null,
+    "by_design": false,
+    "cefr": false,
+    "no_test": false
+   },
+   "funds": {
+    "required": false,
+    "cny_estimate": null,
+    "by_design": false,
+    "income_basis": false,
+    "monthly": false,
+    "months": null,
+    "amount_inferred": false
+   },
+   "precondition": {
+    "kind": null,
+    "kinds": [],
+    "job_placement": false,
+    "job_placement_flavor": null,
+    "government_support_letter": null,
+    "employer_offer": false,
+    "p1b2": {
+     "forbid_child": false,
+     "forbid_other": false,
+     "cannot_work": false,
+     "separate": false,
+     "allowed": false,
+     "declaration": false,
+     "participation": false,
+     "same_category_visa": false,
+     "specific_visa_required": false,
+     "enrollment": false,
+     "degree_completed": false,
+     "either": false,
+     "scoring_input": false,
+     "reads": {
+      "dependents": false,
+      "enrollment_status": true,
+      "months_since_graduation": false,
+      "prior_participation": false,
+      "prior_same_category_visa": false,
+      "study_months": false,
+      "work_experience_years": false
+     },
+     "reads_dims": {
+      "dependents": [],
+      "enrollment_status": [
+       "education"
+      ],
+      "months_since_graduation": [],
+      "prior_participation": [],
+      "prior_same_category_visa": [],
+      "study_months": [],
+      "work_experience_years": []
+     }
+    }
+   },
+   "window": {
+    "type": "annual_cycle",
+    "status": "upcoming",
+    "confidence": "inferred",
+    "open": null,
+    "close": null
+   }
+  },
   "fi-look-for-work": {
    "country_code": "FI",
    "passport": {
@@ -1631,6 +2067,117 @@
     "type": "rolling",
     "status": "always_open",
     "confidence": "unknown",
+    "open": null,
+    "close": null
+   }
+  },
+  "hk-hku-summer-research-programme": {
+   "country_code": "HK",
+   "passport": {
+    "mainland_china": "eligible",
+    "hong_kong_china": "missing",
+    "taiwan_china": "missing",
+    "note_open": false
+   },
+   "age": {
+    "min": 0,
+    "max": 99,
+    "unverified": false
+   },
+   "education": {
+    "level": "bachelor_in_progress",
+    "years_completed": null,
+    "years_required": null,
+    "paths": [
+     {
+      "level": "bachelor_in_progress",
+      "enrollment": "enrolled",
+      "graduated_within_months": null,
+      "min_years_experience": null,
+      "experience_region": null,
+      "min_months": null
+     },
+     {
+      "level": "master",
+      "enrollment": "enrolled",
+      "graduated_within_months": null,
+      "min_years_experience": null,
+      "experience_region": null,
+      "min_months": null
+     }
+    ],
+    "min_duration_months": null,
+    "duration_required": false,
+    "recency_required": null,
+    "category_required": false,
+    "credential_required": null,
+    "place_constrained": false,
+    "by_sponsor": false
+   },
+   "language": {
+    "required": true,
+    "ielts_min": null,
+    "by_design": false,
+    "cefr": false,
+    "no_test": false
+   },
+   "funds": {
+    "required": false,
+    "cny_estimate": null,
+    "by_design": false,
+    "income_basis": false,
+    "monthly": false,
+    "months": null,
+    "amount_inferred": false
+   },
+   "precondition": {
+    "kind": null,
+    "kinds": [],
+    "job_placement": false,
+    "job_placement_flavor": null,
+    "government_support_letter": null,
+    "employer_offer": false,
+    "p1b2": {
+     "forbid_child": false,
+     "forbid_other": false,
+     "cannot_work": false,
+     "separate": false,
+     "allowed": false,
+     "declaration": false,
+     "participation": false,
+     "same_category_visa": false,
+     "specific_visa_required": false,
+     "enrollment": true,
+     "degree_completed": false,
+     "either": false,
+     "scoring_input": false,
+     "reads": {
+      "dependents": false,
+      "enrollment_status": true,
+      "months_since_graduation": false,
+      "prior_participation": false,
+      "prior_same_category_visa": false,
+      "study_months": false,
+      "work_experience_years": false
+     },
+     "reads_dims": {
+      "dependents": [],
+      "enrollment_status": [
+       "education",
+       "precondition"
+      ],
+      "months_since_graduation": [],
+      "prior_participation": [],
+      "prior_same_category_visa": [],
+      "study_months": [],
+      "work_experience_years": []
+     }
+    }
+   },
+   "window": {
+    "type": "annual_cycle",
+    "status": "closed",
+    "confidence": "inferred",
     "open": null,
     "close": null
    }
@@ -3581,6 +4128,117 @@
     "confidence": "confirmed",
     "open": "2026-07-14",
     "close": "2026-07-16"
+   }
+  },
+  "us-caltech-surf": {
+   "country_code": "US",
+   "passport": {
+    "mainland_china": "eligible",
+    "hong_kong_china": "missing",
+    "taiwan_china": "missing",
+    "note_open": false
+   },
+   "age": {
+    "min": 0,
+    "max": 99,
+    "unverified": false
+   },
+   "education": {
+    "level": "bachelor_in_progress",
+    "years_completed": null,
+    "years_required": null,
+    "paths": [
+     {
+      "level": "bachelor_in_progress",
+      "enrollment": "enrolled",
+      "graduated_within_months": null,
+      "min_years_experience": null,
+      "experience_region": null,
+      "min_months": null
+     },
+     {
+      "level": "bachelor_in_progress",
+      "enrollment": "enrolled",
+      "graduated_within_months": null,
+      "min_years_experience": null,
+      "experience_region": null,
+      "min_months": null
+     }
+    ],
+    "min_duration_months": null,
+    "duration_required": false,
+    "recency_required": null,
+    "category_required": false,
+    "credential_required": null,
+    "place_constrained": false,
+    "by_sponsor": false
+   },
+   "language": {
+    "required": false,
+    "ielts_min": null,
+    "by_design": false,
+    "cefr": false,
+    "no_test": false
+   },
+   "funds": {
+    "required": false,
+    "cny_estimate": null,
+    "by_design": false,
+    "income_basis": false,
+    "monthly": false,
+    "months": null,
+    "amount_inferred": false
+   },
+   "precondition": {
+    "kind": null,
+    "kinds": [],
+    "job_placement": false,
+    "job_placement_flavor": null,
+    "government_support_letter": null,
+    "employer_offer": false,
+    "p1b2": {
+     "forbid_child": false,
+     "forbid_other": false,
+     "cannot_work": false,
+     "separate": false,
+     "allowed": false,
+     "declaration": false,
+     "participation": false,
+     "same_category_visa": false,
+     "specific_visa_required": false,
+     "enrollment": true,
+     "degree_completed": false,
+     "either": false,
+     "scoring_input": false,
+     "reads": {
+      "dependents": false,
+      "enrollment_status": true,
+      "months_since_graduation": false,
+      "prior_participation": false,
+      "prior_same_category_visa": false,
+      "study_months": false,
+      "work_experience_years": false
+     },
+     "reads_dims": {
+      "dependents": [],
+      "enrollment_status": [
+       "education",
+       "precondition"
+      ],
+      "months_since_graduation": [],
+      "prior_participation": [],
+      "prior_same_category_visa": [],
+      "study_months": [],
+      "work_experience_years": []
+     }
+    }
+   },
+   "window": {
+    "type": "annual_cycle",
+    "status": "open",
+    "confidence": "confirmed",
+    "open": null,
+    "close": "2027-02-22"
    }
   },
   "us-f1-opt": {

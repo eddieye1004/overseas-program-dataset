@@ -13,18 +13,26 @@
 
 | 指标 | 数值 |
 |---|---|
-| 项目数 | 41 |
-| 来源条目 | 136（primary 130 / secondary 6） |
-| 去重后的 URL 数 | 126（另有 41 个 `official_url` 入口） |
-| 最近一次核实 | 2026-11-11 |
+| 项目数 | 47 |
+| 来源条目 | 149（primary 140 / secondary 9） |
+| 去重后的 URL 数 | 139（另有 47 个 `official_url` 入口） |
+| 最近一次核实 | 2026-12-07 |
 | 最早一次核实 | 2026-09-17 |
-| 距今最久的来源 | `global-iaeste`（2026-09-17，距最近一次核实 55 天） |
+| 距今最久的来源 | `global-iaeste`（2026-09-17，距最近一次核实 81 天） |
 
 每张表里的「分级」列由 `scripts/validate.py` 的 `classify_source()` 现算，不是人工标注 —— 规则见文末。
 
 ---
 
 ## 奥地利
+
+### ISTA 科学实习（全年滚动）
+
+`at-ista-scientific-internship` · 官方入口 <https://phd.pages.ista.ac.at/scientific-internships/>
+
+| # | 类型 | 名称 | 机构 | URL | 分级 | 核实日期 | 覆盖内容 |
+|---|---|---|---|---|---|---|---|
+| 1 | primary | Scientific Internships — ISTA 官网页面 | Institute of Science and Technology Austria | <https://phd.pages.ista.ac.at/scientific-internships/> | B · 项目本体组织 | 2026-12-07 | 面向任何国家学生；本科/硕士在读或已持有学位；实习 2 个月至 1 年；雇佣合同最低月薪 €1,583（毛）；全年滚动、无中央截止、直接联系组长；开始日期提前量（至少 2 个月、建议 4 个月）；无申请费；非欧盟签证与科研安全政策口径 |
 
 ### 奥地利红白红卡（高资质）
 
@@ -34,6 +42,15 @@
 |---|---|---|---|---|---|---|---|
 | 1 | primary | Very Highly Qualified Workers（奥地利官方移民门户） | Republik Österreich — migration.gv.at（奥地利联邦政府官方移民门户） | <https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/very-highly-qualified-workers/> | A · 政府/法律 | 2026-11-09 | 两条路径原文：`If you don't yet have a job offer, you can come to Austria on a job-seeker visa, valid for six months, to look for work.`；`To qualify for either the job-seeker visa or the Red-White-Red Card, you must score at least 70 points based on the following criteria`。积分表原文（上限与分值）：`Special qualifications and skills Maximum allowable points: 40`、`Graduation from an institution of higher education, minimum duration of programme: four years 20`、`in the subjects mathematics, informatics, natural sciences or technology (MINT subjects) 30`、`Post-doctoral qualification (habilitation) or PhD 40`、`Work experience (per half-year) 1`、`Six months of work experience in Austria 10`、`German or English language skills for the elementary use of the language on a basic level – (A1 level) 5`、`(A2 level) 10`、`Under 35 years of age Under 40 years of age Under 45 years of age 20 15 10`、`Sum total of maximum allowable points: 100`、`Required minimum: 70`。期限与换卡原文：`The Red-White-Red Card is generally issued for a period of 24 months.`；`if you were employed in accordance with the eligibility criteria for a minimum of 21 months during the preceding 24 months` 可申请 plus。换雇主原文：`may provisionally begin their new employment after a 45-day waiting period from the date the application to change the purpose of the permit ... is submitted`。费用原文：`Jobseeker Visa: € 195 Application fee: € 218`。官方示例原文：`A 30-year old Russian informatics graduate with over 6 years of work experience and very good English language skills ... She receives 72 points`。 |
 | 2 | primary | Red-White-Red Card — Frequently Asked Questions（奥地利官方移民门户 FAQ） | Republik Österreich — migration.gv.at（奥地利联邦政府官方移民门户） | <https://www.migration.gv.at/en/service/faq/> | A · 政府/法律 | 2026-11-09 | 找工作签证的性质与失效后果原文：`you may apply for a six-month residence visa for your job search (Job Seeker Visa)`；`If your visa expires before the application process is complete, you can wait for the outcome of the Red-White-Red Card application process in Austria if you submitted the application in person in Austria. Otherwise, you must leave the country and wait for the authorities' decision while abroad`。卡的性质原文：`The Red-White-Red Card is issued in the shape of a bank card and is a combination of residence permit and employment permit. It is valid for two years and entitles you as the holder to settlement and employment with a specific employer.`；换雇主原文：`If you change your employer within the first two years, you have to apply for a new Red-White-Red Card.`。plus 原文：`If you held a Red-White-Red Card for two years, you may apply for a Red-White-Red Card plus`（无限制就业，可随时换雇主）。积分计算器免责原文：`The points calculator is a tool for you to estimate your eligibility ... it does not constitute an application and does not replace the evaluation by the Austrian authorities.` 医疗保险原文：`The authorities will accept travel health insurance, provided it covers costs well above € 30,000 and includes a guarantee covering potential rescue and return costs.` |
+
+### 维也纳生物中心暑期学校
+
+`at-vbc-summer-school` · 官方入口 <https://training.vbc.ac.at/how-to-apply/>
+
+| # | 类型 | 名称 | 机构 | URL | 分级 | 核实日期 | 覆盖内容 |
+|---|---|---|---|---|---|---|---|
+| 1 | primary | How to Apply — Vienna BioCenter Summer School 官网申请页 | Vienna BioCenter | <https://training.vbc.ac.at/how-to-apply/> | B · 项目本体组织 | 2026-12-07 | Open Program 资格：2027-06-30 前修满 ≥2 年、项目开始时仍在读、生命科学或直接相关领域、≥3 个月实验室经验；明确列中国本科三/四年级为对等学段；门户 2026-11-17 12:00 开放、2027-01-11 23:00 CET 截止、2027-03-01 出结果；项目 2027-07-01 至 08-31 全程参加；两部分申请与 u:account 注册 |
+| 2 | primary | Application FAQs — Vienna BioCenter Summer School 官网 FAQ | Vienna BioCenter | <https://training.vbc.ac.at/summer-school/application-faqs/> | B · 项目本体组织 | 2026-12-07 | 资助构成：月津贴约 €820（净）、学生公寓全包、维也纳交通卡、往返旅费报销、签证费覆盖、雇佣合同含医疗保险、无申请费；Open Program 无国籍限制；材料清单与在读证明口径 |
 
 ---
 
@@ -91,6 +108,15 @@
 | 1 | primary | International Experience Canada | Immigration, Refugees and Citizenship Canada | <https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec.html> | A · 政府/法律 | 2026-11-03 | IEC 仅对与加拿大签订青年流动协议的国家/地区开放；中国大陆不在协议名单内；官方原文 2026 IEC season is closed / The pools for the 2026 season are closed；Processing fees CAN $184.75（官方注 Additional fees may apply）；Current processing time 6 weeks after you submit all documents and give biometrics |
 | 2 | primary | IEC 参与国家/地区名单（Who can apply） | Immigration, Refugees and Citizenship Canada | <https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility.html> | A · 政府/法律 | 2026-11-03 | IEC 参与方为与加拿大签订青年流动协议（YMA）的国家/地区。资格条件原文：be between the ages of 18 and 35 (inclusive)、a minimum of CAN$2,500、health insurance、返程机票、不可带家属 |
 | 3 | primary | IEC eligibility by country（各国 Working Holiday 条款与年龄上限） | Immigration, Refugees and Citizenship Canada | <https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility/eligibility-by-country.html> | A · 政府/法律 | 2026-11-03 | Country/Territory Age limit 全表：Hong Kong SAR = 18 to 30（Working Holiday Yes / Young Professionals No / International Co-op No）；Taiwan = 18 to 35（三类全部 Yes）；全表文本 China 命中 0 次，无中国大陆条目；表末 My country isn't listed 段落只指向 recognized organization 渠道 |
+
+### Mitacs Globalink 科研实习
+
+`ca-mitacs-globalink-research-internship` · 官方入口 <https://www.mitacs.ca/en/programs/globalink/globalink-research-internship>
+
+| # | 类型 | 名称 | 机构 | URL | 分级 | 核实日期 | 覆盖内容 |
+|---|---|---|---|---|---|---|---|
+| 1 | primary | Globalink Research Internship — Mitacs 官网项目页 | Mitacs | <https://www.mitacs.ca/en/programs/globalink/globalink-research-internship> | B · 项目本体组织 | 2026-12-07 | 中国为合作国家及 CSC 通道规则（中国公民、合格高校名单、GPA ≥85%、语言五选一、毕业时间窗、CSC 注册期限）；通用资格（18+、全日制本科在读、剩余 1–3 学期、3–10 个项目跨 ≥3 省）；12 周实习期与开始时间窗；奖项构成（机票/交通/住宿/注册费/餐费津贴与紧急医疗保险） |
+| 2 | secondary | Mitacs Globalink Research Internship — Fulbright Canada 项目页 | Fulbright Canada | <https://www.fulbright.ca/programs/undergraduate-students/mitacs-globalink-research-internship> | C · 其他第三方 | 2026-12-07 | 2027 届学生申请截止时间为 2026-09-16 13:00 太平洋时间 |
 
 ### 加拿大毕业后工签
 
@@ -173,6 +199,17 @@
 
 ## 芬兰
 
+### 阿尔托大学 AScI 国际暑期科研计划
+
+`fi-aalto-asci-summer-research` · 官方入口 <https://www.aalto.fi/en/aalto-science-institute-asci/aalto-science-institute-international-summer-research-programme>
+
+| # | 类型 | 名称 | 机构 | URL | 分级 | 核实日期 | 覆盖内容 |
+|---|---|---|---|---|---|---|---|
+| 1 | primary | AScI International Summer Research Programme 2026 — Aalto 大学官方岗位页 | Aalto University | <https://www.aalto.fi/en/open-positions/aalto-science-institute-asci-international-summer-research-programme-2026> | B · 项目本体组织 | 2026-12-07 | 2026 届资格与规模：本科/硕士（博士为例外）在读、至少二年级、成绩优异、英语优秀；约 50 个岗位分布于 7 个系所（含电气工程学院）；通常受雇 12 周（6–8 月）；截止 2026-01-31 23:59（UTC+2），入围者 2026 年 2 月在线面试 |
+| 2 | primary | How to Apply for the AScI International Summer Research Programme — Aalto 大学官网 | Aalto University | <https://www.aalto.fi/en/aalto-university-science-institute-asci/how-to-apply-for-the-asci-international-summer-research-programme> | B · 项目本体组织 | 2026-12-07 | 申请材料构成与顺序（动机信 1–2 页、CV、官方成绩单含评分说明、推荐信——无推荐信不审理、英语证明推荐非强制）；选 1–3 个项目、仅可提交一份申请 |
+| 3 | secondary | Summer Research Exchange: Aalto University — 多伦多大学 Learning Abroad 官方页 | University of Toronto | <https://learningabroad.utoronto.ca/experiences/summer-research-exchange-aalto-university/> | C · 其他第三方 | 2026-12-07 | Host funding：最低月薪 €2,000 + 旅费奖金；2027 届窗口 2027-01-07 至 01-31、截止 2027-01-31 23:59（UTC+2） |
+| 4 | secondary | Aalto AScI International Summer Research Programme 2027 — 香港大学国际事务处官方新闻页 | The University of Hong Kong | <https://intlaffairs.hku.hk/news/aalto-university-science-institute-international-summer-research-programme-2027> | B · 项目本体组织 | 2026-12-07 | 2027 届：12 周（2027 年 6–8 月）；薪资 €2,000+/月（按学习年限）；申请期 2027-01-07 至 01-31；项目清单 2026 年 12 月中旬发布 |
+
 ### 芬兰求职/创业居留（Residence permit to look for work or to start a business）
 
 `fi-look-for-work` · 官方入口 <https://migri.fi/residence-permit-to-look-for-work>
@@ -220,6 +257,18 @@
 | 4 | primary | Outgoing Trainee — IAESTE Austria | IAESTE Austria | <https://www.iaeste.at?p=1254/> | B · 项目本体组织 | 2026-09-17 | 申请三步流程、必需材料（CV/成绩单/在读证明）、免费语言测试、押金 EUR 300、实习带薪且覆盖当地生存成本 |
 | 5 | secondary | IAESTE 实习交流计划 — 澳门大学全球事务部 | University of Macau, Global Affairs Office | <https://gao.um.edu.mo?lang=zh-hant&p=7735/> | C · 高校官网 | 2026-09-17 | 申请资格（全日制在校生、成绩卓越、良好英语）、无申请费、每年 1 月底至 2 月接受申请、大四学生学籍风险提示（高校官方部门来源） |
 | 6 | primary | IAESTE in China, HLG（IAESTE 官网合作机构页） | IAESTE A.s.b.l. | <https://iaeste.org/member-countries/china-hlg> | B · 项目本体组织 | 2026-10-30 | 中国大陆在 IAESTE 的合作机构（Co-operating Institution）为 Archibucks 与 HLG 两家，非 National Committee（国家委员会）；官方联系域名 iaeste.learngive.cn |
+
+---
+
+## 中国香港
+
+### 香港大学暑期研究计划
+
+`hk-hku-summer-research-programme` · 官方入口 <https://gradsch.hku.hk/news_and_events/news_and_future_events/summer-research-programme-2026>
+
+| # | 类型 | 名称 | 机构 | URL | 分级 | 核实日期 | 覆盖内容 |
+|---|---|---|---|---|---|---|---|
+| 1 | primary | Summer Research Programme 2026 — 香港大学研究生院官网页面 | The University of Hong Kong | <https://gradsch.hku.hk/news_and_events/news_and_future_events/summer-research-programme-2026> | B · 项目本体组织 | 2026-12-07 | 对象与门槛（本科三/四年级 CGPA ≥3.6、硕士本科一等荣誉、二年级可申但高年级优先）；奖学金 HK$10,000 与机票/住宿各上限 HK$5,000 报销；申请费 HK$300；2026 窗口 01-09 10:00 至 02-09 17:00 HKT；项目期 2026-06-01 至 08-07（第 1–2 周可线上）；英语成绩要求口径；非本地学生签证 |
 
 ---
 
@@ -462,6 +511,16 @@
 ---
 
 ## 美国
+
+### 加州理工学院 SURF 暑期本科科研
+
+`us-caltech-surf` · 官方入口 <https://sfp.caltech.edu/undergraduate-research/programs/surf>
+
+| # | 类型 | 名称 | 机构 | URL | 分级 | 核实日期 | 覆盖内容 |
+|---|---|---|---|---|---|---|---|
+| 1 | primary | SURF Eligibility Requirements — Caltech Student-Faculty Programs | California Institute of Technology | <https://sfp.caltech.edu/undergraduate-research/programs/surf/eligibility_requirements> | B · 项目本体组织 | 2026-12-07 | 访问学生（含国际生）资格：GPA ≥2.5/4.0、完成 2 学期或 3 quarter、无处分、高中在读不可；国际生可做校内项目、JPL 限美国公民/绿卡；F-1/J-1 在美学生的工作授权要求；项目期望（全职 10 周、两份中期报告、摘要、技术报告、结题口头报告） |
+| 2 | primary | SURF at Caltech — Caltech Student-Faculty Programs 项目主页 | California Institute of Technology | <https://sfp.caltech.edu/undergraduate-research/programs/surf> | B · 项目本体组织 | 2026-12-07 | 2027 届奖学金 $8,354/10 周（原文：In 2027, Fellows will receive an $8,354 award for the ten-week period） |
+| 3 | primary | SURF Application Information — Caltech Student-Faculty Programs | California Institute of Technology | <https://sfp.caltech.edu/undergraduate-research/programs/surf/application_information> | B · 项目本体组织 | 2026-12-07 | 申请与推荐信均于 2 月 22 日截止；材料构成（在线申请、研究计划、访问学生非官方成绩单）；页面挂有 SURF 2027 申请门户链接 |
 
 ### 美国 F-1 毕业后实习工作许可（OPT）
 

@@ -1,0 +1,182 @@
+{
+  "documents": [
+    {
+      "name": "在线申请（项目志愿 3–10 个，覆盖 ≥3 省）",
+      "note": "经 Mitacs 申请门户提交",
+      "required": true
+    },
+    {
+      "name": "成绩单",
+      "note": "中国通道另需 GPA ≥85% 的百分制成绩证明",
+      "required": true
+    },
+    {
+      "name": "语言证明（中国通道）",
+      "note": "五选一，提交 CSC 而非 Mitacs（见资格·语言）",
+      "required": true
+    },
+    {
+      "name": "CSC 注册",
+      "note": "仅获资助者：须于 2026-12-30 24:00 前完成（2027 届口径）",
+      "required": true
+    }
+  ],
+  "eligibility": {
+    "age": {
+      "max": 99,
+      "min": 18,
+      "note": "申请时须年满 18 岁；官网未公布年龄上限（max=99 表示官方无上限要求，不是未核实）。"
+    },
+    "education": {
+      "enrollment_required": "enrolled",
+      "minimum_level": "bachelor_in_progress",
+      "note": "项目制申请：须申请 3–10 个项目、覆盖至少 3 个加拿大省份；曾获 Globalink Research Internship 资助者不可再申。",
+      "paths": [
+        {
+          "enrollment": "enrolled",
+          "level": "bachelor_in_progress",
+          "note": "通用路径：全日制本科或本硕连读在读；已完成至少 2 年学习或正就读本科二年级；截至 2027 年秋季学期至少剩余 1–3 个学期。"
+        },
+        {
+          "enrollment": "enrolled",
+          "level": "bachelor_in_progress",
+          "note": "中国 CSC 通道另加：须就读于 Mitacs 中国合格高校名单内院校；GPA ≥85%（百分制）；预计毕业时间应在 2028-01-01 至 2028-12-30 之间（2027 届口径）；获资助后须于 2026-12-30 24:00 前在 CSC 完成注册。"
+        }
+      ]
+    },
+    "funds": {
+      "note": "无需自证资金：奖项包含国际旅费补助、住宿津贴等（见 work_conditions）；CSC 通道具体资助口径以 CSC 当年通知为准。",
+      "required": false
+    },
+    "language": {
+      "note": "项目工作语言为英语或法语，须流利。中国通道语言证明五选一：英语专业大二以上、英语国家学习 8 个月以上、WSK 合格、教育部高级英语班结业证、IELTS（学术类）6.5 或 TOEFL iBT 95 以上（成绩提交 CSC 而非 Mitacs），或经 Mitacs 面试认定。分数未登记进 tests 数组：CSC 未公布成绩有效期口径，递交前按 CSC 当年通知核对。",
+      "required": true
+    },
+    "other_requirements": [
+      {
+        "note": "须为全日制在读本科生（或本硕连读），且就读院校在 Mitacs 合作名单内（中国通道为 CSC 合作高校名单）",
+        "required": true,
+        "type": "enrollment_proof"
+      },
+      {
+        "note": "曾获 Globalink Research Internship 资助者不可再次申请",
+        "required": true,
+        "type": "program_once_in_lifetime"
+      }
+    ],
+    "passport_types": {
+      "mainland_china": "eligible",
+      "note": "中国为 Mitacs 合作国家；中国申请人走 CSC 通道：须为中国公民、在 Mitacs 公布的中国合格高校全日制就读（名单外高校不可），获资助后须在 CSC 注册。其他国家申请人经各自合作机构通道申请，资格以 Mitacs 官网合作国家名单为准。"
+    }
+  },
+  "last_verified": "2026-12-07",
+  "program": {
+    "active": true,
+    "authority": "Mitacs（加拿大非营利科研组织）",
+    "country": "加拿大",
+    "country_code": "CA",
+    "id": "ca-mitacs-globalink-research-internship",
+    "name": "Mitacs Globalink 科研实习",
+    "name_en": "Mitacs Globalink Research Internship",
+    "official_url": "https://www.mitacs.ca/en/programs/globalink/globalink-research-internship",
+    "program_type": "paid_internship",
+    "region": "north_america",
+    "summary": "Mitacs 旗舰本科科研实习：全球本科生赴加拿大高校做 12 周带薪科研。中国学生走国家留学基金委（CSC）合作通道，须就读于 Mitacs 公布的中国合格高校名单，GPA ≥85%。",
+    "tags": [
+      "paid",
+      "english_required",
+      "stem_friendly"
+    ]
+  },
+  "risks": [
+    {
+      "description": "中国通道受合格高校名单限制：本校不在名单内即无资格，且名单由 Mitacs 公布、不接受增补。",
+      "level": "warning"
+    },
+    {
+      "description": "申请窗口一年一届且提前近一年截止（9 月中旬），错过须等下一年度。",
+      "level": "info"
+    },
+    {
+      "description": "与加拿大国家研究委员会（NRC）或加拿大战略技术加速器（STRA）有关联者不可申请（官网资格条款）。",
+      "level": "info"
+    }
+  ],
+  "schema_version": "0.1.0",
+  "sources": [
+    {
+      "claim": "中国为合作国家及 CSC 通道规则（中国公民、合格高校名单、GPA ≥85%、语言五选一、毕业时间窗、CSC 注册期限）；通用资格（18+、全日制本科在读、剩余 1–3 学期、3–10 个项目跨 ≥3 省）；12 周实习期与开始时间窗；奖项构成（机票/交通/住宿/注册费/餐费津贴与紧急医疗保险）",
+      "last_verified": "2026-12-07",
+      "name": "Globalink Research Internship — Mitacs 官网项目页",
+      "publisher": "Mitacs",
+      "type": "primary",
+      "url": "https://www.mitacs.ca/en/programs/globalink/globalink-research-internship",
+      "verified_by": "eddieye1004"
+    },
+    {
+      "claim": "2027 届学生申请截止时间为 2026-09-16 13:00 太平洋时间",
+      "last_verified": "2026-12-07",
+      "name": "Mitacs Globalink Research Internship — Fulbright Canada 项目页",
+      "publisher": "Fulbright Canada",
+      "type": "secondary",
+      "url": "https://www.fulbright.ca/programs/undergraduate-students/mitacs-globalink-research-internship",
+      "verified_by": "eddieye1004"
+    }
+  ],
+  "steps": [
+    {
+      "description": "先查 Mitacs 中国合格高校名单与 CSC 当年通知，确认本校可申、GPA ≥85%。",
+      "step_no": 1,
+      "title": "确认院校在名单内"
+    },
+    {
+      "description": "在项目库选 3–10 个项目，覆盖至少 3 个省，按要求排序。",
+      "step_no": 2,
+      "title": "选项目"
+    },
+    {
+      "description": "在年度窗口内经 Mitacs 门户提交；语言证明按 CSC 要求另行提交。",
+      "step_no": 3,
+      "title": "提交申请"
+    },
+    {
+      "description": "Mitacs 与加拿大导师进行项目匹配与评审，结果经邮件通知。",
+      "step_no": 4,
+      "title": "匹配与录取"
+    },
+    {
+      "description": "获资助后按期在 CSC 注册，办理签证、保险与行程；实习于次年 5–7 月间开始，连续 12 周。",
+      "step_no": 5,
+      "title": "CSC 注册与行前"
+    }
+  ],
+  "timeline": {
+    "mechanism": "annual_negotiation",
+    "processing_time": "评审与项目匹配在申请截止后进行；实习期为次年 5–10 月内连续 12 周，须于 5 月 1 日至 7 月 31 日之间开始。",
+    "quota": null,
+    "quota_note": "Mitacs 未公布中国通道固定名额数；按项目匹配与评审选拔，名额随合作方年度安排浮动。",
+    "quota_source": "https://www.mitacs.ca/en/programs/globalink/globalink-research-internship",
+    "quota_status": "not_published",
+    "schedule": {
+      "cycle_note": "历年节奏：学生申请于 8 月上旬开放、9 月中旬截止（2027 届：2026-08-05 开放，2026-09-16 13:00 太平洋时间截止）；下一轮（2028 年夏季）预计 2027 年 8 月开放，以 Mitacs 官网公告为准。",
+      "date_confidence": "inferred",
+      "lead_time_days": 240,
+      "note": "须提前近一年申请：2027 年夏季实习的申请已于 2026 年 9 月截止；有意 2028 年夏季者应在 2027 年 8 月窗口开放前备齐成绩单与语言证明。lead_time_days=240 按「窗口开放前备齐材料」倒推。",
+      "status": "closed",
+      "type": "annual_cycle"
+    },
+    "windows": [
+      {
+        "close_date": "2026-09-16",
+        "note": "2027 届学生申请窗口（Mitacs 官网原文：Call for student applications for summer 2027 is now closed）；截止时间为太平洋时间 13:00。",
+        "open_date": "2026-08-05",
+        "status": "closed",
+        "year": 2027
+      }
+    ]
+  },
+  "verified_by": "eddieye1004",
+  "work_conditions": {
+    "note": "实习为连续 12 周全职科研（全学科项目，以 STEM 为主）。奖项包含：往返国际机票补助、机场至住宿交通资助、住宿津贴、注册费津贴、餐费与杂费津贴、紧急医疗保险；另有校园导师与行业活动。具体金额因项目与省份而异，官网未公布统一数字。"
+  }
+}

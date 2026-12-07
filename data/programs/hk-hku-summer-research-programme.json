@@ -1,0 +1,174 @@
+{
+  "documents": [
+    {
+      "name": "个人与学术信息 + 拟选学院/导师",
+      "note": "含个人陈述 300–500 词与研究兴趣 100–200 词",
+      "required": true
+    },
+    {
+      "name": "CV",
+      "note": "随申请系统提交",
+      "required": true
+    },
+    {
+      "name": "成绩单与学位证明",
+      "note": "本科（及硕士，如适用）成绩单/证书",
+      "required": true
+    },
+    {
+      "name": "英语考试成绩",
+      "note": "仅就读院校非全英文授课/考试者需要",
+      "required": false
+    },
+    {
+      "name": "证件照",
+      "note": "按申请系统要求上传",
+      "required": true
+    }
+  ],
+  "eligibility": {
+    "age": {
+      "max": 99,
+      "min": 0,
+      "note": "官网未公布年龄要求（0–99 表示官方无年龄要求，不是未核实）；以年级与成绩为准。"
+    },
+    "education": {
+      "minimum_level": "bachelor_in_progress",
+      "note": "遴选综合学术成绩、既往科研经历与英语水平；2026 届法律学院不参与。",
+      "paths": [
+        {
+          "enrollment": "enrolled",
+          "level": "bachelor_in_progress",
+          "note": "本科三/四年级：CGPA ≥3.6（或同等）；优秀本科二年级可申请，但高年级优先。"
+        },
+        {
+          "enrollment": "enrolled",
+          "level": "master",
+          "note": "硕士在读：本科须一等荣誉学位（或同等）。"
+        }
+      ]
+    },
+    "funds": {
+      "note": "无需自证资金；项目发放结业奖学金并报销部分旅费住宿（见 work_conditions）；申请费 HK$300 不退（见 timeline.fees）。",
+      "required": false
+    },
+    "language": {
+      "note": "就读院校非全英文授课/考试者须提交英语考试成绩；FAQ 口径：未考也可先申请，成绩为遴选考量因素之一。官网未指定考试种类与分数，故 tests 不登记。",
+      "required": true
+    },
+    "other_requirements": [
+      {
+        "note": "须为在读本科三/四年级或硕士在读（见 education.paths）；非本地学生另须自行办理学生签证",
+        "required": true,
+        "type": "enrollment_proof"
+      }
+    ],
+    "passport_types": {
+      "mainland_china": "eligible",
+      "note": "面向全球学生，无国籍限制；非本地学生须办学生签证入境参与线下部分。"
+    }
+  },
+  "last_verified": "2026-12-07",
+  "program": {
+    "active": true,
+    "authority": "The University of Hong Kong（研究生院）",
+    "country": "中国香港",
+    "country_code": "HK",
+    "id": "hk-hku-summer-research-programme",
+    "name": "香港大学暑期研究计划",
+    "name_en": "HKU Summer Research Programme",
+    "official_url": "https://gradsch.hku.hk/news_and_events/news_and_future_events/summer-research-programme-2026",
+    "program_type": "paid_internship",
+    "region": "asia",
+    "summary": "港大研究生院主办的 10 周密集科研训练，面向全球有志读研的学生：本科三、四年级 CGPA ≥3.6 或硕士（本科一等荣誉）；结业奖学金 HK$10,000，另有上限报销机票与住宿。",
+    "tags": [
+      "paid",
+      "english_required"
+    ]
+  },
+  "risks": [
+    {
+      "description": "门槛为 CGPA ≥3.6 且优先高年级与有科研经历者，竞争激烈；2026 届法律学院不参与，各年参与学院可能变动。",
+      "level": "warning"
+    }
+  ],
+  "schema_version": "0.1.0",
+  "sources": [
+    {
+      "claim": "对象与门槛（本科三/四年级 CGPA ≥3.6、硕士本科一等荣誉、二年级可申但高年级优先）；奖学金 HK$10,000 与机票/住宿各上限 HK$5,000 报销；申请费 HK$300；2026 窗口 01-09 10:00 至 02-09 17:00 HKT；项目期 2026-06-01 至 08-07（第 1–2 周可线上）；英语成绩要求口径；非本地学生签证",
+      "last_verified": "2026-12-07",
+      "name": "Summer Research Programme 2026 — 香港大学研究生院官网页面",
+      "publisher": "The University of Hong Kong",
+      "type": "primary",
+      "url": "https://gradsch.hku.hk/news_and_events/news_and_future_events/summer-research-programme-2026",
+      "verified_by": "eddieye1004"
+    }
+  ],
+  "steps": [
+    {
+      "description": "查港大各学院参与导师与研究方向，确定拟选学院/导师。",
+      "step_no": 1,
+      "title": "选导师方向"
+    },
+    {
+      "description": "窗口内提交申请并缴 HK$300 申请费，上传成绩单、CV、陈述与研究兴趣。",
+      "step_no": 2,
+      "title": "在线申请"
+    },
+    {
+      "description": "3 月底前公布结果；优秀结业者可获港大校长博士奖学金有条件录取资格。",
+      "step_no": 3,
+      "title": "等结果"
+    },
+    {
+      "description": "非本地学生办学生签证；第 1–2 周可线上，其后线下到校。",
+      "step_no": 4,
+      "title": "办签证"
+    },
+    {
+      "description": "10 周密集科研训练，结业后发 HK$10,000 奖学金。",
+      "step_no": 5,
+      "title": "完成项目"
+    }
+  ],
+  "timeline": {
+    "fees": [
+      {
+        "amount": {
+          "currency": "HKD",
+          "local_amount": 300,
+          "note": "不退还"
+        },
+        "item": "申请费",
+        "refundable": false
+      }
+    ],
+    "mechanism": "annual_negotiation",
+    "processing_time": "结果于申请截止后约 7 周（3 月底前）公布。",
+    "quota": null,
+    "quota_note": "官网未公布录取名额；按学院与导师名额评审选拔。",
+    "quota_source": "https://gradsch.hku.hk/news_and_events/news_and_future_events/summer-research-programme-2026",
+    "quota_status": "not_published",
+    "schedule": {
+      "cycle_note": "2026 届节奏：申请 2026-01-09 10:00 HKT 开放、2026-02-09 17:00 HKT 截止，结果 2026 年 3 月底前公布，项目 2026-06-01 至 08-07（第 1–2 周可线上，6 月 15 日起线下）；2027 届日期未公布，预计沿此节奏，以港大研究生院公告为准。",
+      "date_confidence": "inferred",
+      "lead_time_days": 150,
+      "note": "申请窗口约一个月（1 月上旬至 2 月上旬），须提前备齐成绩单与英语成绩。lead_time_days=150 按「窗口前备齐成绩单、英语成绩与陈述」取。",
+      "status": "closed",
+      "type": "annual_cycle"
+    },
+    "windows": [
+      {
+        "close_date": "2026-02-09",
+        "note": "2026 届申请窗口（香港时间）；项目期 2026-06-01 至 08-07，共 10 周。",
+        "open_date": "2026-01-09",
+        "status": "closed",
+        "year": 2026
+      }
+    ]
+  },
+  "verified_by": "eddieye1004",
+  "work_conditions": {
+    "note": "项目期 10 周（港大各参与学院研究方向，2026 届法律学院除外）。结业奖学金 HK$10,000；机票支持上限 HK$5,000、大学住宿支持上限 HK$5,000（均凭票报销；在港居住/就读者仅享住宿支持）；金额可能因预算审批调整。"
+  }
+}

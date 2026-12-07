@@ -1,0 +1,176 @@
+{
+  "documents": [
+    {
+      "name": "合并 PDF 申请包",
+      "note": "动机信 1–2 页 + CV + 官方成绩单（含评分标准说明）+ 推荐信，按官网顺序合并为单个 PDF 上传；无推荐信不审理",
+      "required": true
+    },
+    {
+      "name": "英语证明",
+      "note": "推荐提交（TOEFL/IELTS 或大学语言课证明、写作样本等），非强制",
+      "required": false
+    }
+  ],
+  "eligibility": {
+    "age": {
+      "max": 99,
+      "min": 0,
+      "note": "官网未公布年龄要求（0–99 表示官方无年龄要求，不是未核实）。"
+    },
+    "education": {
+      "enrollment_required": "enrolled",
+      "minimum_level": "bachelor_in_progress",
+      "note": "须为公认大学本科/硕士在读、成绩优异；博士在读仅例外情况可申。项目分布于 7 个系所（含电气工程与自动化系），申请时选 1–3 个项目。",
+      "years_completed": 1
+    },
+    "funds": {
+      "note": "无需自证资金；入选者签带薪研究助理雇佣合同（见 work_conditions）。",
+      "required": false
+    },
+    "language": {
+      "note": "须有优秀的英语能力（官网岗位页原文 excellent command of English）；英语证明推荐提交但非强制（可提交 TOEFL/IELTS 或其他证明方式），故 tests 不登记。",
+      "required": true
+    },
+    "other_requirements": [],
+    "passport_types": {
+      "mainland_china": "eligible",
+      "note": "岗位页面向全球公认大学在读学生，未设国籍限制条款；录取统计中历年有中国高校在读学生入选。注意：隶属俄罗斯/白俄罗斯机构者因欧盟制裁不可受雇（按机构而非国籍，见 risks）。"
+    }
+  },
+  "last_verified": "2026-12-07",
+  "program": {
+    "active": true,
+    "authority": "Aalto University（Aalto Science Institute, AScI）",
+    "country": "芬兰",
+    "country_code": "FI",
+    "id": "fi-aalto-asci-summer-research",
+    "name": "阿尔托大学 AScI 国际暑期科研计划",
+    "name_en": "Aalto Science Institute (AScI) International Summer Research Programme",
+    "official_url": "https://www.aalto.fi/en/aalto-science-institute-asci/aalto-science-institute-international-summer-research-programme",
+    "program_type": "paid_internship",
+    "region": "europe",
+    "summary": "阿尔托大学 AScI 暑期科研：全球本科/硕士生以带薪研究助理身份做 12 周科研（6–8 月），含电气工程与自动化等 7 个系所项目；本科最低月薪 €2,000，另有欧洲外 €800 旅费奖金。",
+    "tags": [
+      "paid",
+      "english_required",
+      "engineering_friendly",
+      "stem_friendly"
+    ]
+  },
+  "risks": [
+    {
+      "description": "竞争极激烈：2026 届约 5,500 份申请竞争约 50 个岗位（岗位页口径为约 50 人）。",
+      "level": "warning"
+    },
+    {
+      "description": "隶属俄罗斯/白俄罗斯机构的申请人因欧盟制裁不可受雇（按机构隶属判定，非按国籍）。",
+      "level": "info"
+    },
+    {
+      "description": "薪资 €2,000/月为现行口径（2025 届官方宣传为 €1,800 起）；2027 届最终数字以 Aalto 当届 FAQ 为准。",
+      "level": "info"
+    }
+  ],
+  "schema_version": "0.1.0",
+  "sources": [
+    {
+      "claim": "2026 届资格与规模：本科/硕士（博士为例外）在读、至少二年级、成绩优异、英语优秀；约 50 个岗位分布于 7 个系所（含电气工程学院）；通常受雇 12 周（6–8 月）；截止 2026-01-31 23:59（UTC+2），入围者 2026 年 2 月在线面试",
+      "last_verified": "2026-12-07",
+      "name": "AScI International Summer Research Programme 2026 — Aalto 大学官方岗位页",
+      "publisher": "Aalto University",
+      "type": "primary",
+      "url": "https://www.aalto.fi/en/open-positions/aalto-science-institute-asci-international-summer-research-programme-2026",
+      "verified_by": "eddieye1004"
+    },
+    {
+      "claim": "申请材料构成与顺序（动机信 1–2 页、CV、官方成绩单含评分说明、推荐信——无推荐信不审理、英语证明推荐非强制）；选 1–3 个项目、仅可提交一份申请",
+      "last_verified": "2026-12-07",
+      "name": "How to Apply for the AScI International Summer Research Programme — Aalto 大学官网",
+      "publisher": "Aalto University",
+      "type": "primary",
+      "url": "https://www.aalto.fi/en/aalto-university-science-institute-asci/how-to-apply-for-the-asci-international-summer-research-programme",
+      "verified_by": "eddieye1004"
+    },
+    {
+      "claim": "Host funding：最低月薪 €2,000 + 旅费奖金；2027 届窗口 2027-01-07 至 01-31、截止 2027-01-31 23:59（UTC+2）",
+      "last_verified": "2026-12-07",
+      "name": "Summer Research Exchange: Aalto University — 多伦多大学 Learning Abroad 官方页",
+      "publisher": "University of Toronto",
+      "type": "secondary",
+      "url": "https://learningabroad.utoronto.ca/experiences/summer-research-exchange-aalto-university/",
+      "verified_by": "eddieye1004"
+    },
+    {
+      "claim": "2027 届：12 周（2027 年 6–8 月）；薪资 €2,000+/月（按学习年限）；申请期 2027-01-07 至 01-31；项目清单 2026 年 12 月中旬发布",
+      "last_verified": "2026-12-07",
+      "name": "Aalto AScI International Summer Research Programme 2027 — 香港大学国际事务处官方新闻页",
+      "publisher": "The University of Hong Kong",
+      "type": "secondary",
+      "url": "https://intlaffairs.hku.hk/news/aalto-university-science-institute-international-summer-research-programme-2027",
+      "verified_by": "eddieye1004"
+    }
+  ],
+  "steps": [
+    {
+      "description": "12 月中旬项目清单发布后选 1–3 个意向项目。",
+      "step_no": 1,
+      "title": "选项目"
+    },
+    {
+      "description": "写动机信、备 CV 与官方成绩单，并提前落实推荐信（须随申请包提交）。",
+      "step_no": 2,
+      "title": "备材料"
+    },
+    {
+      "description": "1 月窗口内经 Aalto 招聘门户提交单个合并 PDF；仅可提交一份申请。",
+      "step_no": 3,
+      "title": "提交申请"
+    },
+    {
+      "description": "入围者 2 月在线面试。",
+      "step_no": 4,
+      "title": "面试"
+    },
+    {
+      "description": "签研究助理雇佣合同，次年 6–8 月在 Otaniemi 校区做 12 周科研，含 1 周带薪假期。",
+      "step_no": 5,
+      "title": "入职"
+    }
+  ],
+  "timeline": {
+    "mechanism": "annual_negotiation",
+    "processing_time": "1 月 31 日截止，2 月面试入围者，录用决定随后发出。",
+    "quota": null,
+    "quota_note": "官网未公布固定名额；2026 届岗位页口径为约 50 个岗位，竞争激烈（约 5,500 份申请）。",
+    "quota_source": "https://www.aalto.fi/en/open-positions/aalto-science-institute-asci-international-summer-research-programme-2026",
+    "quota_status": "not_published",
+    "schedule": {
+      "cycle_note": "2026 届（官网岗位页）：窗口 2026-01-07 至 01-31（截止 23:59 UTC+2），2 月面试；2027 届（多伦多大学、香港大学官方渠道转述 Aalto 当届通知）：2027-01-07 至 01-31，项目清单 2026 年 12 月中旬发布。",
+      "date_confidence": "inferred",
+      "lead_time_days": 30,
+      "note": "窗口仅约 3.5 周且材料含推荐信，须在 12 月项目清单发布后立即备材料。2027 届日期尚未见 aalto.fi 官网页公布，故 date_confidence 记 inferred，具体日期只记在 windows 的当届记录并注明转述出处。",
+      "status": "upcoming",
+      "type": "annual_cycle"
+    },
+    "windows": [
+      {
+        "close_date": "2026-01-31",
+        "note": "2026 届窗口（官网岗位页：截止 2026-01-31 23:59 UTC+2）；约 50 个岗位。",
+        "open_date": "2026-01-07",
+        "status": "closed",
+        "year": 2026
+      },
+      {
+        "close_date": "2027-01-31",
+        "note": "2027 届窗口（多伦多大学/香港大学官方渠道转述 Aalto 当届通知）；项目期 2027 年 6–8 月共 12 周。",
+        "open_date": "2027-01-07",
+        "status": "upcoming",
+        "year": 2027
+      }
+    ]
+  },
+  "verified_by": "eddieye1004",
+  "work_conditions": {
+    "note": "项目期 12 周（6–8 月，Otaniemi 校区）。带薪研究助理雇佣：本科最低月薪 €2,000（硕士/博士更高，按学习年限）；旅费奖金 €400（欧洲内）/€800（欧洲外）；含 1 周带薪假期。薪资数字为 Aalto 官方 FAQ 口径，经多伦多大学、香港大学等官方渠道转述一致；本轮未直读到 aalto.fi FAQ 页，下轮保鲜轮检复核。"
+  }
+}

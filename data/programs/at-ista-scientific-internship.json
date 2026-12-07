@@ -1,0 +1,158 @@
+{
+  "documents": [
+    {
+      "name": "自我介绍 + CV（发送课题组）",
+      "note": "邮件发送意向组长/资深科学家，含拟实习起止日期",
+      "required": true
+    },
+    {
+      "name": "门户注册",
+      "note": "须于开始日期至少 2 个月前在 ISTA 门户完成注册",
+      "required": true
+    }
+  ],
+  "eligibility": {
+    "age": {
+      "max": 99,
+      "min": 0,
+      "note": "官网未公布年龄要求（0–99 表示官方无年龄要求，不是未核实）。"
+    },
+    "education": {
+      "minimum_level": "bachelor_in_progress",
+      "paths": [
+        {
+          "level": "bachelor_in_progress",
+          "enrollment": "enrolled",
+          "note": "在读路径：正攻读自然科学、计算机科学、数学或相关领域的本科/硕士学位（官网原文 pursuing a bachelor's or master's）。"
+        },
+        {
+          "level": "bachelor_completed",
+          "enrollment": "graduated",
+          "note": "已毕业路径（本科）：已持有相关领域本科学位（官网原文 holding a bachelor's or master's）。"
+        },
+        {
+          "level": "master",
+          "enrollment": "graduated",
+          "note": "已毕业路径（硕士）：已持有相关领域硕士学位。"
+        }
+      ],
+      "note": "正攻读或已持有自然科学、计算机科学、数学或相关领域的本科/硕士学位；由目标课题组组长遴选，须经组内资金与 Academic Affairs 批准。"
+    },
+    "funds": {
+      "note": "无需自证资金；实习为带薪雇佣（见 work_conditions）。官网明示无申请费与处理费。",
+      "required": false
+    },
+    "language": {
+      "note": "官网未设语言考试门槛；申请材料与沟通使用英语（未公布考试要求，故记 required=false）。",
+      "required": false
+    },
+    "other_requirements": [],
+    "passport_types": {
+      "mainland_china": "eligible",
+      "hong_kong_china": "eligible",
+      "taiwan_china": "eligible",
+      "note": "官网明示接受任何国家的学生申请；非欧盟/EEA/瑞士公民录取后需工作签证，ISTA 随 offer 提供签证信息。资格审查含 ISTA 科研安全政策（针对受欧盟制裁机构的隶属关系，官网强调非按国籍判定）。"
+    }
+  },
+  "last_verified": "2026-12-07",
+  "program": {
+    "active": true,
+    "authority": "Institute of Science and Technology Austria (ISTA)",
+    "country": "奥地利",
+    "country_code": "AT",
+    "id": "at-ista-scientific-internship",
+    "name": "ISTA 科学实习（全年滚动）",
+    "name_en": "ISTA Scientific Internship",
+    "official_url": "https://phd.pages.ista.ac.at/scientific-internships/",
+    "program_type": "paid_internship",
+    "region": "europe",
+    "summary": "ISTA 全年滚动科研实习：全球本科/硕士在读或已毕业者可直接联系课题组，实习 2 个月至 1 年，签雇佣合同，最低月薪 €1,583（毛）。其暑期专项 ISTernship 2026、2027 两届暂停，勿混淆。",
+    "tags": [
+      "paid",
+      "rolling",
+      "english_required",
+      "stem_friendly"
+    ]
+  },
+  "risks": [
+    {
+      "description": "暑期专项 ISTernship Summer Fellowship 2026、2027 两届暂停招生；本条目为全年滚动的 Scientific Internship，两者勿混淆。",
+      "level": "info"
+    },
+    {
+      "description": "录取取决于单个课题组的资金与名额，无统一评审通道，须逐组联系。",
+      "level": "warning"
+    }
+  ],
+  "schema_version": "0.1.0",
+  "sources": [
+    {
+      "claim": "面向任何国家学生；本科/硕士在读或已持有学位；实习 2 个月至 1 年；雇佣合同最低月薪 €1,583（毛）；全年滚动、无中央截止、直接联系组长；开始日期提前量（至少 2 个月、建议 4 个月）；无申请费；非欧盟签证与科研安全政策口径",
+      "last_verified": "2026-12-07",
+      "name": "Scientific Internships — ISTA 官网页面",
+      "publisher": "Institute of Science and Technology Austria",
+      "type": "primary",
+      "url": "https://phd.pages.ista.ac.at/scientific-internships/",
+      "verified_by": "eddieye1004"
+    }
+  ],
+  "steps": [
+    {
+      "description": "在 ISTA 官网查研究组，确定意向组长/资深科学家。",
+      "step_no": 1,
+      "title": "选课题组"
+    },
+    {
+      "description": "邮件附自我介绍、CV 与拟实习日期联系组长；开始日期至少提前 2 个月（建议 4 个月）。",
+      "step_no": 2,
+      "title": "直接联系"
+    },
+    {
+      "description": "组长遴选，经 Academic Affairs 批准后发 offer。",
+      "step_no": 3,
+      "title": "遴选与批准"
+    },
+    {
+      "description": "开始前至少 2 个月完成门户注册；非欧盟公民按 offer 所附信息办工作签证。",
+      "step_no": 4,
+      "title": "门户注册与签证"
+    },
+    {
+      "description": "签雇佣合同，实习 2 个月至 1 年；校内公寓视供应情况有偿提供。",
+      "step_no": 5,
+      "title": "入职实习"
+    }
+  ],
+  "timeline": {
+    "mechanism": "rolling",
+    "processing_time": "无统一评审周期；由课题组逐个处理，门户注册须于开始日期至少 2 个月前完成。",
+    "quota": null,
+    "quota_note": "无固定名额公布；各课题组按资金与名额逐个遴选。",
+    "quota_source": "https://phd.pages.ista.ac.at/scientific-internships/",
+    "quota_status": "not_published",
+    "schedule": {
+      "date_confidence": "unknown",
+      "lead_time_days": 120,
+      "note": "rolling：全年滚动申请、无中央截止日；date_confidence 记 unknown 是因为没有窗口、不存在日期可信度问题。lead_time_days=120 依据官网建议：开始日期至少提前 2 个月、建议提前 4 个月联系课题组。",
+      "status": "always_open",
+      "type": "rolling"
+    },
+    "windows": [
+      {
+        "year": 2026,
+        "status": "open",
+        "note": "全年滚动受理，无固定开放窗口；课题组逐个遴选，开始日期至少提前 2 个月（建议 4 个月）。"
+      },
+      {
+        "year": 2027,
+        "status": "unknown",
+        "note": "滚动制没有年度窗口，规则按 ISTA 官网当期版本执行。"
+      }
+    ]
+  },
+  "verified_by": "eddieye1004",
+  "work_conditions": {
+    "max_stay_months": 12,
+    "note": "实习期 2 个月至 1 年（自然科学、计算机科学、数学及相关领域）。雇佣合同，最低月薪 €1,583（毛）；实习期间不得同时有其他雇佣/资助；校内公寓视供应情况有偿提供。"
+  }
+}

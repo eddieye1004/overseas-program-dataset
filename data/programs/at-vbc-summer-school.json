@@ -1,0 +1,164 @@
+{
+  "documents": [
+    {
+      "name": "CV（≤2 页）",
+      "note": "全英文",
+      "required": true
+    },
+    {
+      "name": "成绩单（已修全部学年）",
+      "note": "非官方成绩单可接受；须英文（可自行翻译，无需公证）",
+      "required": true
+    },
+    {
+      "name": "在读证明（本学年 + 下一学年）",
+      "note": "学生卡不接受；文件须英文",
+      "required": true
+    },
+    {
+      "name": "两名推荐人姓名与联系方式",
+      "note": "申请时不交推荐信；Open Program 至少一名推荐人须为科研经历的导师",
+      "required": true
+    }
+  ],
+  "eligibility": {
+    "age": {
+      "max": 99,
+      "min": 0,
+      "note": "无严格年龄限制（0–99 表示官方无年龄要求，不是未核实）；须为本科/硕士在读（已入读或已完成博士者不可）。"
+    },
+    "education": {
+      "enrollment_required": "enrolled",
+      "minimum_level": "bachelor_in_progress",
+      "note": "专业为生命科学或直接相关领域（含与分子/细胞生物学相连的计算/AI 方向）；Open Program 另须 ≥3 个月实验室或科研项目经验；项目结束前毕业者不可申请（须仍在读至项目结束）。",
+      "years_completed": 2
+    },
+    "funds": {
+      "note": "无申请费；入选者获津贴与住宿、交通、签证费支持（见 work_conditions），无需自证资金。",
+      "required": false
+    },
+    "language": {
+      "note": "项目以英语进行，须有熟练的英语听说读写能力；明确不要求 IELTS/TOEFL 等正式证书，且不应上传。",
+      "required": false
+    },
+    "other_requirements": [
+      {
+        "note": "须提交本学年与下一学年在读证明（学生卡不接受）；另须全程参加（2027-07-01 至 08-31），不接受部分参加；申请分 Part 1 在线表与 Part 2 PDF 两部分，缺一不审；两赛道不可同申（同申双取消资格）",
+        "required": true,
+        "type": "enrollment_proof"
+      }
+    ],
+    "passport_types": {
+      "mainland_china": "eligible",
+      "note": "Open Program 无国籍限制，官网明确将中国本科三/四年级列为对等学段；另一赛道 Talents for Future 限特定国家名单（中国不在内），大陆学生走 Open Program。"
+    }
+  },
+  "last_verified": "2026-12-07",
+  "program": {
+    "active": true,
+    "authority": "Vienna BioCenter（VBC）",
+    "country": "奥地利",
+    "country_code": "AT",
+    "id": "at-vbc-summer-school",
+    "name": "维也纳生物中心暑期学校",
+    "name_en": "Vienna BioCenter Summer School",
+    "official_url": "https://training.vbc.ac.at/how-to-apply/",
+    "program_type": "paid_internship",
+    "region": "europe",
+    "summary": "维也纳生物中心 9 周暑期科研学校（Open Program）：面向全球生命科学本科生，须修满 2 年且开学时仍在读、具 ≥3 个月实验室经验；每月津贴约 €820（净），住宿、交通与签证费全包。",
+    "tags": [
+      "paid",
+      "english_required",
+      "stem_friendly"
+    ]
+  },
+  "risks": [
+    {
+      "description": "领域限定生命科学及直接相关方向（含生物信息/计算生物）；纯电气/工程背景无对口实验室时不可申。",
+      "level": "warning"
+    },
+    {
+      "description": "Talents for Future 赛道（2027-06-01 起，3 个月）限特定国家名单，中国不在内；大陆学生只能走 Open Program。",
+      "level": "info"
+    }
+  ],
+  "schema_version": "0.1.0",
+  "sources": [
+    {
+      "claim": "Open Program 资格：2027-06-30 前修满 ≥2 年、项目开始时仍在读、生命科学或直接相关领域、≥3 个月实验室经验；明确列中国本科三/四年级为对等学段；门户 2026-11-17 12:00 开放、2027-01-11 23:00 CET 截止、2027-03-01 出结果；项目 2027-07-01 至 08-31 全程参加；两部分申请与 u:account 注册",
+      "last_verified": "2026-12-07",
+      "name": "How to Apply — Vienna BioCenter Summer School 官网申请页",
+      "publisher": "Vienna BioCenter",
+      "type": "primary",
+      "url": "https://training.vbc.ac.at/how-to-apply/",
+      "verified_by": "eddieye1004"
+    },
+    {
+      "claim": "资助构成：月津贴约 €820（净）、学生公寓全包、维也纳交通卡、往返旅费报销、签证费覆盖、雇佣合同含医疗保险、无申请费；Open Program 无国籍限制；材料清单与在读证明口径",
+      "last_verified": "2026-12-07",
+      "name": "Application FAQs — Vienna BioCenter Summer School 官网 FAQ",
+      "publisher": "Vienna BioCenter",
+      "type": "primary",
+      "url": "https://training.vbc.ac.at/summer-school/application-faqs/",
+      "verified_by": "eddieye1004"
+    }
+  ],
+  "steps": [
+    {
+      "description": "在维也纳大学注册 u:account。",
+      "step_no": 1,
+      "title": "注册账号"
+    },
+    {
+      "description": "填写个人信息、学术背景、科研经历并排序实验室志愿。",
+      "step_no": 2,
+      "title": "Part 1 在线表"
+    },
+    {
+      "description": "下载并填写 PDF 表格，在截止前上传；两部分缺一不审。",
+      "step_no": 3,
+      "title": "Part 2 PDF"
+    },
+    {
+      "description": "2027-03-01 公布；入选者签雇佣合同（含医疗保险）。",
+      "step_no": 4,
+      "title": "等结果"
+    },
+    {
+      "description": "2027-07-01 至 08-31 全程参加；住宿、交通卡、旅费与签证费由项目承担。",
+      "step_no": 5,
+      "title": "赴维也纳"
+    }
+  ],
+  "timeline": {
+    "mechanism": "annual_negotiation",
+    "processing_time": "截止后约 7 周出结果（2027 届为 2027-03-01）。",
+    "quota": null,
+    "quota_note": "官网未公布录取名额；按实验室志愿与评审选拔。",
+    "quota_source": "https://training.vbc.ac.at/how-to-apply/",
+    "quota_status": "not_published",
+    "schedule": {
+      "close_date": "2027-01-11",
+      "cycle_note": "2027 届：门户 2026-11-17 12:00 开放，2027-01-11 23:00 CET 截止，2027-03-01 出结果；项目 2027-07-01 至 08-31（9 周）。",
+      "date_confidence": "confirmed",
+      "lead_time_days": 60,
+      "note": "当前正值 2027 届申请窗口（截至 2027-01-11 23:00 CET）；须经维也纳大学 u:account 注册后提交两部分申请。lead_time_days=60 按备齐成绩单与双学年在读证明取。",
+      "open_date": "2026-11-17",
+      "status": "open",
+      "type": "annual_cycle"
+    },
+    "windows": [
+      {
+        "close_date": "2027-01-11",
+        "note": "2027 届申请窗口；项目期 2027-07-01 至 08-31，结果 2027-03-01 公布。",
+        "open_date": "2026-11-17",
+        "status": "open",
+        "year": 2027
+      }
+    ]
+  },
+  "verified_by": "eddieye1004",
+  "work_conditions": {
+    "note": "项目期 9 周（2027-07-01 至 08-31），生命科学及直接相关领域（含计算生物/生物信息/AI 生物医学）。每月津贴约 €820（净）；学生公寓住宿全包；维也纳公共交通卡；往返维也纳旅费报销；签证费覆盖；医疗保险经雇佣合同覆盖。无申请费。"
+  }
+}

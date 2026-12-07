@@ -1,0 +1,188 @@
+{
+  "documents": [
+    {
+      "name": "在线申请表（SFP Online 系统）",
+      "note": "全部申请材料经 SFP Online 提交",
+      "required": true
+    },
+    {
+      "name": "研究计划（学生撰写）",
+      "note": "须先取得 Caltech 教员同意担任导师；计划上传至申请系统",
+      "required": true
+    },
+    {
+      "name": "非官方成绩单",
+      "note": "仅校外访问申请人需要；须体现 GPA ≥2.5/4.0",
+      "required": true
+    },
+    {
+      "name": "推荐信",
+      "note": "与申请同日截止（2 月 22 日），须提前录入推荐人信息",
+      "required": true
+    }
+  ],
+  "eligibility": {
+    "age": {
+      "max": 99,
+      "min": 0,
+      "note": "官网未公布年龄要求（0–99 表示官方无年龄要求，不是未核实）；资格以在读本科身份为准。"
+    },
+    "education": {
+      "enrollment_required": "enrolled",
+      "minimum_level": "bachelor_in_progress",
+      "note": "本硕连读学生仅在本科毕业证未授予前可申请。",
+      "paths": [
+        {
+          "enrollment": "enrolled",
+          "level": "bachelor_in_progress",
+          "note": "校外访问学生（含国际生）：在学位授予机构注册的在读本科生，秋季学期可正常注册；GPA ≥2.5/4.0；至少完成 2 个学期（semester 制）或 3 个 quarter；无学术/纪律处分；高中在读（含双学分）不可。申请前须先取得一位 Caltech 教员同意担任导师并共同完成研究计划。"
+        },
+        {
+          "enrollment": "enrolled",
+          "level": "bachelor_in_progress",
+          "note": "交换项目学生：冰岛大学及剑桥大学四所学院（St John's、St Catherine's、Corpus Christi、Pembroke）学生只能经各自交换项目通道申请。"
+        }
+      ]
+    },
+    "funds": {
+      "note": "无需自证资金；项目发放奖学金（见 work_conditions）。住宿不含在奖学金内，须自理（可经 SFP 办公室申请，名额有限）。",
+      "required": false
+    },
+    "language": {
+      "note": "官网未设语言考试门槛；申请、研究计划与导师沟通全程使用英语（未公布考试要求，故记 required=false）。",
+      "required": false
+    },
+    "other_requirements": [
+      {
+        "note": "须在学位授予机构注册在读；高中在读（含双学分课程）不可申请",
+        "required": true,
+        "type": "enrollment_proof"
+      }
+    ],
+    "passport_types": {
+      "mainland_china": "eligible",
+      "note": "国际生可申请 Caltech 校内 SURF，录取后校方提供 F-1/J-1 签证办理指引；但 JPL（喷气推进实验室）岗位仅限美国公民与永久居民。已在美国高校就读的 F-1/J-1 学生须先取得 CPT/OPT 或 Academic Training 批准方可开始。"
+    }
+  },
+  "last_verified": "2026-12-07",
+  "program": {
+    "active": true,
+    "authority": "California Institute of Technology（Student-Faculty Programs 办公室）",
+    "country": "美国",
+    "country_code": "US",
+    "id": "us-caltech-surf",
+    "name": "加州理工学院 SURF 暑期本科科研",
+    "name_en": "Caltech Summer Undergraduate Research Fellowships (SURF)",
+    "official_url": "https://sfp.caltech.edu/undergraduate-research/programs/surf",
+    "program_type": "paid_internship",
+    "region": "north_america",
+    "summary": "加州理工标志性暑期科研：本科生在导师指导下做 10 周全职研究并获奖学金；国际生可申请校内项目（JPL 岗位限美国公民/绿卡）。申请前必须先取得 Caltech 教员同意担任导师。",
+    "tags": [
+      "paid",
+      "english_required",
+      "stem_friendly"
+    ]
+  },
+  "risks": [
+    {
+      "description": "JPL 岗位对国际生关闭：选岗时只能选 Caltech 校内项目。",
+      "level": "warning"
+    },
+    {
+      "description": "导师同意是申请前置条件：没有 Caltech 教员同意即无法完成申请，联系导师须提前数月。",
+      "level": "warning"
+    }
+  ],
+  "schema_version": "0.1.0",
+  "sources": [
+    {
+      "claim": "访问学生（含国际生）资格：GPA ≥2.5/4.0、完成 2 学期或 3 quarter、无处分、高中在读不可；国际生可做校内项目、JPL 限美国公民/绿卡；F-1/J-1 在美学生的工作授权要求；项目期望（全职 10 周、两份中期报告、摘要、技术报告、结题口头报告）",
+      "last_verified": "2026-12-07",
+      "name": "SURF Eligibility Requirements — Caltech Student-Faculty Programs",
+      "publisher": "California Institute of Technology",
+      "type": "primary",
+      "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf/eligibility_requirements",
+      "verified_by": "eddieye1004"
+    },
+    {
+      "claim": "2027 届奖学金 $8,354/10 周（原文：In 2027, Fellows will receive an $8,354 award for the ten-week period）",
+      "last_verified": "2026-12-07",
+      "name": "SURF at Caltech — Caltech Student-Faculty Programs 项目主页",
+      "publisher": "California Institute of Technology",
+      "type": "primary",
+      "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf",
+      "verified_by": "eddieye1004"
+    },
+    {
+      "claim": "申请与推荐信均于 2 月 22 日截止；材料构成（在线申请、研究计划、访问学生非官方成绩单）；页面挂有 SURF 2027 申请门户链接",
+      "last_verified": "2026-12-07",
+      "name": "SURF Application Information — Caltech Student-Faculty Programs",
+      "publisher": "California Institute of Technology",
+      "type": "primary",
+      "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf/application_information",
+      "verified_by": "eddieye1004"
+    }
+  ],
+  "steps": [
+    {
+      "description": "浏览 Caltech 教员研究方向，联系教员并取得担任导师的同意，共同确定研究课题。",
+      "step_no": 1,
+      "title": "找导师"
+    },
+    {
+      "description": "按 SURF 要求撰写研究计划并上传 SFP Online。",
+      "step_no": 2,
+      "title": "写研究计划"
+    },
+    {
+      "description": "在 2 月 22 日前经 SFP Online 提交申请与成绩单（访问学生），并录入推荐人信息。",
+      "step_no": 3,
+      "title": "提交申请"
+    },
+    {
+      "description": "4 月 1 日邮件公布录取；国际生按录取指引办理 F-1/J-1 签证。",
+      "step_no": 4,
+      "title": "等结果"
+    },
+    {
+      "description": "夏季在校全职研究 10 周，交两份中期报告、摘要与技术报告，并作结题口头报告。",
+      "step_no": 5,
+      "title": "完成项目"
+    }
+  ],
+  "timeline": {
+    "mechanism": "annual_negotiation",
+    "processing_time": "申请截止 2 月 22 日，录取结果 4 月 1 日以邮件公布；项目期为当年夏季连续 10 周。",
+    "quota": null,
+    "quota_note": "官网未公布录取名额总数；按导师匹配与教员评审选拔。",
+    "quota_source": "https://sfp.caltech.edu/undergraduate-research/programs/surf",
+    "quota_status": "not_published",
+    "schedule": {
+      "close_date": "2027-02-22",
+      "cycle_note": "历年固定节奏：申请与推荐信均于 2 月 22 日截止（2026 届为 2026-02-22 23:59 PST）；录取结果于 4 月 1 日公布。",
+      "date_confidence": "confirmed",
+      "lead_time_days": 120,
+      "note": "2027 届申请门户已开放（官网申请信息页挂有 SURF 2027 门户链接），截止 2027-02-22（官网仅写 2 月 22 日，年份由 2027 门户确定）；因须提前取得导师同意，实际准备应提前数月联系教员。lead_time_days=120 按联系导师+共拟计划的实际耗时取。",
+      "status": "open",
+      "type": "annual_cycle"
+    },
+    "windows": [
+      {
+        "close_date": "2027-02-22",
+        "note": "2027 届 SURF 申请与推荐信截止日（官网申请信息页：Applications are due February 22，页面已挂 2027 门户）；奖学金 $8,354/10 周；结果 2027-04-01 公布。",
+        "status": "open",
+        "year": 2027
+      },
+      {
+        "close_date": "2026-02-22",
+        "note": "2026 届截止 2026-02-22 23:59 PST；奖学金 $8,110/10 周。",
+        "status": "closed",
+        "year": 2026
+      }
+    ]
+  },
+  "verified_by": "eddieye1004",
+  "work_conditions": {
+    "note": "项目期 10 周（全职、在校，理工全学科，以 Caltech 教员课题为准）。2027 届奖学金 $8,354/10 周（2026 届为 $8,110）；住宿不含，须自理；期间不得修课或兼职，不接受远程。"
+  }
+}
