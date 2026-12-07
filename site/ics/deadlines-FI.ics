@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//overseas-program-dataset//tool-site-v1//CN
+BEGIN:VEVENT
+UID:fi-aalto-asci-summer-research-2027@overseas-dataset
+DTSTAMP:20261207T102453Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270101
+SUMMARY:预计·未官宣 阿尔托大学 AScI 国际暑期科研计划 截止（预计月份）
+DESCRIPTION:官方链接：https://www.aalto.fi/en/aalto-science-institute-asci/aalto-science-institute-international-summer-research-programme；以官网公告为准。备材料提前量 lead_time_days=30（备材料参考，不改变提醒档位）。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:deadline-14d
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:deadline-3d
+END:VALARM
+END:VEVENT
+END:VCALENDAR

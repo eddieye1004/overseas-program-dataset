@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//overseas-program-dataset//tool-site-v1//CN
+BEGIN:VEVENT
+UID:at-vbc-summer-school-2027@overseas-dataset
+DTSTAMP:20261207T102453Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270111
+SUMMARY:维也纳生物中心暑期学校 截止
+DESCRIPTION:官方链接：https://training.vbc.ac.at/how-to-apply/；以官网公告为准。备材料提前量 lead_time_days=60（备材料参考，不改变提醒档位）。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:deadline-14d
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:deadline-3d
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-caltech-surf-2027@overseas-dataset
+DTSTAMP:20261207T102453Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270222
+SUMMARY:加州理工学院 SURF 暑期本科科研 截止
+DESCRIPTION:官方链接：https://sfp.caltech.edu/undergraduate-research/programs/surf；以官网公告为准。备材料提前量 lead_time_days=120（备材料参考，不改变提醒档位）。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:deadline-14d
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:deadline-3d
+END:VALARM
+END:VEVENT
+END:VCALENDAR

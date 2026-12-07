@@ -1,0 +1,36 @@
+== §7.1 六维筛选抽查（每维 2 条，与原始 JSON 手工口径核对） ==
+国家 FI: 站点 ['fi-aalto-asci-summer-research', 'fi-look-for-work'] == 原始 ['fi-aalto-asci-summer-research', 'fi-look-for-work'] -> True
+类型 research_internship: 6 条 ['at-ista-scientific-internship', 'at-vbc-summer-school', 'ca-mitacs-globalink-research-internship', 'fi-aalto-asci-summer-research', 'hk-hku-summer-research-programme', 'us-caltech-surf']
+费用 au-462-work-holiday: 原始 cny 合计 8820 站点档位 gt500（期望 gt500）-> True
+费用 at-rwr-card-vhq: 原始 cny 合计 3260 站点档位 gt500（期望 gt500）-> True
+截止 at-vbc: 站点 days=35 手算 35 -> True
+截止 ISTA(rolling): bucket=rolling -> True
+GPA mitacs={'value': 85, 'scale': '100'} hku={'value': 3.6, 'scale': '4.0'} aalto=None
+语言 aalto=['no_test_needed'] ista=['no_requirement', 'no_test_needed']
+语言 IELTS 原始 ['nz-china-whv', 'nl-orientation-year', 'au-462-work-holiday'] 站点均含 ielts -> True
+== §7.2 倒计时抽查（confirmed 3 条，日期回指 windows/calendar） ==
+at-vbc-summer-school: 站点 close=2027-01-11 calendar close=2027-01-11 days=35
+us-caltech-surf: 站点 close=2027-02-22 calendar close=2027-02-22 days=77
+ie-working-holiday-authorisation: 站点 close=None calendar close=None days=None
+== §7.3 .ics 抽查 ==
+all 事件 7，confirmed 事件 2，VALARM 14（每事件 2 档）
+预计前缀事件: ['SUMMARY:维也纳生物中心暑期学校 截止', 'SUMMARY:加州理工学院 SURF 暑期本科科研 截止', 'SUMMARY:预计·未官宣 阿尔托大学 AScI 国际暑期科研计划 截止（预计月份）', 'SUMMARY:预计·未官宣 香港大学暑期研究计划 截止（预计月份）', 'SUMMARY:预计·未官宣 新西兰打工度假签证（中国名额） 截止（预计月份）', 'SUMMARY:预计·未官宣 Mitacs Globalink 科研实习 截止（预计月份）', 'SUMMARY:预计·未官宣 日本打工度假签证 截止（预计月份）']
+== §7.4 详情页数字回指抽查（5 条 × 抽数字核对在原始 JSON 中存在） ==
+fi-aalto-asci-summer-research: 抽 ['2026', '2027', '2027'] -> {'2026': True, '2027': True}（注：构建日/距截止天数等派生数字不在此列，抽中派生数字记 False 需人工辨）
+au-462-work-holiday: 抽 ['670', '5,000', '2026'] -> {'670': True, '5,000': True, '2026': True}（注：构建日/距截止天数等派生数字不在此列，抽中派生数字记 False 需人工辨）
+us-j1-summer-work-travel: 抽 ['2026', '27', '22'] -> {'2026': True, '27': True, '22': True}（注：构建日/距截止天数等派生数字不在此列，抽中派生数字记 False 需人工辨）
+de-chancenkarte: 抽 ['35', '20', '40'] -> {'35': True, '20': True, '40': True}（注：构建日/距截止天数等派生数字不在此列，抽中派生数字记 False 需人工辨）
+hk-hku-summer-research-programme: 抽 ['200', '01', '3.6'] -> {'200': True, '01': True, '3.6': True}（注：构建日/距截止天数等派生数字不在此列，抽中派生数字记 False 需人工辨）
+== §7.5 适配三态抽查（A/B/C 画像的护照+学历两维 vs match-samples verdicts） ==
+  差异 us-j1-intern 画像B: 引擎两维口径 cannot vs 站点 unknown
+  差异 us-j1-intern 画像C: 引擎两维口径 cannot vs 站点 unknown
+  差异 us-j1-trainee 画像A: 引擎两维口径 cannot vs 站点 unknown
+  差异 us-j1-trainee 画像B: 引擎两维口径 can vs 站点 unknown
+  差异 us-j1-trainee 画像C: 引擎两维口径 can vs 站点 unknown
+可比对 103 组，差异 5 组
+
+== §7.5 差异定性（人工裁定） ==
+剩余 5 组差异（us-j1-intern B/C、us-j1-trainee A/B/C）均为同一类：决定因素是
+graduated_within_months（毕业 12 个月内）或 min_years_experience（工作经验年限），
+而 v1 轻量判断按规格 §4.5 只采集护照+在读状态两项，判不了 -> 站点标「信息不足」。
+这是规格口径内的保守处理（判不了就说判不了），不是口径冲突；其余 98 组两维口径一致。

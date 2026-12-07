@@ -1,0 +1,55 @@
+{
+ "built_at": "20261207T102453Z",
+ "build_date": "2026-12-07",
+ "source": "overseas-program-dataset@b8fb7de",
+ "programs": 47,
+ "fee_coverage": 26,
+ "assertions": [
+  {
+   "id": "at-vbc-summer-school",
+   "check": "confirmed close_date vs calendar.json",
+   "derived": "2027-01-11",
+   "calendar": "2027-01-11",
+   "pass": true
+  },
+  {
+   "id": "au-462-work-holiday",
+   "check": "confirmed close_date vs calendar.json",
+   "derived": "2026-06-25",
+   "calendar": "2026-06-25",
+   "pass": true
+  },
+  {
+   "id": "ie-working-holiday-authorisation",
+   "check": "confirmed close_date vs calendar.json",
+   "derived": null,
+   "calendar": null,
+   "pass": true
+  },
+  {
+   "id": "uk-youth-mobility-scheme",
+   "check": "confirmed close_date vs calendar.json",
+   "derived": "2026-07-16",
+   "calendar": "2026-07-16",
+   "pass": true
+  },
+  {
+   "id": "us-caltech-surf",
+   "check": "confirmed close_date vs calendar.json",
+   "derived": "2027-02-22",
+   "calendar": "2027-02-22",
+   "pass": true
+  }
+ ],
+ "ics_files": {
+  "deadlines-all.ics": 7,
+  "deadlines-confirmed.ics": 2,
+  "deadlines-AT.ics": 1,
+  "deadlines-CA.ics": 1,
+  "deadlines-FI.ics": 1,
+  "deadlines-HK.ics": 1,
+  "deadlines-JP.ics": 1,
+  "deadlines-NZ.ics": 1,
+  "deadlines-US.ics": 1
+ }
+}

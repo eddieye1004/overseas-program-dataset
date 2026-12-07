@@ -1,0 +1,18 @@
+body { font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; margin: 2rem auto; max-width: 960px; padding: 0 1rem; color: #1a1a1a; line-height: 1.55; }
+h1 { font-size: 1.6rem; } h2 { font-size: 1.2rem; margin-top: 2rem; } h3 { font-size: 1rem; margin: .4rem 0; }
+.sub, .hint { color: #666; font-size: .85rem; }
+#filters { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 1rem; border: 1px solid #ddd; padding: 1rem; border-radius: 8px; }
+#filters label { display: block; font-size: .9rem; }
+#match-panel { border: 1px solid #ddd; padding: .5rem 1rem 1rem; border-radius: 8px; margin-bottom: 1rem; }
+.card { border: 1px solid #e2e2e2; border-radius: 8px; padding: .8rem 1rem; margin: .6rem 0; }
+.card .meta { color: #555; font-size: .9rem; margin: .2rem 0; }
+.card .dl { font-weight: 600; margin: .2rem 0; }
+.card .fund { color: #333; font-size: .92rem; }
+.card .sum { color: #555; font-size: .9rem; }
+.badge { background: #eef; border-radius: 4px; padding: 0 .4em; font-size: .82rem; }
+.badge.ok { background: #e2f2e2; } .badge.no { background: #f7e0e0; }
+.match { border-radius: 4px; padding: 0 .4em; font-size: .82rem; }
+.m-can { background: #e2f2e2; } .m-cannot { background: #f7e0e0; } .m-unknown { background: #f3ead2; }
+table { border-collapse: collapse; } th, td { border: 1px solid #ddd; padding: .3rem .6rem; text-align: left; font-size: .92rem; }
+.dl { font-weight: 600; }
+input[type="search"] { width: 100%; box-sizing: border-box; }

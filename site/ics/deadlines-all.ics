@@ -1,0 +1,130 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//overseas-program-dataset//tool-site-v1//CN
+BEGIN:VEVENT
+UID:at-vbc-summer-school-2027@overseas-dataset
+DTSTAMP:20261207T102453Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270111
+SUMMARY:维也纳生物中心暑期学校 截止
+DESCRIPTION:官方链接：https://training.vbc.ac.at/how-to-apply/；以官网公告为准。备材料提前量 lead_time_days=60（备材料参考，不改变提醒档位）。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:deadline-14d
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:deadline-3d
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-caltech-surf-2027@overseas-dataset
+DTSTAMP:20261207T102453Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270222
+SUMMARY:加州理工学院 SURF 暑期本科科研 截止
+DESCRIPTION:官方链接：https://sfp.caltech.edu/undergraduate-research/programs/surf；以官网公告为准。备材料提前量 lead_time_days=120（备材料参考，不改变提醒档位）。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:deadline-14d
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:deadline-3d
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fi-aalto-asci-summer-research-2027@overseas-dataset
+DTSTAMP:20261207T102453Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270101
+SUMMARY:预计·未官宣 阿尔托大学 AScI 国际暑期科研计划 截止（预计月份）
+DESCRIPTION:官方链接：https://www.aalto.fi/en/aalto-science-institute-asci/aalto-science-institute-international-summer-research-programme；以官网公告为准。备材料提前量 lead_time_days=30（备材料参考，不改变提醒档位）。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:deadline-14d
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:deadline-3d
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-hku-summer-research-programme-2027@overseas-dataset
+DTSTAMP:20261207T102453Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270201
+SUMMARY:预计·未官宣 香港大学暑期研究计划 截止（预计月份）
+DESCRIPTION:官方链接：https://gradsch.hku.hk/news_and_events/news_and_future_events/summer-research-programme-2026；以官网公告为准。备材料提前量 lead_time_days=150（备材料参考，不改变提醒档位）。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:deadline-14d
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:deadline-3d
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nz-china-whv-2027@overseas-dataset
+DTSTAMP:20261207T102453Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270701
+SUMMARY:预计·未官宣 新西兰打工度假签证（中国名额） 截止（预计月份）
+DESCRIPTION:官方链接：https://www.immigration.govt.nz/visas/china-working-holiday-visa/；以官网公告为准。备材料提前量 lead_time_days=60（备材料参考，不改变提醒档位）。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:deadline-14d
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:deadline-3d
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-mitacs-globalink-research-internship-2027@overseas-dataset
+DTSTAMP:20261207T102453Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270901
+SUMMARY:预计·未官宣 Mitacs Globalink 科研实习 截止（预计月份）
+DESCRIPTION:官方链接：https://www.mitacs.ca/en/programs/globalink/globalink-research-internship；以官网公告为准。备材料提前量 lead_time_days=240（备材料参考，不改变提醒档位）。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:deadline-14d
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:deadline-3d
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-working-holiday-2027@overseas-dataset
+DTSTAMP:20261207T102453Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271001
+SUMMARY:预计·未官宣 日本打工度假签证 截止（预计月份）
+DESCRIPTION:官方链接：https://www.mofa.go.jp/j_info/visit/w_holiday/index.html；以官网公告为准。备材料提前量 lead_time_days=60（备材料参考，不改变提醒档位）。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:deadline-14d
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:deadline-3d
+END:VALARM
+END:VEVENT
+END:VCALENDAR

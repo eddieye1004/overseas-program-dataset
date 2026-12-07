@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海外项目工具站 · overseas-program-dataset</title>
+<link rel="stylesheet" href="assets/style.css"></head>
+<body>
+<header><h1>海外项目工具站</h1>
+<p class="sub">数据来自 <a href="https://github.com/eddieye1004/overseas-program-dataset">overseas-program-dataset</a>（47 条，构建于 2026-12-07）。日期口径：只有官网明示的日期才显示倒计时天数；按往年规律推断的只给预计月份；全年滚动项目不进日历订阅。</p>
+</header>
+<section id="match-panel">
+<h2>我能申吗（轻量判断）</h2>
+<label>护照类型 <select id="m-passport">
+<option value="">未选择</option><option value="mainland_china">大陆护照</option>
+<option value="hong_kong_china">香港护照</option><option value="taiwan_china">台湾护照</option></select></label>
+<label>在读状态 <select id="m-status">
+<option value="">未选择</option><option value="ug_enrolled">在读本科</option>
+<option value="graduated">已毕业</option><option value="master_enrolled">在读硕士</option></select></label>
+<span class="hint">只按护照与学历硬门判断，不打分；判不了的标「信息不足」。选择只存浏览器本地。</span>
+</section>
+<section id="filters">
+<div class="fgroup"><h3>关键词</h3><input type="search" id="f-q" placeholder="名称 / 主办方 / 摘要"></div>
+<div class="fgroup"><h3>国家</h3><label><input type="checkbox" class="f-country" value="AT"> 奥地利</label>
+<label><input type="checkbox" class="f-country" value="AU"> 澳大利亚</label>
+<label><input type="checkbox" class="f-country" value="CA"> 加拿大</label>
+<label><input type="checkbox" class="f-country" value="DE"> 德国</label>
+<label><input type="checkbox" class="f-country" value="DK"> 丹麦</label>
+<label><input type="checkbox" class="f-country" value="ES"> 西班牙</label>
+<label><input type="checkbox" class="f-country" value="FI"> 芬兰</label>
+<label><input type="checkbox" class="f-country" value="FR"> 法国</label>
+<label><input type="checkbox" class="f-country" value="GB"> 英国</label>
+<label><input type="checkbox" class="f-country" value="GL"> 全球（100+ 国家/地区）</label>
+<label><input type="checkbox" class="f-country" value="GL"> 全球（120+ 国家和地区）</label>
+<label><input type="checkbox" class="f-country" value="HK"> 中国香港</label>
+<label><input type="checkbox" class="f-country" value="IE"> 爱尔兰</label>
+<label><input type="checkbox" class="f-country" value="IS"> 冰岛</label>
+<label><input type="checkbox" class="f-country" value="IT"> 意大利</label>
+<label><input type="checkbox" class="f-country" value="JP"> 日本</label>
+<label><input type="checkbox" class="f-country" value="KR"> 韩国</label>
+<label><input type="checkbox" class="f-country" value="MT"> 马耳他</label>
+<label><input type="checkbox" class="f-country" value="NL"> 荷兰</label>
+<label><input type="checkbox" class="f-country" value="NO"> 挪威</label>
+<label><input type="checkbox" class="f-country" value="NZ"> 新西兰</label>
+<label><input type="checkbox" class="f-country" value="SE"> 瑞典</label>
+<label><input type="checkbox" class="f-country" value="SG"> 新加坡</label>
+<label><input type="checkbox" class="f-country" value="US"> 美国</label></div>
+<div class="fgroup"><h3>类型</h3><label><input type="checkbox" class="f-type" value="cultural_exchange"> 文化交流</label>
+<label><input type="checkbox" class="f-type" value="internship_visa"> 实习签证</label>
+<label><input type="checkbox" class="f-type" value="paid_internship"> 带薪实习</label>
+<label><input type="checkbox" class="f-type" value="research_internship"> 科研实习</label>
+<label><input type="checkbox" class="f-type" value="short_term_work"> 短期工作/毕业工签</label>
+<label><input type="checkbox" class="f-type" value="working_holiday"> 打工度假</label></div>
+<div class="fgroup"><h3>费用（申请费，按人民币折算）</h3>
+<label><input type="radio" name="f-fee" value="" checked> 全部</label>
+<label><input type="radio" name="f-fee" value="free"> 免费申请</label>
+<label><input type="radio" name="f-fee" value="le500"> 有申请费 ≤¥500</label>
+<label><input type="radio" name="f-fee" value="gt500"> 有申请费 &gt;¥500</label>
+<label><input type="radio" name="f-fee" value="unlisted"> 官网未列申请费</label>
+<p class="hint">费用数据覆盖 26/47（其余条目官网未列或未折算，不默认免费）。</p></div>
+<div class="fgroup"><h3>截止日</h3>
+<label><input type="radio" name="f-dl" value="" checked> 全部</label>
+<label><input type="radio" name="f-dl" value="open"> 已开放</label>
+<label><input type="radio" name="f-dl" value="d30"> 30 天内截止</label>
+<label><input type="radio" name="f-dl" value="d90"> 90 天内截止</label>
+<label><input type="radio" name="f-dl" value="rolling"> 全年滚动</label>
+<label><input type="radio" name="f-dl" value="monthly"> 按月份查看（预计）</label></div>
+<div class="fgroup"><h3>GPA</h3>
+<label><input type="radio" name="f-gpa" value="" checked> 不限</label>
+<label><input type="radio" name="f-gpa" value="2.5@4.0"> 我的 GPA ≥2.5（4.0 制）</label>
+<label><input type="radio" name="f-gpa" value="3.0@4.0"> 我的 GPA ≥3.0（4.0 制）</label>
+<label><input type="radio" name="f-gpa" value="3.5@4.0"> 我的 GPA ≥3.5（4.0 制）</label>
+<label><input type="radio" name="f-gpa" value="85@100"> 我的 GPA ≥85（百分制）</label>
+<p class="hint">GPA 门槛数据覆盖 3/47（已核 3 条先行）；未登记者不据此排除，跨分制不换算、不排除。</p></div>
+<div class="fgroup"><h3>语言</h3>
+<label><input type="checkbox" class="f-lang" value="no_requirement"> 无语言要求</label>
+<label><input type="checkbox" class="f-lang" value="ielts"> IELTS</label>
+<label><input type="checkbox" class="f-lang" value="toefl"> TOEFL</label>
+<label><input type="checkbox" class="f-lang" value="no_test_needed"> 无需考试成绩</label></div>
+</section>
+<p id="count"></p>
+<main id="list"></main>
+<footer>
+<h2>订阅截止提醒（.ics）</h2>
+<ul><li><a href="ics/deadlines-confirmed.ics">deadlines-confirmed.ics（仅已确认日期，推荐）</a></li><li><a href="ics/deadlines-all.ics">deadlines-all.ics（全部，含预计）</a></li></ul>
+<p class="hint">按国家分轨 .ics 见 ics/ 目录下 deadlines-&lt;国家代码&gt;.ics（仅有已确认/预计日期的国家生成）。事件自带提前 14 天与 3 天两档提醒；预计类事件标题带「预计·未官宣」前缀。请以官网公告为准。</p>
+</footer>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body></html>
