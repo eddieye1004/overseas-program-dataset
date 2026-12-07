@@ -453,12 +453,18 @@ ok(
 );
 
 // —— 身份（在读 / 毕业 2 年内 / 在职）——
-// 这一组守的是「学历字段分不出身份」这件事：IAESTE 与 J-1 的 minimum_level
-// 都是 bachelor_in_progress，德国 16e 也是，但只有前两条要求在读证明。
+// 这一组守的是「学历字段分不出身份」这件事：要求在读证明的项目（名单见 [13b]）
+// 与德国 16e 的 minimum_level 都是 bachelor_in_progress，但门槛并不相同。
 console.log('\n[13b] 身份：在读 vs 在职');
-const ENROLLED_ONLY = ['global-iaeste', 'us-j1-summer-work-travel'];
+const ENROLLED_ONLY = [
+  'ca-mitacs-globalink-research-internship',
+  'global-iaeste',
+  'hk-hku-summer-research-programme',
+  'us-caltech-surf',
+  'us-j1-summer-work-travel',
+];
 ok(
-  'enrollment_scope=required 的正好是 IAESTE 与 J-1',
+  'enrollment_scope=required 的正好是这 5 条（Mitacs / IAESTE / 港大暑研 / Caltech SURF / J-1，2026-12-07 逐条回官网核实须在读）',
   JSON.stringify(
     index.filter((p) => p.enrollment_scope === 'required').map((p) => p.id).sort(),
   ) === JSON.stringify(ENROLLED_ONLY),
