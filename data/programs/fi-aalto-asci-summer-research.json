@@ -37,7 +37,7 @@
       "note": "岗位页面向全球公认大学在读学生，未设国籍限制条款；录取统计中历年有中国高校在读学生入选。注意：隶属俄罗斯/白俄罗斯机构者因欧盟制裁不可受雇（按机构而非国籍，见 risks）。"
     }
   },
-  "last_verified": "2026-12-07",
+  "last_verified": "2026-12-08",
   "program": {
     "active": true,
     "authority": "Aalto University（Aalto Science Institute, AScI）",
@@ -117,6 +117,15 @@
       "type": "primary",
       "url": "https://www.aalto.fi/en/aalto-university-science-institute-asci/faq",
       "verified_by": "eddieye1004"
+    },
+    {
+      "claim": "直读复核（2026-12-08）：项目主页已换为 2027 届页面（申请期 2027-01-07 至 01-31），信息栏载明「Salary: 2000+ EUR/month depending on # of years of study」——薪资数字现已见载于官网主页，附条件为按学习年限而定；本条薪资标注据此由「官网未载、二级来源待复核」更新为「官网已载（2027 届页面），附条件：月薪 2000+ 欧，视学习年限而定」",
+      "last_verified": "2026-12-08",
+      "name": "AScI International Summer Research Programme — Aalto 大学官网项目主页（2027 届页面）",
+      "publisher": "Aalto University",
+      "type": "primary",
+      "url": "https://www.aalto.fi/en/aalto-science-institute-asci/aalto-science-institute-international-summer-research-programme",
+      "verified_by": "eddieye1004"
     }
   ],
   "steps": [
@@ -180,6 +189,6 @@
   },
   "verified_by": "eddieye1004",
   "work_conditions": {
-    "note": "项目期 12 周（6–8 月，Otaniemi 校区）。带薪研究助理雇佣：本科最低月薪 €2,000（硕士/博士更高，按学习年限）；旅费奖金 €400（欧洲内）/€800（欧洲外）；含 1 周带薪假期。薪资 €2,000 数字为多伦多大学、香港大学官方渠道转述 Aalto 当届通知的口径；2026-12-07 直读 aalto.fi 现行 FAQ 页（页首 Updated 27.12.2025、页脚 Updated 3.12.2026）及项目主页、How to Apply 页、2026 届岗位页，四页均未载具体薪资数字——现行 FAQ 仅称入选者以全职研究人员身份领取常规薪资（regular salary）。故该数字标注为「官网未载、二级来源待复核」，以 Aalto 当届正式公布为准。"
+    "note": "项目期 12 周（6–8 月，Otaniemi 校区）。带薪研究助理雇佣：本科最低月薪 €2,000（硕士/博士更高，按学习年限）；旅费奖金 €400（欧洲内）/€800（欧洲外）；含 1 周带薪假期。薪资 €2,000 数字为多伦多大学、香港大学官方渠道转述 Aalto 当届通知的口径；2026-12-07 直读 aalto.fi 现行 FAQ 页（页首 Updated 27.12.2025、页脚 Updated 3.12.2026）及项目主页、How to Apply 页、2026 届岗位页，四页均未载具体薪资数字——现行 FAQ 仅称入选者以全职研究人员身份领取常规薪资（regular salary）。2026-12-07 核实时该数字标注为「官网未载、二级来源待复核」。2026-12-08 复核：项目主页已换为 2027 届页面，信息栏载明「Salary: 2000+ EUR/month depending on # of years of study」，该数字标注更新为「官网已载（2027 届页面），附条件：月薪 2000+ 欧，视学习年限而定」。"
   }
 }
