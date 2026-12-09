@@ -303,7 +303,7 @@
     "max_same_employer_months": 6,
     "max_study_months": 4,
     "renewable": true,
-    "renewal_condition": "在首个 462 签证期间，于指定区域完成 3 个月特定工作（通常为农业、旅游业等），可申请第二年签证；在第二个 462 期间完成 6 个月特定工作，可申请第三年签证。",
+    "renewal_condition": "现行规则：在首个 462 签证期间完成 3 个月（88 天）特定工作，可申请第二年签证；在第二个 462 期间完成 6 个月特定工作，可申请第三年签证。2026-11-17 内政部长宣布改革，自 2027-03-01 起生效：①在 2027-02-28 前完成特定工作并递交第二年申请者仍适用旧规（88 天）；未能在该期限前完成者，第二年所需特定工作由 88 天提高至 120 天（4 个月）；②第二年、第三年签证须先注册 Next Year Regional Work Guarantee，并获得每月发出的邀约后才能递交（英国护照持有人豁免此注册与邀约要求）；③第三年所需的 6 个月特定工作要求不变。",
     "restricted_occupations": [],
     "note": "可从事全职、兼职、临时及轮班工作。可为同一雇主工作不超过 6 个月。可学习不超过 4 个月。"
   },
@@ -323,6 +323,10 @@
     {
       "level": "warning",
       "description": "年龄判定以递交时刻为准：官方原文 You must be 18 to 30 years old (inclusive) when you apply，且必须在满 31 岁前递交（以澳大利亚东部标准时间 AEST 计）。抽签注册时亦须在年龄范围内，超龄递交会被判无效且不退费。"
+    },
+    {
+      "level": "warning",
+      "description": "续签新政时间线：2027-02-28 是分界——在此之前完成第二年特定工作并递交申请，可按旧规 88 天；逾期未完成则需 120 天，且须走注册邀约制（Next Year Regional Work Guarantee）。有意续签者应尽早完成特定工作。"
     },
     {
       "level": "info",
@@ -358,6 +362,15 @@
       "claim": "中国、印度、越南护照持有人必须先参加签证预申请（ballot）并被随机抽中，才能递交首次 462 申请；该页 2026-10-19 更新，正文由前端渲染"
     },
     {
+      "type": "primary",
+      "name": "Working Holiday Maker visa reforms — Ministerial press conference (Tony Burke, 2026-11-17)",
+      "url": "https://minister.homeaffairs.gov.au/TonyBurke/Pages/press-conference-working-holiday-maker-visa-reforms-17112026.aspx",
+      "publisher": "Minister for Home Affairs (Australia)",
+      "last_verified": "2026-12-09",
+      "verified_by": "eddieye1004",
+      "claim": "2027-03-01 起第二年特定工作要求由 88 天提高至 120 天（2027-02-28 前完成特定工作并递交第二年申请者仍适用旧规 88 天）；第二年、第三年签证改为须先注册 Next Year Regional Work Guarantee 并获得每月发出的邀约才能递交（英国护照持有人豁免）；第三年 6 个月特定工作要求不变"
+    },
+    {
       "type": "secondary",
       "name": "Working Holiday Visa FAQ（澳大利亚旅游局）",
       "url": "https://www.australia.com/en/youth-travel/working-holiday-visa/faq.html",
@@ -367,6 +380,6 @@
       "claim": "旅游推广性质的 462 / 417 类别说明与常见问题（非移民局官方页，仅作辅证）"
     }
   ],
-  "last_verified": "2026-10-30",
+  "last_verified": "2026-12-09",
   "verified_by": "eddieye1004"
 }
