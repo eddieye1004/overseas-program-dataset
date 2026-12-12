@@ -94,8 +94,20 @@
     "windows": [
       {
         "year": 2026,
+        "status": "closed",
+        "note": "2026 年第一轮抽签已于 2026 年 2 月举行；确切起止日官方回顾页未列明。"
+      },
+      {
+        "year": 2026,
+        "status": "closed",
+        "open_date": "2026-07-14",
+        "close_date": "2026-07-16",
+        "note": "2026 年第二轮抽签窗口（官方原文：2026-07-14 00:01 至 2026-07-16 00:01，香港时间／台北时间）；香港、台湾各 1,000 个名额，多数名额已在 2 月轮分配。"
+      },
+      {
+        "year": 2027,
         "status": "unknown",
-        "note": "YMS 采用抽签制，每年分批开放。中国大陆无法申请。"
+        "note": "2027 年抽签日程未公布，官方称将在同一页面发布。YMS 采用抽签制、每年分批开放；中国大陆无法申请。"
       }
     ],
     "fees": [
@@ -286,8 +298,17 @@
       "last_verified": "2026-10-31",
       "verified_by": "eddieye1004",
       "claim": "移民健康附加费（IHS）原文：`£776 per year for students, their dependants, and those on a Youth Mobility Scheme visa, for example £1,552 for a 2-year visa`。即 YMS 与 IHS 同价，2 年签证 1,552 英镑。"
+    },
+    {
+      "type": "primary",
+      "name": "Youth Mobility Scheme visa: ballot system",
+      "url": "https://www.gov.uk/guidance/youth-mobility-scheme-visa-ballot-system",
+      "publisher": "UK Visas and Immigration (GOV.UK)",
+      "last_verified": "2026-12-12",
+      "verified_by": "eddieye1004",
+      "claim": "抽签适用对象原文：`Hong Kong, if you have an SAR passport`、`Taiwan`；日本与韩国已无需抽签（`You no longer need to enter the ballot if you are a Japanese or South Korean national`）。轮次原文：`The first ballot was held in February 2026, and the second ballot was held in July 2026. There will be no further ballots in 2026.`（页面未给 2 月轮确切起止日）。第二轮窗口原文：`Email HongKongYMS@homeoffice.gov.uk between 00:01am (one minute past midnight) on Tuesday 14 July 2026 and 00:01am on Thursday 16 July 2026 (Hong Kong time)`；台湾同窗口但为 Taipei time。名额原文：`For the Youth Mobility Scheme visa in 2026, there were 1,000 places available for nationals of Hong Kong and 1,000 places available for nationals of Taiwan. Most places were allocated during the February ballot.` 2027 原文：`All ballots for the 2026 Youth Mobility Scheme have now closed. Details of the next ballot in 2027 will be published on this page.` 页面最后更新 15 July 2026。"
     }
   ],
-  "last_verified": "2026-10-30",
+  "last_verified": "2026-12-12",
   "verified_by": "eddieye1004"
 }
