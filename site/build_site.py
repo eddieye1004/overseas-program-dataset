@@ -254,7 +254,7 @@ def main():
     os.makedirs(os.path.join(OUT, "assets"), exist_ok=True)
     os.makedirs(os.path.join(OUT, "p"), exist_ok=True)
     os.makedirs(os.path.join(OUT, "ics"), exist_ok=True)
-    meta = {"built_at": BUILD_TS, "build_date": str(TODAY), "source": "overseas-program-dataset@b8fb7de",
+    meta = {"built_at": BUILD_TS, "build_date": str(TODAY), "source": "overseas-program-dataset@e15e304",
             "programs": len(entries), "fee_coverage": fee_covered, "assertions": assertions}
     with open(os.path.join(OUT, "assets", "data.js"), "w", encoding="utf-8") as fh:
         fh.write("window.SITE_DATA=")

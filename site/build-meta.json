@@ -1,9 +1,9 @@
 {
- "built_at": "20261207T102453Z",
- "build_date": "2026-12-07",
- "source": "overseas-program-dataset@b8fb7de",
+ "built_at": "20261212T132850Z",
+ "build_date": "2026-12-12",
+ "source": "overseas-program-dataset@e15e304",
  "programs": 47,
- "fee_coverage": 26,
+ "fee_coverage": 42,
  "assertions": [
   {
    "id": "at-vbc-summer-school",

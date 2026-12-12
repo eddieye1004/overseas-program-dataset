@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//overseas-program-dataset//tool-site-v1//CN
 BEGIN:VEVENT
 UID:ca-mitacs-globalink-research-internship-2027@overseas-dataset
-DTSTAMP:20261207T102453Z
+DTSTAMP:20261212T132850Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270901
 SUMMARY:预计·未官宣 Mitacs Globalink 科研实习 截止（预计月份）
