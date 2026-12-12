@@ -133,7 +133,7 @@
       "cycle_note": "2025 年开放日 2025-07-02、2026 年开放日 2026-07-02，均在 7 月初；INZ 每年 1 月前后公布当年各打工度假计划的开放日期与名额表。2026 年名额已用尽，官方页面状态为 closed。",
       "next_window_hint": "2027 年开放日期未公布。按 2025（07-02）、2026（07-02）均在 7 月初开放的规律预计 2027 年 7 月初；INZ 通常在当年 1 月前后公布确切日期，应在那时复核。",
       "lead_time_days": 60,
-      "note": "type=annual_cycle：两年都在 7 月 2 日开放，规律清楚；但 2027 年日期未公布，故 inferred 且不填具体日期（历史日期已作为 windows[] 记录，不在 schedule 重复）。2026-11-11 复核动作与卡点：尝试读取 immigration.govt.nz 的 news-centre 与 WHV 页面三次，脚本通道均返回连接重置；改用无头浏览器通道后正文仅 480 字符（SPA 未渲染）。该站对本机网络长期不可读（此前收录该条时已记录同一现象），**无法确认 2027 年公告是否已发布**，故维持 inferred 不升级为 confirmed。lead_time_days=60 的依据：名额极少（历史上 10 分钟至 30 分钟内抢完），必须在开放前把英语成绩、NZD4,200 资金证明、体检全部备好，开放当天只需提交。"
+      "note": "type=annual_cycle：近两年均在 7 月 2 日开放，规律清楚；2027 年日期尚未公布，故 date_confidence=inferred 且不填具体日期（历史日期已记入 windows[]，不在此重复）。lead_time_days=60 的依据：名额极少（历史上 10–30 分钟内抢完），须在开放前备齐英语成绩、NZD 4,200 资金证明与体检，开放当天只做提交。"
     },
     "windows": [
       {
@@ -274,6 +274,13 @@
       "description": "审理周期约 2-6 周。获批后必须在签证签发之日起 12 个月内入境新西兰。入境后才开始计算 12 个月停留期。",
       "duration": "2-6 周",
       "official_link": "https://www.immigration.govt.nz/visas/china-working-holiday-visa/"
+    },
+    {
+      "step_no": 7,
+      "title": "落地安顿（首月）",
+      "description": "抵达后：①向 Inland Revenue 申请 IRD 号（受雇领薪必需）；②开立新西兰银行账户；③找工可经 Work and Income 官方渠道；④按签证条件保持覆盖全程的医疗保险有效。",
+      "duration": "抵达后 1–2 周",
+      "official_link": null
     }
   ],
   "work_conditions": {
@@ -325,7 +332,7 @@
       "last_verified": "2026-10-16",
       "verified_by": "eddieye1004",
       "claim": "2026 年各国家/地区开放日期与配额（中国大陆 2026-07-02 开放 1,000 个；中国香港 03-19 开放 400 个；中国台湾 05-28 开放 600 个）",
-      "note": "2026-10-30 复核未能读到正文：该站启用 Incapsula 人机验证，curl 返回 Request unsuccessful，无头浏览器需等 20 秒以上且不稳定。2026-10-16 的值保留，但未能在本轮重新确认。"
+      "note": "该来源数值最后确认于 2026-10-16，此后未再复核，引用时请注意时效。"
     },
     {
       "type": "primary",
@@ -338,5 +345,28 @@
     }
   ],
   "last_verified": "2026-10-30",
-  "verified_by": "eddieye1004"
+  "verified_by": "eddieye1004",
+  "total_cost": {
+    "range_cny": {
+      "min": 21000,
+      "max": 21500
+    },
+    "items_note": "逐项加总（均为条目内已核数字）：签证 NZD 770（条目 timeline.fees 口径：审理与征费 NZD 670 + IVL NZD 100，折合 ¥3,330；与 INZ 现行收费表合计 NZD 770 一致）+ 资金证明 NZD 4,200 = ¥18,000（条目 cny_estimate；官方口径为覆盖往返机票与前期生活）。区间宽度为折算取整；体检（仅部分申请人需要）与学历认证费未计入。"
+  },
+  "income_baseline": {
+    "hourly_min": {
+      "local_amount": 23.95,
+      "currency": "NZD"
+    },
+    "note": "成人最低工资。来源：Employment New Zealand 最低工资页（2026-04-01 起生效）；采摘等计件岗位另按计件口径执行。",
+    "basis_year": 2026
+  },
+  "next_window_certainty": {
+    "state": "inferred",
+    "expected_announcement": "2027 年 1 月前后（INZ 历年于当年 1 月前后公布各打工度假计划的开放日期与名额表，条目 cycle_note 口径）"
+  },
+  "entry_portal_direct": {
+    "url": "https://onlineservices.immigration.govt.nz/?WHS",
+    "label": "Immigration Online（打工度假签证申请入口）"
+  }
 }

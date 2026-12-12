@@ -29,7 +29,7 @@
     },
     "age": {
       "min": 0,
-      "max": 99,
+      "max": null,
       "note": "官方页面未设年龄限制。0-99 表示「无年龄要求」，不是「未核实」。真正的门槛是毕业时间：须在申请日之前 3 年内完成学业或研究。"
     },
     "education": {
@@ -46,7 +46,7 @@
           "validity_months": 24
         }
       ],
-      "note": "只有「境外院校毕业」这条路要查语言，且在荷兰毕业的人不适用。境外院校毕业生须满足下列之一：雅思总分 6.0（学术类或培训类均可，官方原文 `It does not matter which version you have`）；或在 Code of Conduct 语言考试附录所列的其他考试中达到等同 6.0 的成绩；或持有《2021 年公民融合法》第 4 条第 1 款 b 项所述的文凭；或持《公民融合 decree》第 2.3 条第 1 款所述的文凭；或所读硕士/博士/post-master 项目本身以英语或荷兰语授课。官方页面未写成绩有效期，`validity_months: 24` 是推断值，不是官方数字，递交前请向 IND 确认。"
+      "note": "只有「境外院校毕业」这条路查语言，荷兰毕业者不适用。境外毕业生须满足之一：雅思总分 6.0（学术类或培训类均可）；在 Code of Conduct 语言考试附录所列其他考试中达到等同 6.0 的成绩；持《2021 年公民融合法》第 4 条第 1 款 b 项或《公民融合 decree》第 2.3 条第 1 款所述文凭；或所读硕士/博士/post-master 项目以英语或荷兰语授课。官方未写成绩有效期，validity_months: 24 为推断值、非官方数字，递交前请向 IND 确认。"
     },
     "funds": {
       "required": false,
@@ -229,7 +229,7 @@
     "renewable": false,
     "renewal_condition": "明文不可延长：`You cannot extend the residence permit for the orientation year for highly educated persons.` 一年内找到工作须转成其他居留目的（高技术移民、自雇、创业）。例外是「第二次 orientation year」——换一段科研或换一个在荷兰完成的学习/博士项目后可以再申请一次，但新项目必须在上一次 orientation year 之后完成。",
     "restricted_occupations": [],
-    "note": "工作完全自由：`You may work freely in the Netherlands or do an internship. Your employer does not need a work permit`，也可作为独立创业者、自雇者或自由职业者工作。居留卡背面印有 `Work freely permitted, TWV not required`。等待决定期间也可以先上班，但须先在护照上贴一张 Residence Endorsement 贴纸（`Arbeid vrij toegestaan, TWV niet vereist`），且申请材料里必须含荷兰文凭复印件、经 Nuffic 认证的境外文凭，或过去 3 年从事科研的证明。"
+    "note": "工作完全自由：可受雇、实习，雇主无需工作许可（`You may work freely in the Netherlands or do an internship. Your employer does not need a work permit`），也可自雇或创业；居留卡背面印有 `Work freely permitted, TWV not required`。等待决定期间也可先上班，但须先在护照贴 Residence Endorsement 贴纸，且申请材料须含荷兰文凭复印件、经 Nuffic 认证的境外文凭，或过去 3 年从事科研的证明。"
   },
   "risks": [
     {

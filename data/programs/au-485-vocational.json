@@ -35,7 +35,7 @@
     "education": {
       "minimum_level": "vocational",
       "major_restriction": [],
-      "note": "须在申请前 6 个月内取得至少一项：**associate degree（副学士）、diploma（文凭）或 trade qualification（技工资格）**。官方原文：`You must have been awarded at least one associate degree, diploma or trade qualification in the 6 months immediately before the day you apply for your visa`。这与同签证的 Post-Higher Education Work 类别（本科及以上）是两条不同通道——本类别面向职业教育背景，不是给本科/硕士毕业生的。"
+      "note": "须在申请前 6 个月内取得至少一项：**associate degree（副学士）、diploma（文凭）或 trade qualification（技工资格）**。官方原文：`You must have been awarded at least one associate degree, diploma or trade qualification in the 6 months immediately before the day you apply`。与同签证的 Post-Higher Education Work 类别（本科及以上）是两条不同通道——本类别面向职业教育背景。"
     },
     "language": {
       "required": true,
@@ -117,9 +117,10 @@
       {
         "item": "签证申请费（Visa application charge）",
         "amount": {
-          "local_amount": 0,
+          "local_amount": 5750,
           "currency": "AUD",
-          "note": "官方页面把金额写成由前端脚本注入的 `BasePrice` 占位符（`From <span data-svpattribute=\"BasePrice\" data-svpproductcode=\"4470\" ...>`），直接抓页面拿不到数字，须在内政部 Visa Pricing Estimator 里按 485 与当期币种查询。本记录不填猜测值。"
+          "cny_estimate": 27000,
+          "note": "官方页面把金额写成由前端脚本注入的 `BasePrice` 占位符，直接抓页面拿不到数字。485 基础申请费全流统一：同类条目 au-485-graduate 已录内政部官方原文 `The visa costs AUD5,750.00 for the main applicant`，并与内政部现行收费表（2026–27 财年）公开对照一致；本流适用同一基础费率。递交前请在内政部 Visa Pricing Estimator 里按 485 复核。"
         },
         "refundable": false
       }

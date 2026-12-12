@@ -28,7 +28,7 @@
     },
     "age": {
       "min": 0,
-      "max": 99,
+      "max": null,
       "note": "官方资格条件未设年龄限制。0–99 表示「无年龄门槛」，不是「未核实」。"
     },
     "education": {
@@ -98,6 +98,7 @@
         "amount": {
           "local_amount": 750,
           "currency": "EUR",
+          "cny_estimate": 5900,
           "note": "在线递交 €750；纸质递交 €800。这是五条同类通道里最贵的一条（西班牙 €10.94、意大利约 €76.46、冰岛 ISK 70,000）。费用为 Migri 官方费率表口径。"
         },
         "refundable": false

@@ -29,7 +29,7 @@
     },
     "age": {
       "min": 0,
-      "max": 99,
+      "max": null,
       "note": "无年龄上限。未满 18 岁需监护人同意其停留计划。"
     },
     "education": {
@@ -300,5 +300,9 @@
     }
   ],
   "last_verified": "2026-10-30",
-  "verified_by": "eddieye1004"
+  "verified_by": "eddieye1004",
+  "next_window_certainty": {
+    "state": "confirmed",
+    "expected_announcement": "不适用：§16e 居留许可按实习协议全年滚动受理，无年度窗口与官宣周期（gesetze-im-internet.de 法条原文口径）"
+  }
 }

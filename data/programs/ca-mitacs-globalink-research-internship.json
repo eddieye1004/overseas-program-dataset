@@ -23,7 +23,7 @@
   ],
   "eligibility": {
     "age": {
-      "max": 99,
+      "max": null,
       "min": 18,
       "note": "申请时须年满 18 岁；官网未公布年龄上限（max=99 表示官方无上限要求，不是未核实）。"
     },
@@ -148,6 +148,13 @@
       "description": "获资助后按期在 CSC 注册，办理签证、保险与行程；实习于次年 5–7 月间开始，连续 12 周。",
       "step_no": 5,
       "title": "CSC 注册与行前"
+    },
+    {
+      "step_no": 6,
+      "title": "落地安顿",
+      "description": "抵达加拿大后：①到 Service Canada 申请社会保险号 SIN（领取资助与报税所需）；②开立加拿大银行账户——Mitacs 资助在实习开始、本人抵达加拿大后才发放（官网口径），行前须自备周转资金；③按接收大学指引完成入职登记。",
+      "duration": "抵达后 1–2 周",
+      "official_link": null
     }
   ],
   "timeline": {
@@ -173,10 +180,30 @@
         "status": "closed",
         "year": 2027
       }
+    ],
+    "fees": [
+      {
+        "item": "工签申请费（IRCC，录取后缴纳）",
+        "amount": {
+          "local_amount": 185,
+          "currency": "CAD",
+          "cny_estimate": 960,
+          "note": "项目申请本身不收费。录取后办加拿大工签的 IRCC 申请费：据 Mitacs《GRI Immigration Guidebook 2026》，需签证且需生物识别者合计 CAD 185（需签证免生物识别者 100、免签 eTA 7、美国公民 0），录取后按 Globalink 平台指引报销。"
+        },
+        "refundable": false
+      }
     ]
   },
   "verified_by": "eddieye1004",
   "work_conditions": {
     "note": "实习为连续 12 周全职科研（全学科项目，以 STEM 为主）。奖项包含：往返国际机票补助、机场至住宿交通资助、住宿津贴、注册费津贴、餐费与杂费津贴、紧急医疗保险；另有校园导师与行业活动。具体金额因项目与省份而异，官网未公布统一数字。"
+  },
+  "next_window_certainty": {
+    "state": "inferred",
+    "expected_announcement": "2027 年 8 月上旬（历年学生申请于 8 月上旬开放，条目 cycle_note 口径；以 Mitacs 官网公告为准）"
+  },
+  "entry_portal_direct": {
+    "url": "https://globalink.mitacs.ca",
+    "label": "Mitacs Globalink Portals（GRI - Student 学生申请门户）"
   }
 }

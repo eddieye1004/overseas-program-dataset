@@ -29,7 +29,7 @@
     },
     "age": {
       "min": 0,
-      "max": 99,
+      "max": null,
       "note": "官方不设年龄上下限，但年龄直接决定薪资门槛：23 岁及以下最低 S$5,600，之后每长一岁门槛按固定档位上升，45 岁及以上为 S$10,700。所以年龄不是「能不能申」的问题，是「要拿多少钱才够格」的问题。0–99 表示无年龄门槛，不是未核实。"
     },
     "education": {
@@ -92,9 +92,20 @@
       {
         "item": "准证申请费（由雇主支付）",
         "amount": {
-          "local_amount": 0,
+          "local_amount": 105,
           "currency": "SGD",
-          "note": "官方资格页未列固定申请费；EP 的成本主要是雇主侧的薪资承诺，不是一笔签证费。本记录不填猜测金额。"
+          "cny_estimate": 570,
+          "note": "MOM 官方申请页（Apply for an Employment Pass）明示：提交申请时缴 $105。申请人本人不缴。"
+        },
+        "refundable": false
+      },
+      {
+        "item": "准证签发费（由雇主支付）",
+        "amount": {
+          "local_amount": 225,
+          "currency": "SGD",
+          "cny_estimate": 1225,
+          "note": "MOM 官方申请页明示：签发时缴 $225/张；多次往返签证另加 $30（可选，未计入）。申请人本人不缴。"
         },
         "refundable": false
       }

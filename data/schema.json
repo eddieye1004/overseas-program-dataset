@@ -148,8 +148,8 @@
           "required": ["min", "max", "note"],
           "additionalProperties": false,
           "properties": {
-            "min": { "type": "integer", "minimum": 0, "maximum": 99 },
-            "max": { "type": "integer", "minimum": 0, "maximum": 99 },
+            "min": { "type": ["integer", "null"], "minimum": 0, "maximum": 99 },
+            "max": { "type": ["integer", "null"], "minimum": 0, "maximum": 99 },
             "note": { "type": "string", "description": "如'递交时须未满31岁'" }
           }
         },
@@ -496,6 +496,86 @@
           "items": { "type": "string" }
         },
         "note": { "type": "string" }
+      }
+    },
+
+    "total_cost": {
+      "type": "object",
+      "description": "C1 成本侧：全程总成本总账（深度标准 C1）。按逐项加总口径：申请/签证/体检/公证/机票/保险/落地首月生活，缺项在 items_note 注明。可选字段：缺失时不报错，摘要卡如实标「总账：未核出」。",
+      "required": ["range_cny"],
+      "additionalProperties": false,
+      "properties": {
+        "range_cny": {
+          "type": "object",
+          "description": "人民币总成本区间（逐项加总后的下限与上限）",
+          "required": ["min", "max"],
+          "additionalProperties": false,
+          "properties": {
+            "min": { "type": "number", "minimum": 0 },
+            "max": { "type": "number", "minimum": 0 }
+          }
+        },
+        "items_note": { "type": "string", "description": "逐项构成与缺项说明：哪些项已计入、哪些项官方未公布/无法估算、市场价项的标级与年份" }
+      }
+    },
+
+    "income_baseline": {
+      "type": "object",
+      "description": "C1 收入侧：收入基准（深度标准 C1）。最低时薪或典型岗位区间至少给其一；官方数优先，市场价/二手数须在 note 标级并给 basis_year。可选字段，缺失不报错。",
+      "additionalProperties": false,
+      "properties": {
+        "hourly_min": { "$ref": "#/definitions/money", "description": "法定或官方最低时薪（原币）" },
+        "note": { "type": "string", "description": "岗位收入区间与口径说明（如典型岗位月薪区间、数据来源等级）" },
+        "basis_year": { "type": "integer", "minimum": 2000, "maximum": 2100, "description": "数字所依据的年份（市场价与逐年调整的法定时薪应填）" }
+      }
+    },
+
+    "funding_amount": {
+      "type": "object",
+      "description": "C1 资助侧：项目方/官方提供的资助金额（深度标准 C1）。官方无资助时不写本字段，不许用推测数字充数。可选字段，缺失不报错。",
+      "required": ["amount"],
+      "additionalProperties": false,
+      "properties": {
+        "amount": { "$ref": "#/definitions/money", "description": "资助金额（原币）" },
+        "period": { "type": "string", "enum": ["one_off", "monthly", "annual"], "description": "发放口径：one_off=一次性总额；monthly=按月发放；annual=按年发放" },
+        "note": { "type": "string", "description": "资助构成与条件（如是否含机票/保险、分期发放条件）" }
+      }
+    },
+
+    "next_window_certainty": {
+      "type": "object",
+      "description": "C2：下一轮窗口日期的确定性（深度标准 C2 三态）。与 timeline.schedule 分工：schedule 记时间规律，本字段记「下一轮到底定没定」的结论，供摘要卡与官宣蹲守清单直读。可选字段，缺失不报错。",
+      "required": ["state"],
+      "additionalProperties": false,
+      "properties": {
+        "state": { "type": "string", "enum": ["confirmed", "inferred", "unpublished"], "description": "confirmed=已官宣（具体日期仍以 timeline.windows/schedule 的 confirmed 日期为准，本字段不另存日期）；inferred=按往年规律推定（必须同时给 expected_announcement）；unpublished=未公布" },
+        "expected_announcement": { "type": "string", "description": "官宣预计时点（文字，如「预计 2027 年 1 月上旬，往年均在 1 月公布」）。state=inferred 时必填（validate 强制）；参照主办方往年公告发布日填写" }
+      }
+    },
+
+    "entry_portal_direct": {
+      "type": "object",
+      "description": "C3：递交门户直达链接（深度标准 C3），与 program.official_url（政策说明页）分列。需经中介/Sponsor/名单制的，url 给官方名单或查询入口，label 写明。可选字段，缺失不报错。",
+      "required": ["url"],
+      "additionalProperties": false,
+      "properties": {
+        "url": { "$ref": "#/definitions/url", "description": "递交门户/名单查询入口直达链接" },
+        "label": { "type": "string", "description": "入口名称（如「ImmiAccount 在线递交」「Sponsor 名单查询」）" }
+      }
+    },
+
+    "points_table": {
+      "type": "array",
+      "description": "C4：积分制项目的结构化积分表（深度标准 C4，不许把积分规则塞进 steps 散文）。仅积分制项目填写，非积分制不写本字段。可选字段，缺失不报错。",
+      "items": {
+        "type": "object",
+        "required": ["criterion", "points"],
+        "additionalProperties": false,
+        "properties": {
+          "criterion": { "type": "string", "description": "计分项（如「年龄 25–32 岁」「硕士学位」「语言 B2」）" },
+          "points": { "type": "number", "minimum": 0, "description": "该项分值（区间计分时取上限并在 note 注明区间）" },
+          "note": { "type": "string", "description": "计分口径补充（如分值区间、封顶规则）" }
+        }
       }
     },
 

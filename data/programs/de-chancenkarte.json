@@ -28,7 +28,7 @@
     },
     "age": {
       "min": 0,
-      "max": 99,
+      "max": null,
       "note": "年龄不设上下限，只影响积分：申请时不超过 35 岁得 2 分，36 至 40 岁得 1 分，40 岁以上不得分（§20b Abs.1 Nr.9、Nr.10）。0-99 表示「无年龄门槛」，不是「未核实」。"
     },
     "education": {
@@ -62,7 +62,7 @@
     "mechanism": "rolling",
     "quota_status": "unverified",
     "quota": null,
-    "quota_note": "§20a Abs.7 AufenthG 只作**授权**，本身不设数字。条文原文：`Zur Steuerung der Erwerbsmigration wird die Bundesregierung ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die Zahl der Chancenkarten ... jährlich oder für einen kürzeren Zeitraum zu begrenzen.` （为调控劳动移民，联邦政府被授权通过无需联邦参议院同意的行政法规，按年度或更短周期限制发放给尚未在德居留的外国人的机会卡数量。）逐项排查结果（2026-11-11）：① §20a 的条目名本身就是「Chancenkarte; Verordnungsermächtigung」，标题与正文都只有授权、无数字；② 联邦法律库中不存在名为 Chancenkarte 的配套条例（gesetze-im-internet.de/chancenkartev/ 返回 404）；③ 居留法实施条例（AufenthV）全文检索「Chancenkarte」命中 0 次。因此判断：**截至核实日未有依 §20a Abs.7 生效的数量限制法规**。仍记 unverified 而不记 no_quota 的理由：条文保留了随时颁布限额的授权，「现在没有」不等于「制度上无上限」——把它写成 no_quota 会抹掉这个区别。卡点：若要确证「至今未颁」，还需查联邦法律公报（BGBl）的年度索引，该库需交互式检索，本次未能覆盖。",
+    "quota_note": "§20a Abs.7 AufenthG 只作**授权**、本身不设数字：联邦政府被授权以行政法规（`durch Rechtsverordnung ... zu begrenzen`）按年或更短周期限制机会卡数量。排查结论（2026-11-11）：联邦法律库无机会卡配套条例，居留法实施条例（AufenthV）全文亦无相关条文——**截至核实日未有依该授权生效的数量限制法规**。仍记 unverified 而不记 no_quota：授权保留了随时颁布限额的可能，「现在没有」≠「制度上无上限」。BGBl 年度索引未覆盖，「至今未颁」的确证需另查该库。",
     "schedule": {
       "type": "rolling",
       "status": "always_open",

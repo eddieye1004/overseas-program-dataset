@@ -29,13 +29,13 @@
     },
     "age": {
       "min": 0,
-      "max": 99,
+      "max": null,
       "note": "官方未设年龄上下限。0-99 表示「无年龄门槛」，不是「未核实」。唯一的年龄相关规则是线上申请系统（e-service）要求申请人年满 18 岁（`To apply in the e-service, you must be 18 years or older`），这是使用系统的条件，不是居留许可本身的资格条件。"
     },
     "education": {
       "minimum_level": "master",
       "major_restriction": [],
-      "note": "须完成相当于「第二周期（second-cycle）」的学业。官方定义原文：`For a degree to count as a second-cycle qualification, it must correspond to either a 60-credit Master's degree, a 120-credit Master's degree, a professional degree worth 60–330 credits, or a postgraduate/PhD-level degree.` 也就是说：60 学分或 120 学分的硕士、60–330 学分的专业学位、或研究生/博士层级学位。本科（第一周期）不满足。专业不限。"
+      "note": "须完成相当于「第二周期（second-cycle）」的学业：60 学分硕士、120 学分硕士、60–330 学分的专业学位、或研究生/博士层级学位，四者其一即满足。本科（第一周期）不满足。专业不限。"
     },
     "language": {
       "required": false,
@@ -50,13 +50,13 @@
         "cny_estimate": 9400,
         "note": "这是「每月」的金额，不是总额。按申请月数相乘：申请 9 个月即 SEK 117,000（约 8.4 万元人民币，按 2026-11 汇率粗估）。汇率只作参考，官方只认瑞典克朗金额。"
       },
-      "note": "官方原文：`you must demonstrate that you have bank assets equivalent to at least SEK 13,000 for each month for which you are applying for a residence permit. In addition to this, you should also have money to cover the cost of your return journey.` 即按申请月数 × SEK 13,000 计算银行存款，另需覆盖回程开销。证明形式是银行流水一类的数字文件；若本国央行或同等机构要求取款许可才能把钱汇出，还须附上该许可。"
+      "note": "须证明银行资产不少于「申请月数 × SEK 13,000」（官方原文：`bank assets equivalent to at least SEK 13,000 for each month` of the permit applied for），另需有覆盖回程开销的钱。证明形式为银行流水一类的数字文件；若本国央行或同等机构要求取款许可才能把钱汇出，还须附上该许可。"
     },
     "other_requirements": [
       {
         "type": "insurance",
         "required": true,
-        "note": "须持覆盖瑞典就医的综合医疗保险，有效期覆盖整个停留期。官方原文：`The comprehensive health insurance must be valid for the entire time you will be in Sweden and cover the cost of urgent and other medical care, hospitalisation, and emergency dental care. It must also cover the cost of medical repatriation, if you need to return to your country of origin for health reasons.` 四项缺一不可：急诊与其他医疗、住院、急诊牙科、因健康原因的医疗送返。"
+        "note": "须持覆盖瑞典就医的综合医疗保险，有效期覆盖整个停留期（官方原文：`must be valid for the entire time you will be in Sweden`），且须覆盖四项：急诊与其他医疗、住院、急诊牙科、因健康原因的医疗送返，缺一不可。"
       },
       {
         "type": "location_requirement",

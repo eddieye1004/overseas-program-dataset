@@ -31,7 +31,7 @@
     },
     "age": {
       "min": 18,
-      "max": 99,
+      "max": null,
       "note": "法规原文只有下限：Are at least 18 years of age（22 CFR 62.30(b)(1)）。全文无年龄上限，因此 18 岁以上不限。这是「确认没有上限」，不是「未核实」。"
     },
     "education": {
@@ -77,7 +77,28 @@
         "note": "官方项目页与法规均不公布统一报名窗口，报名与岗位安置日历由各 Sponsor 自行设定，故记为未核实。项目须在学年之间的长假期间进行，最长 4 个月，且不得延期（§62.30(h)(2) 与官方资源页 Extensions of program participation are not permitted）。"
       }
     ],
-    "fees": [],
+    "fees": [
+      {
+        "item": "SEVIS I-901 费",
+        "amount": {
+          "local_amount": 35,
+          "currency": "USD",
+          "cny_estimate": 250,
+          "note": "ICE I-901 费率表：营地辅导员类目 $35（条目 sources 已录原文；其余 J-1 类目为 $220）。"
+        },
+        "refundable": false
+      },
+      {
+        "item": "签证申请费（MRV）",
+        "amount": {
+          "local_amount": 185,
+          "currency": "USD",
+          "cny_estimate": 1330,
+          "note": "22 CFR 22.1 领事收费表第 21(a) 项：非 petition 类非移民签证 $185（条目 sources 已录原文）。Sponsor 项目费由各机构自定、国务院不统一公布，未计入（见 eligibility.funds）。"
+        },
+        "refundable": false
+      }
+    ],
     "processing_time": "国务院不公布统一的审理时长——Sponsor 审核与 DS-2019 签发由各机构自行掌握，面签排期由使领馆决定。SEVIS I-901 费为 $35，须在面签前缴纳（ICE SEVIS I-901 官方费率表 Camp counselor program $35）；签证费按 22 CFR 22.1 第 21(a) 项为 $185。"
   },
   "documents": [

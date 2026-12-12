@@ -29,13 +29,13 @@
     },
     "age": {
       "min": 0,
-      "max": 99,
+      "max": null,
       "note": "官方资格条件里没有年龄限制。0–99 表示「无年龄门槛」，不是「未核实」。"
     },
     "education": {
       "minimum_level": "master",
       "major_restriction": [],
-      "note": "须取得下列之一：licence professionnelle、Mastère Spécialisé、Master of Science（须经 conférence des grandes écoles 认证）、或**至少等同于 master 层级的其他文凭**。官方原文：`Avoir obtenu au cours des 12 derniers mois, une licence professionnelle, un Mastère Spécialisé, un Master of Science (labellisé par la conférence des grandes écoles) ou un autre diplôme au moins équivalent au master`。本科学历（licence générale）不满足，licence professionnelle 属于例外。"
+      "note": "须在过去 12 个月内取得下列文凭之一：licence professionnelle、Mastère Spécialisé、经 conférence des grandes écoles 认证的 Master of Science，或**至少等同于 master 层级的其他文凭**。本科学历（licence générale）不满足；licence professionnelle 虽属职业本科文凭，但属明文例外。"
     },
     "language": {
       "required": false,
@@ -99,6 +99,7 @@
         "amount": {
           "local_amount": 150,
           "currency": "EUR",
+          "cny_estimate": 1180,
           "note": "官方原文：`Vous devez payer 150 € (droit de timbre de 50 € + taxe de 100 €) par timbres fiscaux.` 即印花税 €50 + 税 €100，以税票形式缴纳。境外 VLS-TS 的签发费官方页面只写「先付 VLS-TS 费用、抵法后验证时再付 €100」，未给总额，本记录不填该数字。"
         },
         "refundable": false
@@ -188,7 +189,7 @@
     "renewable": false,
     "renewal_condition": "不可续签，官方原文：`Le renouvellement n'est pas possible.` 期满须转 salarié、talent 等其他类别；转成则继续合法居留，转不成则失去依据。",
     "restricted_occupations": [],
-    "note": "这张卡允许受雇工作且雇主免办工作许可（`L'employeur est dispensé de demander une autorisation de travail`），但工作要求两个硬条件同时满足：与所学相关（`Être en lien avec vos études`）、月薪税前超过 €2,800.53（`Être assorti d'une rémunération mensuelle brute supérieure à 2 800,53 €`）。另有一条宽松：学生打工常见的「年工时 60%（964 小时）上限」在本卡上不适用（`La limitation à 60 % de la durée annuelle de travail (964 heures) ne s'applique pas.`）。"
+    "note": "可受雇工作且雇主免办工作许可（`L'employeur est dispensé de demander une autorisation de travail`），但须同时满足两个硬条件：工作与所学相关（`en lien avec vos études`）、月薪税前超过 €2,800.53（`rémunération mensuelle brute supérieure à 2 800,53 €`）。学生打工的「年工时 60%（964 小时）上限」在本卡不适用。"
   },
   "risks": [
     {

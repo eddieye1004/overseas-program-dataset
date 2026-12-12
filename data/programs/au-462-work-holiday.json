@@ -296,6 +296,13 @@
       "description": "等待签证获批。获批后须在 1 年内入境澳大利亚，入境后才开始计算 12 个月停留期。",
       "duration": "4-8 周",
       "official_link": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462"
+    },
+    {
+      "step_no": 8,
+      "title": "落地安顿（首月）",
+      "description": "入境后：①经澳大利亚税务局（ATO）在线申请税号 TFN（入境后凭签证申请，受雇领薪必需）；②开立澳洲银行账户；③找工用官方 Workforce Australia 渠道；④中国护照不在 Medicare 互惠医疗名单内，须自备覆盖全程的医疗保险。",
+      "duration": "入境后 1–2 周",
+      "official_link": null
     }
   ],
   "work_conditions": {
@@ -381,5 +388,28 @@
     }
   ],
   "last_verified": "2026-12-09",
-  "verified_by": "eddieye1004"
+  "verified_by": "eddieye1004",
+  "total_cost": {
+    "range_cny": {
+      "min": 12000,
+      "max": 17000
+    },
+    "items_note": "条目 risks 既有总预算口径：出发前总预算 ¥1.2 万–1.7 万，含签证费 AUD 840、抽签注册费 AUD 25、机票、保险、落地首月生活；AUD 5,000 资金证明为须出示的存款而非支出，未计入总账。"
+  },
+  "income_baseline": {
+    "hourly_min": {
+      "local_amount": 26.44,
+      "currency": "AUD"
+    },
+    "note": "全国最低工资（无行业裁定覆盖时适用）；打工度假常见岗位多受行业裁定覆盖、时薪不低于此数，临时工（casual）另加 25% 加载即 AUD 33.05。来源：Fair Work Ombudsman 最低工资事实表（2026-07-01 起生效）。",
+    "basis_year": 2026
+  },
+  "next_window_certainty": {
+    "state": "inferred",
+    "expected_announcement": "2027 年 5 月前后（参照 2026-27 财年节奏：注册窗口于 2026 年 6 月上旬开放、公告在此前发布；以澳大利亚内政部公告为准）"
+  },
+  "entry_portal_direct": {
+    "url": "https://online.immi.gov.au/lusc/login",
+    "label": "ImmiAccount（抽签注册与签证递交）"
+  }
 }

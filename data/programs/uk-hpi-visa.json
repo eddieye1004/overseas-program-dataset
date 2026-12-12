@@ -25,11 +25,11 @@
       "mainland_china": "eligible",
       "hong_kong_china": "eligible",
       "taiwan_china": "eligible",
-      "note": "官方资格页未设国籍限制，门槛在于「学位授予院校是否在认可名单内」与「学位授予时间落在哪份名单的区间」。2026 年度（2026-11-01 至 2027-10-31 授予的学位）名单里的中国大陆院校 8 所：Peking University、Tsinghua University、Fudan University、Shanghai Jiao Tong University、Zhejiang University、Nanjing University、University of Science and Technology of China、Harbin Institute of Technology；香港 5 所：The University of Hong Kong、The Chinese University of Hong Kong、The Hong Kong University of Science and Technology、City University of Hong Kong、The Hong Kong Polytechnic University。"
+      "note": "官方资格页未设国籍限制，门槛在于「学位授予院校是否在认可名单内」与「学位授予时间落在哪份名单的区间」。2026 年度名单（适用于 2026-11-01 至 2027-10-31 授予的学位）：中国大陆 8 所——北京大学、清华大学、复旦大学、上海交通大学、浙江大学、南京大学、中国科学技术大学、哈尔滨工业大学；香港 5 所——香港大学、香港中文大学、香港科技大学、香港城市大学、香港理工大学。"
     },
     "age": {
       "min": 0,
-      "max": 99,
+      "max": null,
       "note": "官方未设年龄限制。0-99 表示「无年龄要求」，不是「未核实」。真正的约束是学位授予时间须在申请前 5 年内。"
     },
     "education": {

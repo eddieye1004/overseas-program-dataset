@@ -28,7 +28,7 @@
     },
     "age": {
       "min": 16,
-      "max": 99,
+      "max": null,
       "note": "官方原文 `You must be 16 or older to apply.`。全文无年龄上限。未满 18 岁另需提供旅行与住宿安排证明及父母/监护人同意书。"
     },
     "education": {

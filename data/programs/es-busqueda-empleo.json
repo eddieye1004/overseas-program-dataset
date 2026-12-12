@@ -28,7 +28,7 @@
     },
     "age": {
       "min": 0,
-      "max": 99,
+      "max": null,
       "note": "官方资格条件未设年龄限制。0–99 表示「无年龄门槛」，不是「未核实」。"
     },
     "education": {
@@ -98,6 +98,7 @@
         "amount": {
           "local_amount": 10.94,
           "currency": "EUR",
+          "cny_estimate": 85,
           "note": "对应 BOE Orden PJC/617/2025 费项 **2.1.6**，原文条目为 `Autorización de residencia para estudiante para la búsqueda de empleo o para emprender un proyecto empresarial (DA 17.ª L. 14/2013) (titular principal y sus familiares)`，金额 `10,94`。已按 BOE 原文逐字核对。"
         },
         "refundable": false
@@ -107,6 +108,7 @@
         "amount": {
           "local_amount": 16.08,
           "currency": "EUR",
+          "cny_estimate": 125,
           "note": "TIE（Tarjeta de Identidad de Extranjero）卡费，取卡时缴纳。与上面那笔 tasas 是两笔不同费用。"
         },
         "refundable": false

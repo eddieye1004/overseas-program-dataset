@@ -54,6 +54,22 @@ STALE_DAYS = 180
 # 超前更多才判为「核实日期在未来」。
 FUTURE_TOLERANCE_DAYS = 1
 
+# note 维护词软警告（呈现修复批二 格2-8，问题⑦第 3 条「防复发」）。
+# 口径刻意取窄：只查路径含 note 的字段、只认下面这组过程词。宽词（如「复核 /
+# 本次 / 命中」）在正常结论句里也会出现，全抓会让警告泛滥、失去信噪比，
+# 保鲜轮就不会再看这份清单了。命中只报 warning 不报 error：存量是历史维护
+# 叙事，逐条改写是保鲜轮的活，校验器的职责是让它每轮可见、点名到条目。
+NOTE_MAINTENANCE_WORDS = (
+    "抓取", "连接重置", "无头浏览器", "源码命中", "检索命中", "考据",
+    "爬取", "爬虫", "抓不到", "访问失败", "重试了", "本次核查", "我方",
+)
+
+# note 类字段长度上限（与格 2-3 的裁句验收线一致）：超长 note 往往是把
+# 维护流水整段塞进了结论字段。
+NOTE_LENGTH_LIMIT = 300
+
+NOTE_PATH_RE = re.compile(r"note", re.IGNORECASE)
+
 VALID_REGIONS = {
     "oceania", "asia", "europe", "north_america",
     "south_america", "africa", "global",
@@ -115,6 +131,13 @@ VALID_QUOTA_BASIS = {"annual", "concurrent"}
 VALID_SCHEDULE_TYPE = {"fixed_dates", "annual_cycle", "rolling", "no_window"}
 VALID_SCHEDULE_STATUS = {"open", "closed", "upcoming", "always_open", "unknown"}
 VALID_DATE_CONFIDENCE = {"confirmed", "inferred", "unknown"}
+
+# 深度补全字段（批三，深度标准 C1–C4 的字段位）。六个字段全部可选：缺失不报错
+# （缺口由摘要卡如实标注），但只要写了就必须格式成立——半成品结构比没有更误导人。
+#   next_window_certainty.state 三态与 C2 一一对应：已官宣 / 按往年规律推定 / 未公布
+#   funding_amount.period 发放口径
+VALID_CERTAINTY_STATES = {"confirmed", "inferred", "unpublished"}
+VALID_FUNDING_PERIODS = {"one_off", "monthly", "annual"}
 
 VALID_REQUIREMENT_TYPES = {
     "health_check", "criminal_record", "insurance", "no_dependents",
@@ -481,16 +504,63 @@ def check_enum(rep, fname, field, value, allowed):
     return True
 
 
-def check_required(rep, fname, obj, keys, prefix=""):
+def check_required(rep, fname, obj, keys, prefix="",
+                   nullable=("quota", "open_date", "close_date")):
     """检查 obj 是否包含全部 keys，返回缺失列表"""
     missing = []
     for k in keys:
         if k not in obj:
             missing.append(f"{prefix}{k}")
             rep.error(fname, f"{prefix}{k}", "缺少必填字段")
-        elif obj[k] is None and k not in ("quota", "open_date", "close_date"):
+        elif obj[k] is None and k not in nullable:
             rep.error(fname, f"{prefix}{k}", "字段值不得为 null")
     return missing
+
+
+# ---------------------------------------------------------------------------
+# note 卫生软警告（格 2-8）
+# ---------------------------------------------------------------------------
+
+def _iter_string_fields(obj, path=""):
+    """递归遍历 doc，产出 (字段路径, 字符串值)。
+
+    路径口径与 scan_notes.py 一致：对象键以 . 连接，数组下标写作 [i]。
+    """
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            yield from _iter_string_fields(v, f"{path}.{k}" if path else k)
+    elif isinstance(obj, list):
+        for i, v in enumerate(obj):
+            yield from _iter_string_fields(v, f"{path}[{i}]")
+    elif isinstance(obj, str):
+        yield path, obj
+
+
+def _check_note_hygiene(rep, fname, doc):
+    """note 维护词 / 超长软警告（格 2-8）：只警告不报错，退出码不受影响。
+
+    逐条点名（条目 id + 字段路径 + 命中词），保鲜轮回执附这份清单逐条处置：
+    真维护叙事改写为结论句或迁档，正常语境误报在回执里标注保留理由。
+    claim 字段不在本检查口径内（限长已由格 2-5 / 2-6 单独清完，口径分开）。
+    """
+    prog = doc.get("program", {})
+    pid = prog.get("id", "?") if isinstance(prog, dict) else "?"
+    for path, val in _iter_string_fields(doc):
+        if not NOTE_PATH_RE.search(path):
+            continue
+        hits = [w for w in NOTE_MAINTENANCE_WORDS if w in val]
+        if hits:
+            rep.warn(
+                fname, path,
+                f"条目 {pid} 的 {path} 含维护过程词「{'、'.join(hits)}」："
+                f"note 应只写结论，维护叙事请改写或迁入维护档案（软警告，不拦截）"
+            )
+        if len(val) > NOTE_LENGTH_LIMIT:
+            rep.warn(
+                fname, path,
+                f"条目 {pid} 的 {path} 过长（{len(val)} 字 > {NOTE_LENGTH_LIMIT} 字）："
+                f"超长 note 多为维护流水未裁，请裁句或迁档（软警告，不拦截）"
+            )
 
 
 # ---------------------------------------------------------------------------
@@ -581,14 +651,20 @@ def validate_program(rep, fname, doc):
         # 年龄
         age = elig.get("age", {})
         if isinstance(age, dict):
-            check_required(rep, p, age, ["min", "max", "note"], prefix="eligibility.age.")
+            # min/max 的 null 表示「官方未写明下限/上限」，不是漏填，故容忍 null
+            check_required(rep, p, age, ["min", "max", "note"], prefix="eligibility.age.",
+                           nullable=("min", "max"))
             if "min" in age and "max" in age:
                 try:
-                    if int(age["min"]) > int(age["max"]):
-                        rep.error(p, "eligibility.age",
-                                  f"min({age['min']}) 不得大于 max({age['max']})")
+                    lo = None if age["min"] is None else int(age["min"])
+                    hi = None if age["max"] is None else int(age["max"])
                 except (TypeError, ValueError):
                     rep.error(p, "eligibility.age", "min/max 必须是整数")
+                else:
+                    # 任一为 null 即无界，大小比较无意义
+                    if lo is not None and hi is not None and lo > hi:
+                        rep.error(p, "eligibility.age",
+                                  f"min({age['min']}) 不得大于 max({age['max']})")
 
         # 学历
         edu = elig.get("education", {})
@@ -860,6 +936,12 @@ def validate_program(rep, fname, doc):
     # --- 跨字段一致性 ---
     _check_consistency(rep, p, doc)
 
+    # --- note 卫生软警告（格 2-8，只警告不拦截） ---
+    _check_note_hygiene(rep, p, doc)
+
+    # --- 深度补全字段（批三，C1–C4：可选，出现时格式强制） ---
+    _check_depth_fields(rep, p, doc)
+
 
 def _check_quota(rep, fname, tl, doc):
     """配额四态的结构与证据约束。
@@ -1050,6 +1132,132 @@ def _check_staleness(rep, fname, field, date_str):
     elif age < -FUTURE_TOLERANCE_DAYS:
         rep.error(fname, field,
                   f"核实日期在未来（{date_str}，超前 {-age} 天），可能填写错误")
+
+
+def _check_depth_fields(rep, fname, doc):
+    """批三深度字段（C1–C4）：可选字段，出现时格式强制，缺失不报错"""
+    tc = doc.get("total_cost")
+    if tc is not None:
+        if not isinstance(tc, dict):
+            rep.error(fname, "total_cost", "必须是对象")
+        else:
+            rng = tc.get("range_cny")
+            if rng is None:
+                rep.error(fname, "total_cost.range_cny",
+                          "total_cost 存在时 range_cny 必填")
+            elif not isinstance(rng, dict):
+                rep.error(fname, "total_cost.range_cny", "必须是对象")
+            else:
+                lo, hi = rng.get("min"), rng.get("max")
+                for k, v in (("min", lo), ("max", hi)):
+                    if not isinstance(v, (int, float)) or isinstance(v, bool):
+                        rep.error(fname, f"total_cost.range_cny.{k}", "必须是数字")
+                    elif v < 0:
+                        rep.error(fname, f"total_cost.range_cny.{k}", "不得为负数")
+                if (isinstance(lo, (int, float)) and not isinstance(lo, bool)
+                        and isinstance(hi, (int, float)) and not isinstance(hi, bool)
+                        and lo > hi):
+                    rep.error(fname, "total_cost.range_cny",
+                              f"min({lo}) 不得大于 max({hi})")
+            if "items_note" in tc and not isinstance(tc["items_note"], str):
+                rep.error(fname, "total_cost.items_note", "必须是字符串")
+
+    ib = doc.get("income_baseline")
+    if ib is not None:
+        if not isinstance(ib, dict):
+            rep.error(fname, "income_baseline", "必须是对象")
+        elif not ib:
+            rep.error(fname, "income_baseline",
+                      "空对象没有意义：要不就别写这个字段")
+        else:
+            if "hourly_min" in ib:
+                if isinstance(ib["hourly_min"], dict):
+                    _check_money(rep, fname, "income_baseline.hourly_min",
+                                 ib["hourly_min"])
+                else:
+                    rep.error(fname, "income_baseline.hourly_min", "必须是金额对象")
+            if "basis_year" in ib and not isinstance(ib["basis_year"], int):
+                rep.error(fname, "income_baseline.basis_year", "必须是整数年份")
+            if "note" in ib and not isinstance(ib["note"], str):
+                rep.error(fname, "income_baseline.note", "必须是字符串")
+
+    fa = doc.get("funding_amount")
+    if fa is not None:
+        if not isinstance(fa, dict):
+            rep.error(fname, "funding_amount", "必须是对象")
+        else:
+            if "amount" not in fa:
+                rep.error(fname, "funding_amount.amount",
+                          "funding_amount 存在时 amount 必填")
+            elif isinstance(fa["amount"], dict):
+                _check_money(rep, fname, "funding_amount.amount", fa["amount"])
+            else:
+                rep.error(fname, "funding_amount.amount", "必须是金额对象")
+            if "period" in fa:
+                check_enum(rep, fname, "funding_amount.period", fa["period"],
+                           VALID_FUNDING_PERIODS)
+            if "note" in fa and not isinstance(fa["note"], str):
+                rep.error(fname, "funding_amount.note", "必须是字符串")
+
+    nwc = doc.get("next_window_certainty")
+    if nwc is not None:
+        if not isinstance(nwc, dict):
+            rep.error(fname, "next_window_certainty", "必须是对象")
+        else:
+            if "state" not in nwc:
+                rep.error(fname, "next_window_certainty.state",
+                          "next_window_certainty 存在时 state 必填")
+            else:
+                check_enum(rep, fname, "next_window_certainty.state",
+                           nwc["state"], VALID_CERTAINTY_STATES)
+                # C2 口径：推定必须给官宣预计时点，否则「推定」只是一句空话
+                if nwc["state"] == "inferred" and not nwc.get("expected_announcement"):
+                    rep.error(fname, "next_window_certainty.expected_announcement",
+                              "state=inferred 时必须给官宣预计时点（深度标准 C2）")
+            if ("expected_announcement" in nwc
+                    and not isinstance(nwc["expected_announcement"], str)):
+                rep.error(fname, "next_window_certainty.expected_announcement",
+                          "必须是字符串")
+
+    epd = doc.get("entry_portal_direct")
+    if epd is not None:
+        if not isinstance(epd, dict):
+            rep.error(fname, "entry_portal_direct", "必须是对象")
+        else:
+            if "url" not in epd:
+                rep.error(fname, "entry_portal_direct.url",
+                          "entry_portal_direct 存在时 url 必填")
+            else:
+                check_url(rep, fname, "entry_portal_direct.url", epd["url"])
+            if "label" in epd and not isinstance(epd["label"], str):
+                rep.error(fname, "entry_portal_direct.label", "必须是字符串")
+
+    pts = doc.get("points_table")
+    if pts is not None:
+        if not isinstance(pts, list):
+            rep.error(fname, "points_table", "必须是数组")
+        elif not pts:
+            rep.error(fname, "points_table",
+                      "空数组没有意义：要不就别写这个字段")
+        else:
+            for i, row in enumerate(pts):
+                where = f"points_table[{i}]"
+                if not isinstance(row, dict):
+                    rep.error(fname, where, "每行必须是对象")
+                    continue
+                if "criterion" not in row:
+                    rep.error(fname, f"{where}.criterion", "缺少 criterion")
+                elif not isinstance(row["criterion"], str):
+                    rep.error(fname, f"{where}.criterion", "必须是字符串")
+                if "points" not in row:
+                    rep.error(fname, f"{where}.points", "缺少 points")
+                elif not isinstance(row["points"], (int, float)) \
+                        or isinstance(row["points"], bool):
+                    rep.error(fname, f"{where}.points", "必须是数字")
+                elif row["points"] < 0:
+                    rep.error(fname, f"{where}.points", "不得为负数")
+                if "note" in row and not isinstance(row["note"], str):
+                    rep.error(fname, f"{where}.note", "必须是字符串")
 
 
 def _check_consistency(rep, fname, doc):

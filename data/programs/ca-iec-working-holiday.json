@@ -135,6 +135,13 @@
       "description": "（仅限合格护照持有人）被抽中后收到申请邀请（Invitation to Apply），在规定期限内提交完整申请。",
       "duration": "不定",
       "official_link": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec.html"
+    },
+    {
+      "step_no": 4,
+      "title": "落地安顿（首月）",
+      "description": "入境激活工签后：①到 Service Canada 申请社会保险号 SIN（受雇必需）；②开立加拿大银行账户；③按所在省规定登记省级医保（部分省有等待期，等待期内靠 IEC 强制购买的私人保险覆盖）。",
+      "duration": "入境后 1–2 周",
+      "official_link": null
     }
   ],
   "work_conditions": {
@@ -193,5 +200,28 @@
     }
   ],
   "last_verified": "2026-12-12",
-  "verified_by": "eddieye1004"
+  "verified_by": "eddieye1004",
+  "total_cost": {
+    "range_cny": {
+      "min": 14900,
+      "max": 15100
+    },
+    "items_note": "逐项加总：官方费用 CAD 372.75（参与费 187.75〔2026-12-01 起现行价，canada.ca IEC 页 2026-12-02 版；条目 timeline.fees 已同步现行价 187.75〕+ 开放工签持有人费 100 + 生物识别 85），按条目内汇率（≈5.20）折合约 ¥1,940；加落地资金证明 CAD 2,500 = ¥13,000（条目 cny_estimate，官方口径为首 3 个月生活费）。机票与全程医疗保险（官方强制、价格因人而异）未计入。本条目仅适用于中国香港/中国台湾护照（中国大陆护照不可申请）。"
+  },
+  "income_baseline": {
+    "hourly_min": {
+      "local_amount": 18.15,
+      "currency": "CAD"
+    },
+    "note": "联邦最低工资（仅联邦监管行业适用，2026-04-01 起）；多数岗位适用省最低工资，如 BC 省 CAD 18.25（2026-06-01 起）、安省 CAD 17.95（2026-10-01 起）。",
+    "basis_year": 2026
+  },
+  "next_window_certainty": {
+    "state": "unpublished",
+    "expected_announcement": "2027 季开放日期未公布（2026 季池子已关闭，canada.ca IEC 页 2026-12-02 版口径）"
+  },
+  "entry_portal_direct": {
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/become-candidate.html",
+    "label": "创建 IEC 候选人档案（经 IRCC 安全账号/GCKey 进入候选池）"
+  }
 }

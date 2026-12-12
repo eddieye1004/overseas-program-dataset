@@ -31,13 +31,13 @@
     },
     "age": {
       "min": 0,
-      "max": 99,
+      "max": null,
       "note": "法规与项目页均未设年龄限制。0-99 表示「无年龄要求」，不是「未核实」。"
     },
     "education": {
       "minimum_level": "master",
       "major_restriction": [],
-      "note": "须具备与「教授或研究学者」相称的教育背景或同等经历（官方原文 `Be a professor or research scholar or someone with similar education and or experience`）。法规未规定具体学位层级，实务上博士或即将完成博士学业者为主；硕士加相当研究经历也可被接受，由 Sponsor 判断。岗位本身必须是临时性质——官方原文 `The research scholar's appointment to a position shall be temporary, even if the position itself is permanent.`"
+      "note": "须具备与「教授或研究学者」相称的教育背景或同等经历（官方原文：`Be a professor or research scholar or someone with similar education and or experience`）。法规未规定具体学位层级，实务上以博士或即将完成博士学业者为主；硕士加相当研究经历也可被接受，由 Sponsor 判断。岗位任命必须是临时性质——即使岗位本身是永久职位。"
     },
     "language": {
       "required": true,

@@ -29,7 +29,7 @@
     },
     "age": {
       "min": 0,
-      "max": 99,
+      "max": null,
       "note": "不设年龄上下限，只影响积分：申请时未满 35 岁得 20 分，未满 40 岁得 15 分，未满 45 岁得 10 分；45 岁及以上该项不得分，但仍可申请，只要其余项目补足 70 分。0-99 表示「无年龄门槛」，不是「未核实」。"
     },
     "education": {
@@ -68,7 +68,7 @@
     "mechanism": "rolling",
     "quota_status": "unverified",
     "quota": null,
-    "quota_note": "奥地利按《定居与居留法》（NAG）设有联邦最高限额（Bundeshöchstzahl）制度，部分居留类别受年度配额约束；但 very highly qualified（红白红卡高资质档）是否被列入、当年数字多少，仍未从官方一手来源确认。已逐页排查（2026-11-11）：① migration.gv.at 的高资质人才页（含积分表全文）；② 同站 FAQ 页；③ 同站「永久居留」总览页——三页均未出现 quota / Bundeshöchstzahl / contingent 一类表述；④ BMI（内政部）的居留事务页亦无配额内容。⑤ 权威法律数据库 ris.bka.gv.at 本次访问被 Myra 安全验证拦截（HTTP 503 挑战页），无法读取 NAG 条文原文，故未能从法条侧确证。卡点：需读到当年 NAG 的 Bundeshöchstzahl 条例（Verordnung）原文，或将问题直接提交受理机关（维也纳 MA 35／州政府）书面确认；在拿到其中任一项之前不填数字，也不据「没找到」推断为无配额。",
+    "quota_note": "奥地利《定居与居留法》（NAG）设联邦最高限额（Bundeshöchstzahl）制度，部分居留类别受年度配额约束；但红白红卡高资质档是否被列入、当年数字多少，未从官方一手来源确认：官方高资质页、FAQ 与内政部居留页均未出现配额表述，法律数据库中的 NAG 条文原文亦未能读取。在拿到当年限额条例原文或受理机关（维也纳 MA 35／州政府）书面确认前，不填数字，也不据「没找到」推断为无配额。",
     "schedule": {
       "type": "rolling",
       "status": "always_open",

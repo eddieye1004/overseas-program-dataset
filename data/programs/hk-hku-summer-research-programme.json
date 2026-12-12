@@ -28,7 +28,7 @@
   ],
   "eligibility": {
     "age": {
-      "max": 99,
+      "max": null,
       "min": 0,
       "note": "官网未公布年龄要求（0–99 表示官方无年龄要求，不是未核实）；以年级与成绩为准。"
     },
@@ -90,6 +90,18 @@
     {
       "description": "门槛为 CGPA ≥3.6 且优先高年级与有科研经历者，竞争激烈；2026 届法律学院不参与，各年参与学院可能变动。",
       "level": "warning"
+    },
+    {
+      "level": "warning",
+      "description": "申请费 HK$300 不退还（港大研究生院官网 FAQ 口径），递交前须确认材料齐备。"
+    },
+    {
+      "level": "warning",
+      "description": "奖学金与机票/住宿支持金额可能因预算审批调整（官网原文：amount may be adjusted pending approval of budget），不应当作确定收入做预算。"
+    },
+    {
+      "level": "warning",
+      "description": "非本地学生须办学生签证：港大时间表口径为录取后立即递交、预留 8–10 周，拖延可能赶不上 6 月中旬线下开始日。"
     }
   ],
   "schema_version": "0.1.0",
@@ -129,17 +141,35 @@
       "description": "10 周密集科研训练，结业后发 HK$10,000 奖学金。",
       "step_no": 5,
       "title": "完成项目"
+    },
+    {
+      "step_no": 6,
+      "title": "落地住宿与报到",
+      "description": "①大学宿舍：所有参与者可订（优惠价），但住宿时段固定、不可选宿舍楼，预订指引随录取发出（官网 FAQ 口径）；②抵港后按研究生院通知完成报到与学生证办理。",
+      "duration": "录取后至抵港",
+      "official_link": null
     }
   ],
   "timeline": {
     "fees": [
       {
         "amount": {
-          "currency": "HKD",
           "local_amount": 300,
+          "currency": "HKD",
+          "cny_estimate": 275,
           "note": "不退还"
         },
         "item": "申请费",
+        "refundable": false
+      },
+      {
+        "item": "学生签证/入境许可证签发费",
+        "amount": {
+          "local_amount": 330,
+          "currency": "HKD",
+          "cny_estimate": 300,
+          "note": "入境处普通签证/入境许可证签发费：2025-09-08 起为 HK$330（此前 HK$230）。据入境处收费表口径、多个官方文件引用源一致；本格未直读收费表原文，属二级转引，递交前请查入境处收费表复核。"
+        },
         "refundable": false
       }
     ],
@@ -170,5 +200,17 @@
   "verified_by": "eddieye1004",
   "work_conditions": {
     "note": "项目期 10 周（港大各参与学院研究方向，2026 届法律学院除外）。结业奖学金 HK$10,000；机票支持上限 HK$5,000、大学住宿支持上限 HK$5,000（均凭票报销；在港居住/就读者仅享住宿支持）；金额可能因预算审批调整。"
+  },
+  "funding_amount": {
+    "amount": {
+      "local_amount": 10000,
+      "currency": "HKD"
+    },
+    "period": "one_off",
+    "note": "结业奖学金 HK$10,000（完成项目后发放）；另有机票支持上限 HK$5,000、大学住宿支持上限 HK$5,000（凭票报销；在港居住/就读者仅享住宿支持）；金额可能因预算审批调整（港大研究生院官网口径）。"
+  },
+  "next_window_certainty": {
+    "state": "inferred",
+    "expected_announcement": "2026 年底至 2027 年初（2027 届日期未公布；参照 2026 届于 2026 年 1 月上旬开放申请的节奏）"
   }
 }

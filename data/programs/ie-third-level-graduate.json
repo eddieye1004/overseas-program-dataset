@@ -29,13 +29,13 @@
     },
     "age": {
       "min": 0,
-      "max": 99,
+      "max": null,
       "note": "官方资格条件未设年龄限制。0–99 表示「无年龄门槛」，不是「未核实」。"
     },
     "education": {
       "minimum_level": "bachelor_completed",
       "major_restriction": [],
-      "note": "须取得爱尔兰国家资格框架（NFQ）**Level 8 及以上**的学位。Level 8 = 本科（honours bachelor degree）；Level 9 = 硕士。授予机构须为认可的爱尔兰机构，官方列举包括：都柏林圣三一学院、都柏林大学（UCD）、都柏林城市大学（DCU）、都柏林理工大学（TU Dublin）、梅努斯大学、芒斯特理工大学（MTU）、科克大学（UCC）、高威大学（NUI Galway）、利默里克大学（UL）、爱尔兰皇家外科医学院（RCSI）、技术学院（Institutes of Technology）、以及 QQI（Quality and Qualifications Ireland）认证的奖项。"
+      "note": "须取得爱尔兰国家资格框架（NFQ）**Level 8 及以上**学位（Level 8 = 本科 honours，Level 9 = 硕士），授予机构须为认可的爱尔兰机构，官方列举包括：都柏林圣三一学院、都柏林大学（UCD）、都柏林城市大学（DCU）、都柏林理工大学（TU Dublin）、梅努斯大学、芒斯特理工大学（MTU）、科克大学（UCC）、高威大学（NUI Galway）、利默里克大学（UL）、爱尔兰皇家外科医学院（RCSI）、技术学院（Institutes of Technology），以及 QQI 认证的奖项。"
     },
     "language": {
       "required": false,
@@ -56,7 +56,7 @@
       {
         "type": "degree_completed_proof",
         "required": true,
-        "note": "须提交最终学位的证明：学位证书（parchment），或毕业典礼尚未举行时由授予机构出具的**官方信函**确认学位已取得。官方原文：`Must present evidence of the final award being attained by way of a parchment or, in circumstances where the graduation ceremony is yet to take place, an official letter for the awarding body / institution confirming that the award has been achieved.` 注意：本计划是「已毕业」才申请，不是在读期间续签。"
+        "note": "须提交最终学位证明：学位证书（parchment）；毕业典礼尚未举行时，可由授予机构出具**官方信函**确认学位已取得（官方原文：`evidence of the final award being attained by way of a parchment or ... an official letter ... confirming that the award has been achieved`）。注意：本计划面向「已毕业」者申请，不是在读期间续签。"
       },
       {
         "type": "insurance",
@@ -104,6 +104,7 @@
         "amount": {
           "local_amount": 300,
           "currency": "EUR",
+          "cny_estimate": 2370,
           "note": "官方原文：`You must pay a fee of 300 per person to register.` 单位按欧元计（原文只写数字 300，币种按爱尔兰注册费惯例为欧元）。"
         },
         "refundable": false

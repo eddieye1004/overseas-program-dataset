@@ -29,7 +29,7 @@
     },
     "age": {
       "min": 18,
-      "max": 99,
+      "max": null,
       "note": "官方原文：`18 years and over`。只有下限，没有上限；99 表示「无上限」，不是「未核实」。"
     },
     "education": {
@@ -112,6 +112,7 @@
         "amount": {
           "local_amount": 300,
           "currency": "EUR",
+          "cny_estimate": 2370,
           "note": "官方原文：`a €300 non-refundable administrative fee for each applicant`，按每位申请人计，银行转账支付。收到款项后才开始审理。"
         },
         "refundable": false

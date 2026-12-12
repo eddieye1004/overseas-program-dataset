@@ -30,13 +30,13 @@
     },
     "age": {
       "min": 0,
-      "max": 99,
+      "max": null,
       "note": "官方未设年龄上下限。0-99 表示「无年龄门槛」，不是「未核实」。年龄只通过「工作经验年限」间接影响得分——特殊技能路径要求 6 年以上相关经验。"
     },
     "education": {
       "minimum_level": "bachelor_completed",
       "major_restriction": [],
-      "note": "三条路径任选其一：①完成高中层级不少于三年的职业培训，且挪威存在对应的职业培训项目（`a completed vocational training programme of at least three years at upper secondary school level ... There must be a corresponding vocational training programme in Norway.`）；②完成大学/大学学院的教育或学位，例如工程师或护理学士（`completed education or degree from a university/ university college, for example a bachelor's degree as an engineer or nurse.`）；③特殊技能——通过长期职业实践获得的技能，一般要求至少 6 年工作经验（`special qualifications are skills acquired through long professional experience ... Generally, you must have at least six years of work experience.`）。专业不限，但岗位须与学历或资格对应。"
+      "note": "三条路径任选其一：①完成高中层级不少于三年的职业培训，且挪威存在对应的职业培训项目；②完成大学/大学学院的教育或学位（例如工程师或护理学士）；③特殊技能——通过长期职业实践获得的技能，一般要求至少 6 年工作经验。专业不限，但岗位须与学历或资格对应。"
     },
     "language": {
       "required": false,

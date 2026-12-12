@@ -13,7 +13,7 @@
   ],
   "eligibility": {
     "age": {
-      "max": 99,
+      "max": null,
       "min": 0,
       "note": "官网未公布年龄要求（0–99 表示官方无年龄要求，不是未核实）。"
     },
@@ -147,6 +147,18 @@
         "year": 2027,
         "status": "unknown",
         "note": "滚动制没有年度窗口，规则按 ISTA 官网当期版本执行。"
+      }
+    ],
+    "fees": [
+      {
+        "item": "申请费与处理费",
+        "amount": {
+          "local_amount": 0,
+          "currency": "EUR",
+          "cny_estimate": 0,
+          "note": "官网明示无申请费与处理费（条目 eligibility.funds 既有已核口径）；实习为带薪雇佣，申请人侧官方费用为零。"
+        },
+        "refundable": false
       }
     ]
   },

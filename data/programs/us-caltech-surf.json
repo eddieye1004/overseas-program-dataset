@@ -23,7 +23,7 @@
   ],
   "eligibility": {
     "age": {
-      "max": 99,
+      "max": null,
       "min": 0,
       "note": "官网未公布年龄要求（0–99 表示官方无年龄要求，不是未核实）；资格以在读本科身份为准。"
     },
@@ -148,6 +148,13 @@
       "description": "夏季在校全职研究 10 周，交两份中期报告、摘要与技术报告，并作结题口头报告。",
       "step_no": 5,
       "title": "完成项目"
+    },
+    {
+      "step_no": 6,
+      "title": "落地住宿与报到",
+      "description": "录取后：①住宿名额有限、不保证录取者获得，经 SFP 办公室于 4 月初发出的通道申请，费用自理（官网口径）；②抵达 Pasadena 后按 SFP 办公室通知完成报到手续。",
+      "duration": "录取后至项目开始",
+      "official_link": null
     }
   ],
   "timeline": {
@@ -184,5 +191,20 @@
   "verified_by": "eddieye1004",
   "work_conditions": {
     "note": "项目期 10 周（全职、在校，理工全学科，以 Caltech 教员课题为准）。2027 届奖学金 $8,354/10 周（2026 届为 $8,110）；住宿不含，须自理；期间不得修课或兼职，不接受远程。"
+  },
+  "funding_amount": {
+    "amount": {
+      "local_amount": 8354,
+      "currency": "USD"
+    },
+    "period": "one_off",
+    "note": "2027 届 10 周奖学金总额（条目 work_conditions 口径，与 Caltech SFP 官网一致）；住宿不在奖金内、须自理。"
+  },
+  "next_window_certainty": {
+    "state": "confirmed"
+  },
+  "entry_portal_direct": {
+    "url": "https://sfponline.caltech.edu",
+    "label": "SFP Online 申请系统（Caltech Student-Faculty Programs）"
   }
 }

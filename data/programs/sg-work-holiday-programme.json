@@ -242,5 +242,9 @@
     }
   ],
   "last_verified": "2026-11-03",
-  "verified_by": "eddieye1004"
+  "verified_by": "eddieye1004",
+  "next_window_certainty": {
+    "state": "confirmed",
+    "expected_announcement": "不适用：MOM 官方口径为 2,000 人同时在册上限内全年受理，无年度窗口与重开官宣周期（mom.gov.sg WHP 资格页口径）"
+  }
 }

@@ -49,7 +49,7 @@
         "cny_estimate": 15500,
         "note": "官方原文：sufficient funds to support yourself for the initial period of your holiday (KRW 3,000,000 minimum)。旧记录里「申请前 1 周内开具」无官方来源，已删除。"
       },
-      "note": "手册资格条件给出门槛 300 万韩元（原文 `Have sufficient funds to support yourself for the initial period of your holiday (KRW 3,000,000 minimum)`），材料页写 `Supporting financial documentation (ex: certified copy of a bank statement)`。手册未规定开具时限、账户持有人或流水时长，并明确「requirements may vary among respective Embassies/Consulates/KVAC」。"
+      "note": "手册资格条件给出门槛 300 万韩元（原文：`Have sufficient funds ... (KRW 3,000,000 minimum)`），材料页要求银行对账单一类财务证明（`certified copy of a bank statement`）。手册未规定开具时限、账户持有人或流水时长，并明确要求可能因使领馆/KVAC 而异（`requirements may vary among respective Embassies/Consulates/KVAC`）。"
     },
     "other_requirements": [
       {
@@ -215,7 +215,7 @@
       "外语讲师（language instructors）",
       "部分演艺类工作（some entertainment-related work）"
     ],
-    "note": "每周最多工作 25 小时（官方原文 `maximum working hours: 25 hours/week`；手册 Q&A：`H-1 (Working Holiday) Visa holders cannot work more than 25 hours per week`）。加拿大籍豁免该限制，可每周 40 小时、每年 2,080 小时。同一雇主与学习期上限按国别不同：中国香港为各 6 个月，中国台湾两者均无限制，澳大利亚为同雇主 6 个月、学习 4 个月，以色列为同雇主 3 个月。打工须为度假的附带活动（`as an incidental aspect of their holiday, rather than primary purpose, in order to supplement their travel funds`）。2026 年韩国最低时薪 10,320 韩元，外籍与本国同酬。旧记录里「全年上限 1,300 小时」是按 25×52 推算所得，非官方表述，已删除。"
+    "note": "每周最多工作 25 小时（官方原文 `maximum working hours: 25 hours/week`）；加拿大籍豁免，可每周 40 小时、每年 2,080 小时。同一雇主与学习期上限按国别不同：香港各 6 个月，台湾均无限制，澳大利亚同雇主 6 个月、学习 4 个月，以色列同雇主 3 个月。打工须为度假的附带活动，用于补充旅费。2026 年韩国最低时薪 10,320 韩元，外籍与本国同酬。旧记录「全年上限 1,300 小时」系按 25×52 推算、非官方表述，已删除。"
   },
   "risks": [
     {
@@ -272,5 +272,9 @@
     }
   ],
   "last_verified": "2026-11-08",
-  "verified_by": "eddieye1004"
+  "verified_by": "eddieye1004",
+  "next_window_certainty": {
+    "state": "unpublished",
+    "expected_announcement": "无窗口可公布：中国大陆不在韩国 H-1 签约国家/地区名单内（WHIC 官方参与国名单口径），无面向中国大陆护照的窗口官宣"
+  }
 }

@@ -29,7 +29,7 @@
     },
     "age": {
       "min": 18,
-      "max": 99,
+      "max": null,
       "note": "官方原文：`Usually, you must be 18 years old or older at the time we decide your visa application.` 只有下限 18 岁，没有上限。这里的 99 表示「无上限」，不是「未核实」。未满 18 岁的申请会被单独按「未成年人最佳利益」评估，不是绝对禁止，但条件更严。"
     },
     "education": {
@@ -51,7 +51,7 @@
       {
         "type": "internship_contract",
         "required": true,
-        "note": "须有已获批的担保方（approved sponsor）与已获批的提名（approved nomination）。官方原文：`Your sponsor must have nominated you for a program of occupational training unless they are an Australian Commonwealth Government agency.` 以及 `We must approve this nomination before you can apply for this visa.` 也就是说顺序是「担保方获批 → 提名获批 → 你递签」，跳步会直接不合格。"
+        "note": "须先有已获批的担保方（approved sponsor）与提名（approved nomination）。官方原文：`Your sponsor must have nominated you for a program of occupational training unless they are an Australian Commonwealth Government agency.`；`We must approve this nomination before you can apply for this visa.` 顺序是「担保方获批 → 提名获批 → 你递签」，跳步不合格。"
       },
       {
         "type": "health_check",
@@ -110,9 +110,10 @@
       {
         "item": "签证申请费（Visa application charge）",
         "amount": {
-          "local_amount": 0,
+          "local_amount": 535,
           "currency": "AUD",
-          "note": "官方页面把金额写成由前端脚本注入的 `BasePrice` 占位符（`From <span data-svpattribute=\"BasePrice\" ...>`），直接抓页面拿不到数字，需在内政部 Visa Pricing Estimator 里按 407 与当期币种查询。本记录不填一个猜测值。"
+          "cny_estimate": 2510,
+          "note": "官方页面把金额写成由前端脚本注入的 `BasePrice` 占位符，直接抓页面拿不到数字。本数字为内政部现行收费表（2026–27 财年）主申请人费率 AUD 535（2026-07-01 起），经抄录该表的公开对照页与注册移民代理复核页交叉一致，属二级转引；递交前请在内政部 Visa Pricing Estimator 里按 407 复核。"
         },
         "refundable": false
       },
@@ -121,6 +122,7 @@
         "amount": {
           "local_amount": 170,
           "currency": "AUD",
+          "cny_estimate": 800,
           "note": "官方原文 `AUD170.00 to nominate`。这笔是担保方为提名你而付的费用，不是申请人付的签证费；有的雇主会转嫁给申请人，属于双方约定，不是官方收费。"
         },
         "refundable": false

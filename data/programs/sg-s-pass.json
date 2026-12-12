@@ -29,7 +29,7 @@
     },
     "age": {
       "min": 0,
-      "max": 99,
+      "max": null,
       "note": "官方设有年龄相关的薪资分档（`benchmarked against the top one-third of the local associate professionals and technicians (APT) salaries by age`），即年龄越大、要求的月薪越高，但没有把年龄当作硬性排除条件。0–99 表示「无年龄门槛」，不是「未核实」。具体分档金额见 MOM 的 Self-Assessment Tool，本记录不逐档抄写，因为该表会调整。"
     },
     "education": {
@@ -66,7 +66,7 @@
     "quota": 1,
     "quota_basis": "concurrent",
     "quota_source": "https://www.mom.gov.sg/passes-and-permits/s-pass/quota-and-levy",
-    "quota_note": "这里记录的是「S Pass 受配额约束」这一事实，不是某个具体名额数字。官方原文：`You are limited by a quota and must pay the monthly foreign worker levy for each S Pass holder you employ.` 配额按**雇主**的在职员工总数计算比例（不是按申请人国籍分配年度名额），因此不存在「中国大陆每年 N 个」这样的数字。quota 字段填 1 仅表示「存在配额机制」；具体比例与征费金额见 MOM 的 Levy and quota requirements 页，本记录不填猜测值。这与「年度发放上限」是两种完全不同的配额口径，故 quota_basis 记为 concurrent。",
+    "quota_note": "本条记录的是「S Pass 受配额约束」这一事实，非名额数字。官方原文：`You are limited by a quota and must pay the monthly foreign worker levy for each S Pass holder you employ.` 配额按**雇主**员工总数比例计算（非按国籍分配），不存在「某国籍每年 N 个」数字；quota 填 1 仅表示存在配额机制，比例与征费见 MOM 的 Levy and quota requirements 页，不填猜测值。故 quota_basis 记为 concurrent（与年度发放上限是两种口径）。",
     "schedule": {
       "type": "rolling",
       "status": "always_open",
@@ -91,9 +91,20 @@
       {
         "item": "准证申请费（由雇主支付）",
         "amount": {
-          "local_amount": 0,
+          "local_amount": 105,
           "currency": "SGD",
-          "note": "官方在本页未列固定申请费；S Pass 的成本主要体现为雇主每月缴纳的外籍劳工税（foreign worker levy），按人头计。本记录不填猜测金额，须查 MOM 的 levy 页面。"
+          "cny_estimate": 570,
+          "note": "MOM 官方申请页（Apply for an S Pass）明示：提交申请时缴 $105。申请人本人不缴。"
+        },
+        "refundable": false
+      },
+      {
+        "item": "准证签发费（由雇主支付）",
+        "amount": {
+          "local_amount": 100,
+          "currency": "SGD",
+          "cny_estimate": 545,
+          "note": "MOM 官方申请页明示：签发时缴 $100/张。另有雇主按月缴纳的外籍劳工税（levy），按行业与档位浮动，见 MOM levy 页，本记录不填固定数。"
         },
         "refundable": false
       }

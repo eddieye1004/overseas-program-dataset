@@ -28,7 +28,7 @@
     },
     "age": {
       "min": 0,
-      "max": 99,
+      "max": null,
       "note": "官方资格条件未设年龄限制。0–99 表示「无年龄门槛」，不是「未核实」。"
     },
     "education": {
@@ -98,6 +98,7 @@
         "amount": {
           "local_amount": 76.46,
           "currency": "EUR",
+          "cny_estimate": 600,
           "note": "按「转换」口径：卡制作费 €30.46 + 印花税（marca da bollo）€16 + 邮局寄送费 €30 = €76.46。**另有 €40 贡献金（contributo）是否收取存在 Questura 口径差异**——portaleimmigrazione 的费用表列有「3 个月以上至 1 年」档 €40，但实践中部分 Questura 对学习转求职/工作不收。若收，合计为 €116.46。本记录按事实包口径记 €76.46，并把差异写明，不替读者做判断。"
         },
         "refundable": false
