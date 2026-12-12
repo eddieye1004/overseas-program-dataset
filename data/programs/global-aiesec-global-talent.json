@@ -29,7 +29,7 @@
     },
     "age": {
       "min": 0,
-      "max": null,
+      "max": 99,
       "note": "⚠️ 未核实。官方页 aiesec.org/global-talent（2026-10-30 复核）全文未出现任何年龄限制表述（`18` 命中 0 次），因此不再保留「18-30 岁」这一无官方依据的二手数字。原数值来自第三方概述页 Opportunity Nest。报名前须向 AIESEC 中国分会确认。"
     },
     "education": {

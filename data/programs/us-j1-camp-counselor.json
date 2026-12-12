@@ -31,7 +31,7 @@
     },
     "age": {
       "min": 18,
-      "max": null,
+      "max": 99,
       "note": "法规原文只有下限：Are at least 18 years of age（22 CFR 62.30(b)(1)）。全文无年龄上限，因此 18 岁以上不限。这是「确认没有上限」，不是「未核实」。"
     },
     "education": {

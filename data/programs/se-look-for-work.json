@@ -29,7 +29,7 @@
     },
     "age": {
       "min": 0,
-      "max": null,
+      "max": 99,
       "note": "官方未设年龄上下限。0-99 表示「无年龄门槛」，不是「未核实」。唯一的年龄相关规则是线上申请系统（e-service）要求申请人年满 18 岁（`To apply in the e-service, you must be 18 years or older`），这是使用系统的条件，不是居留许可本身的资格条件。"
     },
     "education": {

@@ -14,11 +14,11 @@
 | 指标 | 数值 |
 |---|---|
 | 项目数 | 47 |
-| 来源条目 | 149（primary 140 / secondary 9） |
-| 去重后的 URL 数 | 139（另有 47 个 `official_url` 入口） |
-| 最近一次核实 | 2026-12-07 |
+| 来源条目 | 153（primary 144 / secondary 9） |
+| 去重后的 URL 数 | 143（另有 47 个 `official_url` 入口） |
+| 最近一次核实 | 2026-12-12 |
 | 最早一次核实 | 2026-09-17 |
-| 距今最久的来源 | `global-iaeste`（2026-09-17，距最近一次核实 81 天） |
+| 距今最久的来源 | `global-iaeste`（2026-09-17，距最近一次核实 86 天） |
 
 每张表里的「分级」列由 `scripts/validate.py` 的 `classify_source()` 现算，不是人工标注 —— 规则见文末。
 
@@ -73,7 +73,8 @@
 | 1 | primary | Work and Holiday visa (subclass 462) | Australian Department of Home Affairs | <https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462> | A · 政府/法律 | 2026-10-16 | 基本资格（18-30 岁含、指定国家护照、不可携带子女）、停留期 12 个月、签证费 AUD 840（官方页 data-svpattribute 渲染值 AUD840.00）、中国/印度/越南护照持有人须先参加 ballot 并被随机抽中；2026-10-30 复核：AUD 670 为 2026-07-01 前旧价，页面已不含该数字 |
 | 2 | primary | Work and Holiday visa (subclass 462) — First Work and Holiday visa | Australian Department of Home Affairs | <https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/first-work-holiday-462> | A · 政府/法律 | 2026-10-30 | 首次 462 的资格（be 18 to 30 years old inclusive、apply from outside Australia、not be accompanied by dependent children）、停留 12 个月、签证费 AUD840.00、资金 AUD5,000、中国/印度/越南护照持有人须先经 ballot 抽中、平均审理约三个月 |
 | 3 | primary | New Work and Holiday (subclass 462) visa pre-application process | Australian Department of Home Affairs | <https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-work-and-holiday-subclass-462-visa-pre-application-process> | A · 政府/法律 | 2026-10-30 | 中国、印度、越南护照持有人必须先参加签证预申请（ballot）并被随机抽中，才能递交首次 462 申请；该页 2026-10-19 更新，正文由前端渲染 |
-| 4 | secondary | Working Holiday Visa FAQ（澳大利亚旅游局） | Tourism Australia（澳大利亚旅游局） | <https://www.australia.com/en/youth-travel/working-holiday-visa/faq.html> | C · 其他第三方 | 2026-10-16 | 旅游推广性质的 462 / 417 类别说明与常见问题（非移民局官方页，仅作辅证） |
+| 4 | primary | Working Holiday Maker visa reforms — Ministerial press conference (Tony Burke, 2026-11-17) | Minister for Home Affairs (Australia) | <https://minister.homeaffairs.gov.au/TonyBurke/Pages/press-conference-working-holiday-maker-visa-reforms-17112026.aspx> | A · 政府/法律 | 2026-12-09 | 2027-03-01 起第二年特定工作要求由 88 天提高至 120 天（2027-02-28 前完成特定工作并递交第二年申请者仍适用旧规 88 天）；第二年、第三年签证改为须先注册 Next Year Regional Work Guarantee 并获得每月发出的邀约才能递交（英国护照持有人豁免）；第三年 6 个月特定工作要求不变 |
+| 5 | secondary | Working Holiday Visa FAQ（澳大利亚旅游局） | Tourism Australia（澳大利亚旅游局） | <https://www.australia.com/en/youth-travel/working-holiday-visa/faq.html> | C · 其他第三方 | 2026-10-16 | 旅游推广性质的 462 / 417 类别说明与常见问题（非移民局官方页，仅作辅证） |
 
 ### 澳洲毕业生临时签证
 
@@ -105,7 +106,7 @@
 
 | # | 类型 | 名称 | 机构 | URL | 分级 | 核实日期 | 覆盖内容 |
 |---|---|---|---|---|---|---|---|
-| 1 | primary | International Experience Canada | Immigration, Refugees and Citizenship Canada | <https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec.html> | A · 政府/法律 | 2026-11-03 | IEC 仅对与加拿大签订青年流动协议的国家/地区开放；中国大陆不在协议名单内；官方原文 2026 IEC season is closed / The pools for the 2026 season are closed；Processing fees CAN $184.75（官方注 Additional fees may apply）；Current processing time 6 weeks after you submit all documents and give biometrics |
+| 1 | primary | International Experience Canada | Immigration, Refugees and Citizenship Canada | <https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec.html> | A · 政府/法律 | 2026-12-12 | IEC 仅对与加拿大签订青年流动协议的国家/地区开放；中国大陆不在协议名单内；官方原文 2026 IEC season is closed / The pools for the 2026 season are closed；Processing fees CAN $187.75（现行价，2026-12-01 起；官方注 Additional fees may apply）；Current processing time 6 weeks after you submit all documents and give biometrics |
 | 2 | primary | IEC 参与国家/地区名单（Who can apply） | Immigration, Refugees and Citizenship Canada | <https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility.html> | A · 政府/法律 | 2026-11-03 | IEC 参与方为与加拿大签订青年流动协议（YMA）的国家/地区。资格条件原文：be between the ages of 18 and 35 (inclusive)、a minimum of CAN$2,500、health insurance、返程机票、不可带家属 |
 | 3 | primary | IEC eligibility by country（各国 Working Holiday 条款与年龄上限） | Immigration, Refugees and Citizenship Canada | <https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility/eligibility-by-country.html> | A · 政府/法律 | 2026-11-03 | Country/Territory Age limit 全表：Hong Kong SAR = 18 to 30（Working Holiday Yes / Young Professionals No / International Co-op No）；Taiwan = 18 to 35（三类全部 Yes）；全表文本 China 命中 0 次，无中国大陆条目；表末 My country isn't listed 段落只指向 recognized organization 渠道 |
 
@@ -209,6 +210,8 @@
 | 2 | primary | How to Apply for the AScI International Summer Research Programme — Aalto 大学官网 | Aalto University | <https://www.aalto.fi/en/aalto-university-science-institute-asci/how-to-apply-for-the-asci-international-summer-research-programme> | B · 项目本体组织 | 2026-12-07 | 申请材料构成与顺序（动机信 1–2 页、CV、官方成绩单含评分说明、推荐信——无推荐信不审理、英语证明推荐非强制）；选 1–3 个项目、仅可提交一份申请 |
 | 3 | secondary | Summer Research Exchange: Aalto University — 多伦多大学 Learning Abroad 官方页 | University of Toronto | <https://learningabroad.utoronto.ca/experiences/summer-research-exchange-aalto-university/> | C · 其他第三方 | 2026-12-07 | Host funding：最低月薪 €2,000 + 旅费奖金；2027 届窗口 2027-01-07 至 01-31、截止 2027-01-31 23:59（UTC+2） |
 | 4 | secondary | Aalto AScI International Summer Research Programme 2027 — 香港大学国际事务处官方新闻页 | The University of Hong Kong | <https://intlaffairs.hku.hk/news/aalto-university-science-institute-international-summer-research-programme-2027> | B · 项目本体组织 | 2026-12-07 | 2027 届：12 周（2027 年 6–8 月）；薪资 €2,000+/月（按学习年限）；申请期 2027-01-07 至 01-31；项目清单 2026 年 12 月中旬发布 |
+| 5 | primary | AScI International Summer Research Programme FAQ — Aalto 大学官网（页首 Updated 27.12.2025） | Aalto University | <https://www.aalto.fi/en/aalto-university-science-institute-asci/faq> | B · 项目本体组织 | 2026-12-07 | 直读核实（2026-12-07）：现行 FAQ 全文未载任何具体薪资数字；仅 Other 条目称入选者以全职研究人员（full-time researcher）身份领取常规薪资（regular salary），旅费奖金与薪资须抵达芬兰并办完手续后才支付。项目主页、How to Apply 页、2026 届岗位页同样未载薪资数字 |
+| 6 | primary | AScI International Summer Research Programme — Aalto 大学官网项目主页（2027 届页面） | Aalto University | <https://www.aalto.fi/en/aalto-science-institute-asci/aalto-science-institute-international-summer-research-programme> | B · 项目本体组织 | 2026-12-08 | 直读复核（2026-12-08）：项目主页已换为 2027 届页面（申请期 2027-01-07 至 01-31），信息栏载明「Salary: 2000+ EUR/month depending on # of years of study」——薪资数字现已见载于官网主页，附条件为按学习年限而定；本条薪资标注据此由「官网未载、二级来源待复核」更新为「官网已载（2027 届页面），附条件：月薪 2000+ 欧，视学习年限而定」 |
 
 ### 芬兰求职/创业居留（Residence permit to look for work or to start a business）
 
@@ -507,6 +510,7 @@
 | 2 | primary | Youth Mobility Scheme visa: eligible countries and territories | UK Visas and Immigration (GOV.UK) | <https://www.gov.uk/youth-mobility/eligibility> | A · 政府/法律 | 2026-11-08 | 年龄分档原文：`You can apply for the visa if you're aged 18 to 35 and from: Australia, Canada, New Zealand, South Korea`；`You can apply for the visa if you're aged 18 to 30 and from: Andorra, Iceland, Japan, Monaco, San Marino, Uruguay`。判定口径：`You must be aged 18 or over when your visa starts, or 35 or under when you apply for it.` 抽签原文：`You must be selected in the Youth Mobility Scheme ballot before you can apply for your visa if you're from: Hong Kong, if you have an SAR passport; Taiwan`。排除情形：`children under the age of 18 who live with you`、`children you're financially responsible for`、`already been in the UK under the scheme`。资金原文：`You must have at least £2,530 in your bank account`、`You will need to have had the money available for at least 28 days in a row. Day 28 must be within 31 days of applying for this visa.` **全页未列 China（中国大陆）。** |
 | 3 | primary | Youth Mobility Scheme visa: Documents you must provide | UK Visas and Immigration (GOV.UK) | <https://www.gov.uk/youth-mobility/documents-you-must-provide> | A · 政府/法律 | 2026-11-08 | 材料原文：`a valid passport or other document that shows your identity and nationality`、`a bank statement showing you have at least £2,530 in savings`、`your tuberculosis (TB) test results if you're from a country where you have to take the test`、`a certified translation of any documents that are not in English or Welsh`。按来源地追加：安道尔 `Andorran certificate of criminal records`、冰岛 `Icelandic criminal certificate for private use (called a Sakavottorð)`、圣马力诺外交部函、乌拉圭 `Uruguayan certificate of judicial records`，均须在申请前 6 个月内签发；中国香港/中国台湾须提供 `a valid email from the Home Office confirming you were successful in the Youth Mobility Scheme ballot`。 |
 | 4 | primary | Pay for UK healthcare as part of your immigration application | UK Visas and Immigration (GOV.UK) | <https://www.gov.uk/healthcare-immigration-application/how-much-pay> | A · 政府/法律 | 2026-10-31 | 移民健康附加费（IHS）原文：`£776 per year for students, their dependants, and those on a Youth Mobility Scheme visa, for example £1,552 for a 2-year visa`。即 YMS 与 IHS 同价，2 年签证 1,552 英镑。 |
+| 5 | primary | Youth Mobility Scheme visa: ballot system | UK Visas and Immigration (GOV.UK) | <https://www.gov.uk/guidance/youth-mobility-scheme-visa-ballot-system> | A · 政府/法律 | 2026-12-12 | 抽签适用对象原文：`Hong Kong, if you have an SAR passport`、`Taiwan`；日本与韩国已无需抽签（`You no longer need to enter the ballot if you are a Japanese or South Korean national`）。轮次原文：`The first ballot was held in February 2026, and the second ballot was held in July 2026. There will be no further ballots in 2026.`（页面未给 2 月轮确切起止日）。第二轮窗口原文：`Email HongKongYMS@homeoffice.gov.uk between 00:01am (one minute past midnight) on Tuesday 14 July 2026 and 00:01am on Thursday 16 July 2026 (Hong Kong time)`；台湾同窗口但为 Taipei time。名额原文：`For the Youth Mobility Scheme visa in 2026, there were 1,000 places available for nationals of Hong Kong and 1,000 places available for nationals of Taiwan. Most places were allocated during the February ballot.` 2027 原文：`All ballots for the 2026 Youth Mobility Scheme have now closed. Details of the next ballot in 2027 will be published on this page.` 页面最后更新 15 July 2026。 |
 
 ---
 

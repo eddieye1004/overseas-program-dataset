@@ -29,7 +29,7 @@
     },
     "age": {
       "min": 18,
-      "max": null,
+      "max": 99,
       "note": "官方原文：`Usually, you must be 18 years old or older at the time we decide your visa application.` 只有下限 18 岁，没有上限。这里的 99 表示「无上限」，不是「未核实」。未满 18 岁的申请会被单独按「未成年人最佳利益」评估，不是绝对禁止，但条件更严。"
     },
     "education": {

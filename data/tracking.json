@@ -1,5 +1,5 @@
 {
-  "generated_for": "2026-12-07",
+  "generated_for": "2026-12-12",
   "policy": {
     "interval_dated_window_days": 90,
     "interval_default_days": 180,
@@ -19,79 +19,26 @@
       "id": "at-rwr-card-vhq",
       "name": "奥地利红白红卡（高资质）",
       "country": "奥地利",
-      "quota_note": "奥地利按《定居与居留法》（NAG）设有联邦最高限额（Bundeshöchstzahl）制度，部分居留类别受年度配额约束；但 very highly qualified（红白红卡高资质档）是否被列入、当年数字多少，仍未从官方一手来源确认。已逐页排查（2026-11-11）：① migration.gv.at 的高资质人才页（含积分表全文）；② 同站 FAQ 页；③ 同站「永久居留」总览页——三页均未出现 quota / Bundeshöchstzahl / contingent 一类表述；④ BMI（内政部）的居留事务页亦无配额内容。⑤ 权威法律数据库 ris.bka.gv.at 本次访问被 Myra 安全验证拦截（HTTP 503 挑战页），无法读取 NAG 条文原文，故未能从法条侧确证。卡点：需读到当年 NAG 的 Bundeshöchstzahl 条例（Verordnung）原文，或将问题直接提交受理机关（维也纳 MA 35／州政府）书面确认；在拿到其中任一项之前不填数字，也不据「没找到」推断为无配额。"
+      "quota_note": "奥地利《定居与居留法》（NAG）设联邦最高限额（Bundeshöchstzahl）制度，部分居留类别受年度配额约束；但红白红卡高资质档是否被列入、当年数字多少，未从官方一手来源确认：官方高资质页、FAQ 与内政部居留页均未出现配额表述，法律数据库中的 NAG 条文原文亦未能读取。在拿到当年限额条例原文或受理机关（维也纳 MA 35／州政府）书面确认前，不填数字，也不据「没找到」推断为无配额。"
     },
     {
       "id": "de-chancenkarte",
       "name": "德国机会卡（求职居留许可）",
       "country": "德国",
-      "quota_note": "§20a Abs.7 AufenthG 只作**授权**，本身不设数字。条文原文：`Zur Steuerung der Erwerbsmigration wird die Bundesregierung ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die Zahl der Chancenkarten ... jährlich oder für einen kürzeren Zeitraum zu begrenzen.` （为调控劳动移民，联邦政府被授权通过无需联邦参议院同意的行政法规，按年度或更短周期限制发放给尚未在德居留的外国人的机会卡数量。）逐项排查结果（2026-11-11）：① §20a 的条目名本身就是「Chancenkarte; Verordnungsermächtigung」，标题与正文都只有授权、无数字；② 联邦法律库中不存在名为 Chancenkarte 的配套条例（gesetze-im-internet.de/chancenkartev/ 返回 404）；③ 居留法实施条例（AufenthV）全文检索「Chancenkarte」命中 0 次。因此判断：**截至核实日未有依 §20a Abs.7 生效的数量限制法规**。仍记 unverified 而不记 no_quota 的理由：条文保留了随时颁布限额的授权，「现在没有」不等于「制度上无上限」——把它写成 no_quota 会抹掉这个区别。卡点：若要确证「至今未颁」，还需查联邦法律公报（BGBl）的年度索引，该库需交互式检索，本次未能覆盖。"
+      "quota_note": "§20a Abs.7 AufenthG 只作**授权**、本身不设数字：联邦政府被授权以行政法规（`durch Rechtsverordnung ... zu begrenzen`）按年或更短周期限制机会卡数量。排查结论（2026-11-11）：联邦法律库无机会卡配套条例，居留法实施条例（AufenthV）全文亦无相关条文——**截至核实日未有依该授权生效的数量限制法规**。仍记 unverified 而不记 no_quota：授权保留了随时颁布限额的可能，「现在没有」≠「制度上无上限」。BGBl 年度索引未覆盖，「至今未颁」的确证需另查该库。"
     }
   ],
   "programs": [
-    {
-      "id": "au-462-work-holiday",
-      "name": "澳大利亚打工与度假签证（462类别）",
-      "country": "澳大利亚",
-      "file": "au-462-work-holiday.json",
-      "last_verified": "2026-10-30",
-      "age_days": 38,
-      "interval_days": 90,
-      "due": "2027-01-28",
-      "days_left": 52,
-      "state": "fresh",
-      "dated_window": true,
-      "sources": [
-        {
-          "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462",
-          "type": "primary",
-          "grade": null,
-          "last_verified": "2026-10-16",
-          "age_days": 52,
-          "state": "fresh"
-        },
-        {
-          "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/first-work-holiday-462",
-          "type": "primary",
-          "grade": null,
-          "last_verified": "2026-10-30",
-          "age_days": 38,
-          "state": "fresh"
-        },
-        {
-          "url": "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-work-and-holiday-subclass-462-visa-pre-application-process",
-          "type": "primary",
-          "grade": null,
-          "last_verified": "2026-10-30",
-          "age_days": 38,
-          "state": "fresh"
-        },
-        {
-          "url": "https://www.australia.com/en/youth-travel/working-holiday-visa/faq.html",
-          "type": "secondary",
-          "grade": null,
-          "last_verified": "2026-10-16",
-          "age_days": 52,
-          "state": "fresh"
-        }
-      ],
-      "quota_pending": false,
-      "quota_status": "capped",
-      "quota": 5000,
-      "quota_basis": "annual",
-      "quota_note": "中国大陆护照年度发放上限 5,000 个（官方 Status of country caps 页逐国列出 Annual grant cap：China 5,000、India 1,000、Vietnam 1,500）。名额走年度发放上限，但中国护照须先参加 ballot 被随机抽中才能递交正式申请，抽中不等于获批。",
-      "quota_source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462"
-    },
     {
       "id": "nz-china-whv",
       "name": "新西兰打工度假签证（中国名额）",
       "country": "新西兰",
       "file": "nz-china-whv.json",
       "last_verified": "2026-10-30",
-      "age_days": 38,
+      "age_days": 43,
       "interval_days": 90,
       "due": "2027-01-28",
-      "days_left": 52,
+      "days_left": 47,
       "state": "fresh",
       "dated_window": true,
       "sources": [
@@ -100,7 +47,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 38,
+          "age_days": 43,
           "state": "fresh"
         },
         {
@@ -108,7 +55,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-16",
-          "age_days": 52,
+          "age_days": 57,
           "state": "fresh"
         },
         {
@@ -116,7 +63,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         }
       ],
@@ -133,10 +80,10 @@
       "country": "日本",
       "file": "jp-working-holiday.json",
       "last_verified": "2026-11-08",
-      "age_days": 29,
+      "age_days": 34,
       "interval_days": 90,
       "due": "2027-02-06",
-      "days_left": 61,
+      "days_left": 56,
       "state": "fresh",
       "dated_window": true,
       "sources": [
@@ -145,7 +92,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 34,
+          "age_days": 39,
           "state": "fresh"
         },
         {
@@ -153,7 +100,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 34,
+          "age_days": 39,
           "state": "fresh"
         },
         {
@@ -161,7 +108,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -169,7 +116,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -177,7 +124,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         }
       ],
@@ -194,10 +141,10 @@
       "country": "奥地利",
       "file": "at-vbc-summer-school.json",
       "last_verified": "2026-12-07",
-      "age_days": 0,
+      "age_days": 5,
       "interval_days": 90,
       "due": "2027-03-07",
-      "days_left": 90,
+      "days_left": 85,
       "state": "fresh",
       "dated_window": true,
       "sources": [
@@ -206,7 +153,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-12-07",
-          "age_days": 0,
+          "age_days": 5,
           "state": "fresh"
         },
         {
@@ -214,7 +161,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-12-07",
-          "age_days": 0,
+          "age_days": 5,
           "state": "fresh"
         }
       ],
@@ -231,10 +178,10 @@
       "country": "加拿大",
       "file": "ca-mitacs-globalink-research-internship.json",
       "last_verified": "2026-12-07",
-      "age_days": 0,
+      "age_days": 5,
       "interval_days": 90,
       "due": "2027-03-07",
-      "days_left": 90,
+      "days_left": 85,
       "state": "fresh",
       "dated_window": true,
       "sources": [
@@ -243,7 +190,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-12-07",
-          "age_days": 0,
+          "age_days": 5,
           "state": "fresh"
         },
         {
@@ -251,7 +198,7 @@
           "type": "secondary",
           "grade": null,
           "last_verified": "2026-12-07",
-          "age_days": 0,
+          "age_days": 5,
           "state": "fresh"
         }
       ],
@@ -263,68 +210,15 @@
       "quota_source": "https://www.mitacs.ca/en/programs/globalink/globalink-research-internship"
     },
     {
-      "id": "fi-aalto-asci-summer-research",
-      "name": "阿尔托大学 AScI 国际暑期科研计划",
-      "country": "芬兰",
-      "file": "fi-aalto-asci-summer-research.json",
-      "last_verified": "2026-12-07",
-      "age_days": 0,
-      "interval_days": 90,
-      "due": "2027-03-07",
-      "days_left": 90,
-      "state": "fresh",
-      "dated_window": true,
-      "sources": [
-        {
-          "url": "https://www.aalto.fi/en/open-positions/aalto-science-institute-asci-international-summer-research-programme-2026",
-          "type": "primary",
-          "grade": null,
-          "last_verified": "2026-12-07",
-          "age_days": 0,
-          "state": "fresh"
-        },
-        {
-          "url": "https://www.aalto.fi/en/aalto-university-science-institute-asci/how-to-apply-for-the-asci-international-summer-research-programme",
-          "type": "primary",
-          "grade": null,
-          "last_verified": "2026-12-07",
-          "age_days": 0,
-          "state": "fresh"
-        },
-        {
-          "url": "https://learningabroad.utoronto.ca/experiences/summer-research-exchange-aalto-university/",
-          "type": "secondary",
-          "grade": null,
-          "last_verified": "2026-12-07",
-          "age_days": 0,
-          "state": "fresh"
-        },
-        {
-          "url": "https://intlaffairs.hku.hk/news/aalto-university-science-institute-international-summer-research-programme-2027",
-          "type": "secondary",
-          "grade": null,
-          "last_verified": "2026-12-07",
-          "age_days": 0,
-          "state": "fresh"
-        }
-      ],
-      "quota_pending": false,
-      "quota_status": "not_published",
-      "quota": null,
-      "quota_basis": null,
-      "quota_note": "官网未公布固定名额；2026 届岗位页口径为约 50 个岗位，竞争激烈（约 5,500 份申请）。",
-      "quota_source": "https://www.aalto.fi/en/open-positions/aalto-science-institute-asci-international-summer-research-programme-2026"
-    },
-    {
       "id": "hk-hku-summer-research-programme",
       "name": "香港大学暑期研究计划",
       "country": "中国香港",
       "file": "hk-hku-summer-research-programme.json",
       "last_verified": "2026-12-07",
-      "age_days": 0,
+      "age_days": 5,
       "interval_days": 90,
       "due": "2027-03-07",
-      "days_left": 90,
+      "days_left": 85,
       "state": "fresh",
       "dated_window": true,
       "sources": [
@@ -333,7 +227,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-12-07",
-          "age_days": 0,
+          "age_days": 5,
           "state": "fresh"
         }
       ],
@@ -350,10 +244,10 @@
       "country": "美国",
       "file": "us-caltech-surf.json",
       "last_verified": "2026-12-07",
-      "age_days": 0,
+      "age_days": 5,
       "interval_days": 90,
       "due": "2027-03-07",
-      "days_left": 90,
+      "days_left": 85,
       "state": "fresh",
       "dated_window": true,
       "sources": [
@@ -362,7 +256,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-12-07",
-          "age_days": 0,
+          "age_days": 5,
           "state": "fresh"
         },
         {
@@ -370,7 +264,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-12-07",
-          "age_days": 0,
+          "age_days": 5,
           "state": "fresh"
         },
         {
@@ -378,7 +272,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-12-07",
-          "age_days": 0,
+          "age_days": 5,
           "state": "fresh"
         }
       ],
@@ -390,85 +284,154 @@
       "quota_source": "https://sfp.caltech.edu/undergraduate-research/programs/surf"
     },
     {
-      "id": "de-16e-internship",
-      "name": "德国与学业相关实习居留许可",
-      "country": "德国",
-      "file": "de-16e-internship.json",
-      "last_verified": "2026-10-30",
-      "age_days": 38,
-      "interval_days": 180,
-      "due": "2027-04-28",
-      "days_left": 142,
+      "id": "fi-aalto-asci-summer-research",
+      "name": "阿尔托大学 AScI 国际暑期科研计划",
+      "country": "芬兰",
+      "file": "fi-aalto-asci-summer-research.json",
+      "last_verified": "2026-12-08",
+      "age_days": 4,
+      "interval_days": 90,
+      "due": "2027-03-08",
+      "days_left": 86,
       "state": "fresh",
-      "dated_window": false,
+      "dated_window": true,
       "sources": [
         {
-          "url": "https://www.make-it-in-germany.com/en/visa/kinds-of-visa/internship/",
+          "url": "https://www.aalto.fi/en/open-positions/aalto-science-institute-asci-international-summer-research-programme-2026",
+          "type": "primary",
+          "grade": null,
+          "last_verified": "2026-12-07",
+          "age_days": 5,
+          "state": "fresh"
+        },
+        {
+          "url": "https://www.aalto.fi/en/aalto-university-science-institute-asci/how-to-apply-for-the-asci-international-summer-research-programme",
+          "type": "primary",
+          "grade": null,
+          "last_verified": "2026-12-07",
+          "age_days": 5,
+          "state": "fresh"
+        },
+        {
+          "url": "https://learningabroad.utoronto.ca/experiences/summer-research-exchange-aalto-university/",
           "type": "secondary",
           "grade": null,
-          "last_verified": "2026-10-30",
-          "age_days": 38,
+          "last_verified": "2026-12-07",
+          "age_days": 5,
           "state": "fresh"
         },
         {
-          "url": "https://verwaltung.bund.de/leistungsverzeichnis/en/leistung/NI/409271867",
-          "type": "primary",
+          "url": "https://intlaffairs.hku.hk/news/aalto-university-science-institute-international-summer-research-programme-2027",
+          "type": "secondary",
           "grade": null,
-          "last_verified": "2026-10-30",
-          "age_days": 38,
+          "last_verified": "2026-12-07",
+          "age_days": 5,
           "state": "fresh"
         },
         {
-          "url": "https://hongkong.diplo.de/blob/1475188/fbefe8a21616b8939186927e96dceb01/internship-visa-data.pdf",
+          "url": "https://www.aalto.fi/en/aalto-university-science-institute-asci/faq",
           "type": "primary",
           "grade": null,
-          "last_verified": "2026-10-30",
-          "age_days": 38,
+          "last_verified": "2026-12-07",
+          "age_days": 5,
           "state": "fresh"
         },
         {
-          "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/trainee-germany_en",
+          "url": "https://www.aalto.fi/en/aalto-science-institute-asci/aalto-science-institute-international-summer-research-programme",
           "type": "primary",
           "grade": null,
-          "last_verified": "2026-10-30",
-          "age_days": 38,
-          "state": "fresh"
-        },
-        {
-          "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__16e.html",
-          "type": "primary",
-          "grade": null,
-          "last_verified": "2026-10-30",
-          "age_days": 38,
+          "last_verified": "2026-12-08",
+          "age_days": 4,
           "state": "fresh"
         }
       ],
       "quota_pending": false,
-      "quota_status": "no_quota",
+      "quota_status": "not_published",
       "quota": null,
       "quota_basis": null,
-      "quota_note": "§16e AufenthG 未设名额限制（该条按实习协议期限签发，最长六个月）。真正的门槛是先获得德国雇主实习合同。",
-      "quota_source": "https://www.gesetze-im-internet.de/aufenthg_2004/__16e.html"
+      "quota_note": "官网未公布固定名额；2026 届岗位页口径为约 50 个岗位，竞争激烈（约 5,500 份申请）。",
+      "quota_source": "https://www.aalto.fi/en/open-positions/aalto-science-institute-asci-international-summer-research-programme-2026"
+    },
+    {
+      "id": "au-462-work-holiday",
+      "name": "澳大利亚打工与度假签证（462类别）",
+      "country": "澳大利亚",
+      "file": "au-462-work-holiday.json",
+      "last_verified": "2026-12-09",
+      "age_days": 3,
+      "interval_days": 90,
+      "due": "2027-03-09",
+      "days_left": 87,
+      "state": "fresh",
+      "dated_window": true,
+      "sources": [
+        {
+          "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462",
+          "type": "primary",
+          "grade": null,
+          "last_verified": "2026-10-16",
+          "age_days": 57,
+          "state": "fresh"
+        },
+        {
+          "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/first-work-holiday-462",
+          "type": "primary",
+          "grade": null,
+          "last_verified": "2026-10-30",
+          "age_days": 43,
+          "state": "fresh"
+        },
+        {
+          "url": "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-work-and-holiday-subclass-462-visa-pre-application-process",
+          "type": "primary",
+          "grade": null,
+          "last_verified": "2026-10-30",
+          "age_days": 43,
+          "state": "fresh"
+        },
+        {
+          "url": "https://minister.homeaffairs.gov.au/TonyBurke/Pages/press-conference-working-holiday-maker-visa-reforms-17112026.aspx",
+          "type": "primary",
+          "grade": null,
+          "last_verified": "2026-12-09",
+          "age_days": 3,
+          "state": "fresh"
+        },
+        {
+          "url": "https://www.australia.com/en/youth-travel/working-holiday-visa/faq.html",
+          "type": "secondary",
+          "grade": null,
+          "last_verified": "2026-10-16",
+          "age_days": 57,
+          "state": "fresh"
+        }
+      ],
+      "quota_pending": false,
+      "quota_status": "capped",
+      "quota": 5000,
+      "quota_basis": "annual",
+      "quota_note": "中国大陆护照年度发放上限 5,000 个（官方 Status of country caps 页逐国列出 Annual grant cap：China 5,000、India 1,000、Vietnam 1,500）。名额走年度发放上限，但中国护照须先参加 ballot 被随机抽中才能递交正式申请，抽中不等于获批。",
+      "quota_source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462"
     },
     {
       "id": "uk-youth-mobility-scheme",
       "name": "英国青年流动计划",
       "country": "英国",
       "file": "uk-youth-mobility-scheme.json",
-      "last_verified": "2026-10-30",
-      "age_days": 38,
-      "interval_days": 180,
-      "due": "2027-04-28",
-      "days_left": 142,
+      "last_verified": "2026-12-12",
+      "age_days": 0,
+      "interval_days": 90,
+      "due": "2027-03-12",
+      "days_left": 90,
       "state": "fresh",
-      "dated_window": false,
+      "dated_window": true,
       "sources": [
         {
           "url": "https://www.gov.uk/youth-mobility",
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -476,7 +439,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -484,7 +447,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -492,7 +455,15 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-31",
-          "age_days": 37,
+          "age_days": 42,
+          "state": "fresh"
+        },
+        {
+          "url": "https://www.gov.uk/guidance/youth-mobility-scheme-visa-ballot-system",
+          "type": "primary",
+          "grade": null,
+          "last_verified": "2026-12-12",
+          "age_days": 0,
           "state": "fresh"
         }
       ],
@@ -504,15 +475,76 @@
       "quota_source": "https://www.gov.uk/youth-mobility"
     },
     {
+      "id": "de-16e-internship",
+      "name": "德国与学业相关实习居留许可",
+      "country": "德国",
+      "file": "de-16e-internship.json",
+      "last_verified": "2026-10-30",
+      "age_days": 43,
+      "interval_days": 180,
+      "due": "2027-04-28",
+      "days_left": 137,
+      "state": "fresh",
+      "dated_window": false,
+      "sources": [
+        {
+          "url": "https://www.make-it-in-germany.com/en/visa/kinds-of-visa/internship/",
+          "type": "secondary",
+          "grade": null,
+          "last_verified": "2026-10-30",
+          "age_days": 43,
+          "state": "fresh"
+        },
+        {
+          "url": "https://verwaltung.bund.de/leistungsverzeichnis/en/leistung/NI/409271867",
+          "type": "primary",
+          "grade": null,
+          "last_verified": "2026-10-30",
+          "age_days": 43,
+          "state": "fresh"
+        },
+        {
+          "url": "https://hongkong.diplo.de/blob/1475188/fbefe8a21616b8939186927e96dceb01/internship-visa-data.pdf",
+          "type": "primary",
+          "grade": null,
+          "last_verified": "2026-10-30",
+          "age_days": 43,
+          "state": "fresh"
+        },
+        {
+          "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/trainee-germany_en",
+          "type": "primary",
+          "grade": null,
+          "last_verified": "2026-10-30",
+          "age_days": 43,
+          "state": "fresh"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__16e.html",
+          "type": "primary",
+          "grade": null,
+          "last_verified": "2026-10-30",
+          "age_days": 43,
+          "state": "fresh"
+        }
+      ],
+      "quota_pending": false,
+      "quota_status": "no_quota",
+      "quota": null,
+      "quota_basis": null,
+      "quota_note": "§16e AufenthG 未设名额限制（该条按实习协议期限签发，最长六个月）。真正的门槛是先获得德国雇主实习合同。",
+      "quota_source": "https://www.gesetze-im-internet.de/aufenthg_2004/__16e.html"
+    },
+    {
       "id": "us-j1-summer-work-travel",
       "name": "美国 J-1 暑期带薪实习项目",
       "country": "美国",
       "file": "us-j1-summer-work-travel.json",
       "last_verified": "2026-10-30",
-      "age_days": 38,
+      "age_days": 43,
       "interval_days": 180,
       "due": "2027-04-28",
-      "days_left": 142,
+      "days_left": 137,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -521,7 +553,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 38,
+          "age_days": 43,
           "state": "fresh"
         },
         {
@@ -529,7 +561,7 @@
           "type": "secondary",
           "grade": null,
           "last_verified": "2026-10-16",
-          "age_days": 52,
+          "age_days": 57,
           "state": "fresh"
         }
       ],
@@ -546,10 +578,10 @@
       "country": "新加坡",
       "file": "sg-work-holiday-programme.json",
       "last_verified": "2026-11-03",
-      "age_days": 34,
+      "age_days": 39,
       "interval_days": 180,
       "due": "2027-05-02",
-      "days_left": 146,
+      "days_left": 141,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -558,7 +590,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 34,
+          "age_days": 39,
           "state": "fresh"
         },
         {
@@ -566,7 +598,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 34,
+          "age_days": 39,
           "state": "fresh"
         },
         {
@@ -574,7 +606,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 34,
+          "age_days": 39,
           "state": "fresh"
         }
       ],
@@ -591,10 +623,10 @@
       "country": "英国",
       "file": "uk-graduate-visa.json",
       "last_verified": "2026-11-03",
-      "age_days": 34,
+      "age_days": 39,
       "interval_days": 180,
       "due": "2027-05-02",
-      "days_left": 146,
+      "days_left": 141,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -603,7 +635,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 34,
+          "age_days": 39,
           "state": "fresh"
         },
         {
@@ -611,7 +643,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 34,
+          "age_days": 39,
           "state": "fresh"
         }
       ],
@@ -628,10 +660,10 @@
       "country": "澳大利亚",
       "file": "au-485-graduate.json",
       "last_verified": "2026-11-08",
-      "age_days": 29,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 151,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -640,7 +672,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -648,7 +680,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -656,7 +688,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -664,7 +696,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -672,7 +704,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         }
       ],
@@ -684,60 +716,15 @@
       "quota_source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-higher-education-work"
     },
     {
-      "id": "ca-iec-working-holiday",
-      "name": "加拿大国际经验计划（IEC 打工度假）",
-      "country": "加拿大",
-      "file": "ca-iec-working-holiday.json",
-      "last_verified": "2026-11-08",
-      "age_days": 29,
-      "interval_days": 180,
-      "due": "2027-05-07",
-      "days_left": 151,
-      "state": "fresh",
-      "dated_window": false,
-      "sources": [
-        {
-          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec.html",
-          "type": "primary",
-          "grade": null,
-          "last_verified": "2026-11-03",
-          "age_days": 34,
-          "state": "fresh"
-        },
-        {
-          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility.html",
-          "type": "primary",
-          "grade": null,
-          "last_verified": "2026-11-03",
-          "age_days": 34,
-          "state": "fresh"
-        },
-        {
-          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility/eligibility-by-country.html",
-          "type": "primary",
-          "grade": null,
-          "last_verified": "2026-11-03",
-          "age_days": 34,
-          "state": "fresh"
-        }
-      ],
-      "quota_pending": false,
-      "quota_status": "no_quota",
-      "quota": null,
-      "quota_basis": null,
-      "quota_note": "中国大陆不在 IEC 青年流动协议名单内，本项目对中国大陆护照不分配名额（该护照资格为 not_eligible）。官方只按类别列出参与国/地区，不公布各参与方的年度配额；中国香港、中国台湾的具体名额由双方年度磋商确定，不在 canada.ca 上披露。",
-      "quota_source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility/eligibility-by-country.html"
-    },
-    {
       "id": "ca-pgwp",
       "name": "加拿大毕业后工签",
       "country": "加拿大",
       "file": "ca-pgwp.json",
       "last_verified": "2026-11-08",
-      "age_days": 29,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 151,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -746,7 +733,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -754,7 +741,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -762,7 +749,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -770,7 +757,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -778,7 +765,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         }
       ],
@@ -795,10 +782,10 @@
       "country": "德国",
       "file": "de-20-job-search.json",
       "last_verified": "2026-11-08",
-      "age_days": 29,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 151,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -807,7 +794,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -815,7 +802,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -823,7 +810,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -831,7 +818,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         }
       ],
@@ -848,10 +835,10 @@
       "country": "德国",
       "file": "de-chancenkarte.json",
       "last_verified": "2026-11-08",
-      "age_days": 29,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 151,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -860,7 +847,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 34,
+          "age_days": 39,
           "state": "fresh"
         },
         {
@@ -868,7 +855,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 34,
+          "age_days": 39,
           "state": "fresh"
         },
         {
@@ -876,7 +863,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 34,
+          "age_days": 39,
           "state": "fresh"
         },
         {
@@ -884,7 +871,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 34,
+          "age_days": 39,
           "state": "fresh"
         },
         {
@@ -892,7 +879,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -900,7 +887,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         }
       ],
@@ -908,7 +895,7 @@
       "quota_status": "unverified",
       "quota": null,
       "quota_basis": null,
-      "quota_note": "§20a Abs.7 AufenthG 只作**授权**，本身不设数字。条文原文：`Zur Steuerung der Erwerbsmigration wird die Bundesregierung ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die Zahl der Chancenkarten ... jährlich oder für einen kürzeren Zeitraum zu begrenzen.` （为调控劳动移民，联邦政府被授权通过无需联邦参议院同意的行政法规，按年度或更短周期限制发放给尚未在德居留的外国人的机会卡数量。）逐项排查结果（2026-11-11）：① §20a 的条目名本身就是「Chancenkarte; Verordnungsermächtigung」，标题与正文都只有授权、无数字；② 联邦法律库中不存在名为 Chancenkarte 的配套条例（gesetze-im-internet.de/chancenkartev/ 返回 404）；③ 居留法实施条例（AufenthV）全文检索「Chancenkarte」命中 0 次。因此判断：**截至核实日未有依 §20a Abs.7 生效的数量限制法规**。仍记 unverified 而不记 no_quota 的理由：条文保留了随时颁布限额的授权，「现在没有」不等于「制度上无上限」——把它写成 no_quota 会抹掉这个区别。卡点：若要确证「至今未颁」，还需查联邦法律公报（BGBl）的年度索引，该库需交互式检索，本次未能覆盖。",
+      "quota_note": "§20a Abs.7 AufenthG 只作**授权**、本身不设数字：联邦政府被授权以行政法规（`durch Rechtsverordnung ... zu begrenzen`）按年或更短周期限制机会卡数量。排查结论（2026-11-11）：联邦法律库无机会卡配套条例，居留法实施条例（AufenthV）全文亦无相关条文——**截至核实日未有依该授权生效的数量限制法规**。仍记 unverified 而不记 no_quota：授权保留了随时颁布限额的可能，「现在没有」≠「制度上无上限」。BGBl 年度索引未覆盖，「至今未颁」的确证需另查该库。",
       "quota_source": null
     },
     {
@@ -917,10 +904,10 @@
       "country": "全球（120+ 国家和地区）",
       "file": "global-aiesec-global-talent.json",
       "last_verified": "2026-11-08",
-      "age_days": 29,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 151,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -929,7 +916,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 38,
+          "age_days": 43,
           "state": "fresh"
         },
         {
@@ -937,7 +924,7 @@
           "type": "secondary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 38,
+          "age_days": 43,
           "state": "fresh"
         }
       ],
@@ -954,10 +941,10 @@
       "country": "全球（100+ 国家/地区）",
       "file": "global-iaeste.json",
       "last_verified": "2026-11-08",
-      "age_days": 29,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 151,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -966,7 +953,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 38,
+          "age_days": 43,
           "state": "fresh"
         },
         {
@@ -974,7 +961,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 38,
+          "age_days": 43,
           "state": "fresh"
         },
         {
@@ -982,7 +969,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 38,
+          "age_days": 43,
           "state": "fresh"
         },
         {
@@ -990,7 +977,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-09-17",
-          "age_days": 81,
+          "age_days": 86,
           "state": "fresh"
         },
         {
@@ -998,7 +985,7 @@
           "type": "secondary",
           "grade": null,
           "last_verified": "2026-09-17",
-          "age_days": 81,
+          "age_days": 86,
           "state": "fresh"
         },
         {
@@ -1006,7 +993,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 38,
+          "age_days": 43,
           "state": "fresh"
         }
       ],
@@ -1023,10 +1010,10 @@
       "country": "爱尔兰",
       "file": "ie-working-holiday-authorisation.json",
       "last_verified": "2026-11-08",
-      "age_days": 29,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 151,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1035,7 +1022,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -1043,7 +1030,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -1051,7 +1038,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -1059,7 +1046,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         }
       ],
@@ -1076,10 +1063,10 @@
       "country": "韩国",
       "file": "kr-h1-working-holiday.json",
       "last_verified": "2026-11-08",
-      "age_days": 29,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 151,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1088,7 +1075,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 38,
+          "age_days": 43,
           "state": "fresh"
         },
         {
@@ -1096,7 +1083,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 38,
+          "age_days": 43,
           "state": "fresh"
         },
         {
@@ -1104,7 +1091,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 38,
+          "age_days": 43,
           "state": "fresh"
         },
         {
@@ -1112,7 +1099,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         }
       ],
@@ -1129,10 +1116,10 @@
       "country": "荷兰",
       "file": "nl-orientation-year.json",
       "last_verified": "2026-11-08",
-      "age_days": 29,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 151,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1141,7 +1128,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -1149,7 +1136,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -1157,7 +1144,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -1165,7 +1152,7 @@
           "type": "secondary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         }
       ],
@@ -1182,10 +1169,10 @@
       "country": "新西兰",
       "file": "nz-post-study-work.json",
       "last_verified": "2026-11-08",
-      "age_days": 29,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 151,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1194,7 +1181,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         }
       ],
@@ -1211,10 +1198,10 @@
       "country": "英国",
       "file": "uk-hpi-visa.json",
       "last_verified": "2026-11-08",
-      "age_days": 29,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 151,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1223,7 +1210,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -1231,7 +1218,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -1239,7 +1226,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -1247,7 +1234,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         }
       ],
@@ -1264,10 +1251,10 @@
       "country": "英国",
       "file": "uk-short-term-study-visa.json",
       "last_verified": "2026-11-08",
-      "age_days": 29,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 151,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1276,7 +1263,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-01",
-          "age_days": 36,
+          "age_days": 41,
           "state": "fresh"
         },
         {
@@ -1284,7 +1271,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-01",
-          "age_days": 36,
+          "age_days": 41,
           "state": "fresh"
         },
         {
@@ -1292,7 +1279,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-01",
-          "age_days": 36,
+          "age_days": 41,
           "state": "fresh"
         },
         {
@@ -1300,7 +1287,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-01",
-          "age_days": 36,
+          "age_days": 41,
           "state": "fresh"
         },
         {
@@ -1308,7 +1295,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-01",
-          "age_days": 36,
+          "age_days": 41,
           "state": "fresh"
         },
         {
@@ -1316,7 +1303,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-01",
-          "age_days": 36,
+          "age_days": 41,
           "state": "fresh"
         },
         {
@@ -1324,7 +1311,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-01",
-          "age_days": 36,
+          "age_days": 41,
           "state": "fresh"
         }
       ],
@@ -1341,10 +1328,10 @@
       "country": "美国",
       "file": "us-f1-opt.json",
       "last_verified": "2026-11-08",
-      "age_days": 29,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 151,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1353,7 +1340,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -1361,7 +1348,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -1369,7 +1356,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -1377,7 +1364,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         }
       ],
@@ -1394,10 +1381,10 @@
       "country": "美国",
       "file": "us-j1-camp-counselor.json",
       "last_verified": "2026-11-08",
-      "age_days": 29,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 151,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1406,7 +1393,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 34,
+          "age_days": 39,
           "state": "fresh"
         },
         {
@@ -1414,7 +1401,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 34,
+          "age_days": 39,
           "state": "fresh"
         },
         {
@@ -1422,7 +1409,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 34,
+          "age_days": 39,
           "state": "fresh"
         },
         {
@@ -1430,7 +1417,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 34,
+          "age_days": 39,
           "state": "fresh"
         },
         {
@@ -1438,7 +1425,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 34,
+          "age_days": 39,
           "state": "fresh"
         },
         {
@@ -1446,7 +1433,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -1454,7 +1441,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 34,
+          "age_days": 39,
           "state": "fresh"
         }
       ],
@@ -1471,10 +1458,10 @@
       "country": "美国",
       "file": "us-j1-intern.json",
       "last_verified": "2026-11-08",
-      "age_days": 29,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 151,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1483,7 +1470,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 34,
+          "age_days": 39,
           "state": "fresh"
         },
         {
@@ -1491,7 +1478,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 34,
+          "age_days": 39,
           "state": "fresh"
         },
         {
@@ -1499,7 +1486,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 34,
+          "age_days": 39,
           "state": "fresh"
         },
         {
@@ -1507,7 +1494,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 34,
+          "age_days": 39,
           "state": "fresh"
         },
         {
@@ -1515,7 +1502,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 34,
+          "age_days": 39,
           "state": "fresh"
         }
       ],
@@ -1532,10 +1519,10 @@
       "country": "美国",
       "file": "us-j1-research-scholar.json",
       "last_verified": "2026-11-08",
-      "age_days": 29,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 151,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1544,7 +1531,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -1552,7 +1539,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -1560,7 +1547,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -1568,7 +1555,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -1576,7 +1563,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 29,
+          "age_days": 34,
           "state": "fresh"
         }
       ],
@@ -1593,10 +1580,10 @@
       "country": "美国",
       "file": "us-j1-trainee.json",
       "last_verified": "2026-11-08",
-      "age_days": 29,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 151,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1605,7 +1592,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 34,
+          "age_days": 39,
           "state": "fresh"
         },
         {
@@ -1613,7 +1600,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 34,
+          "age_days": 39,
           "state": "fresh"
         },
         {
@@ -1621,7 +1608,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 34,
+          "age_days": 39,
           "state": "fresh"
         },
         {
@@ -1629,7 +1616,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 34,
+          "age_days": 39,
           "state": "fresh"
         },
         {
@@ -1637,7 +1624,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 34,
+          "age_days": 39,
           "state": "fresh"
         }
       ],
@@ -1654,10 +1641,10 @@
       "country": "奥地利",
       "file": "at-rwr-card-vhq.json",
       "last_verified": "2026-11-09",
-      "age_days": 28,
+      "age_days": 33,
       "interval_days": 180,
       "due": "2027-05-08",
-      "days_left": 152,
+      "days_left": 147,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1666,7 +1653,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-09",
-          "age_days": 28,
+          "age_days": 33,
           "state": "fresh"
         },
         {
@@ -1674,7 +1661,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-09",
-          "age_days": 28,
+          "age_days": 33,
           "state": "fresh"
         }
       ],
@@ -1682,7 +1669,7 @@
       "quota_status": "unverified",
       "quota": null,
       "quota_basis": null,
-      "quota_note": "奥地利按《定居与居留法》（NAG）设有联邦最高限额（Bundeshöchstzahl）制度，部分居留类别受年度配额约束；但 very highly qualified（红白红卡高资质档）是否被列入、当年数字多少，仍未从官方一手来源确认。已逐页排查（2026-11-11）：① migration.gv.at 的高资质人才页（含积分表全文）；② 同站 FAQ 页；③ 同站「永久居留」总览页——三页均未出现 quota / Bundeshöchstzahl / contingent 一类表述；④ BMI（内政部）的居留事务页亦无配额内容。⑤ 权威法律数据库 ris.bka.gv.at 本次访问被 Myra 安全验证拦截（HTTP 503 挑战页），无法读取 NAG 条文原文，故未能从法条侧确证。卡点：需读到当年 NAG 的 Bundeshöchstzahl 条例（Verordnung）原文，或将问题直接提交受理机关（维也纳 MA 35／州政府）书面确认；在拿到其中任一项之前不填数字，也不据「没找到」推断为无配额。",
+      "quota_note": "奥地利《定居与居留法》（NAG）设联邦最高限额（Bundeshöchstzahl）制度，部分居留类别受年度配额约束；但红白红卡高资质档是否被列入、当年数字多少，未从官方一手来源确认：官方高资质页、FAQ 与内政部居留页均未出现配额表述，法律数据库中的 NAG 条文原文亦未能读取。在拿到当年限额条例原文或受理机关（维也纳 MA 35／州政府）书面确认前，不填数字，也不据「没找到」推断为无配额。",
       "quota_source": null
     },
     {
@@ -1691,10 +1678,10 @@
       "country": "挪威",
       "file": "no-skilled-worker.json",
       "last_verified": "2026-11-10",
-      "age_days": 27,
+      "age_days": 32,
       "interval_days": 180,
       "due": "2027-05-09",
-      "days_left": 153,
+      "days_left": 148,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1703,7 +1690,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-10",
-          "age_days": 27,
+          "age_days": 32,
           "state": "fresh"
         },
         {
@@ -1711,7 +1698,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-10",
-          "age_days": 27,
+          "age_days": 32,
           "state": "fresh"
         },
         {
@@ -1719,7 +1706,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-10",
-          "age_days": 27,
+          "age_days": 32,
           "state": "fresh"
         }
       ],
@@ -1736,10 +1723,10 @@
       "country": "瑞典",
       "file": "se-look-for-work.json",
       "last_verified": "2026-11-10",
-      "age_days": 27,
+      "age_days": 32,
       "interval_days": 180,
       "due": "2027-05-09",
-      "days_left": 153,
+      "days_left": 148,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1748,7 +1735,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-10",
-          "age_days": 27,
+          "age_days": 32,
           "state": "fresh"
         },
         {
@@ -1756,7 +1743,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-10",
-          "age_days": 27,
+          "age_days": 32,
           "state": "fresh"
         },
         {
@@ -1764,7 +1751,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-10",
-          "age_days": 27,
+          "age_days": 32,
           "state": "fresh"
         }
       ],
@@ -1781,10 +1768,10 @@
       "country": "澳大利亚",
       "file": "au-407-training.json",
       "last_verified": "2026-11-11",
-      "age_days": 26,
+      "age_days": 31,
       "interval_days": 180,
       "due": "2027-05-10",
-      "days_left": 154,
+      "days_left": 149,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1793,7 +1780,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 26,
+          "age_days": 31,
           "state": "fresh"
         }
       ],
@@ -1810,10 +1797,10 @@
       "country": "澳大利亚",
       "file": "au-485-vocational.json",
       "last_verified": "2026-11-11",
-      "age_days": 26,
+      "age_days": 31,
       "interval_days": 180,
       "due": "2027-05-10",
-      "days_left": 154,
+      "days_left": 149,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1822,7 +1809,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 26,
+          "age_days": 31,
           "state": "fresh"
         }
       ],
@@ -1839,10 +1826,10 @@
       "country": "丹麦",
       "file": "dk-working-holiday.json",
       "last_verified": "2026-11-11",
-      "age_days": 26,
+      "age_days": 31,
       "interval_days": 180,
       "due": "2027-05-10",
-      "days_left": 154,
+      "days_left": 149,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1851,7 +1838,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 26,
+          "age_days": 31,
           "state": "fresh"
         }
       ],
@@ -1868,10 +1855,10 @@
       "country": "西班牙",
       "file": "es-busqueda-empleo.json",
       "last_verified": "2026-11-11",
-      "age_days": 26,
+      "age_days": 31,
       "interval_days": 180,
       "due": "2027-05-10",
-      "days_left": 154,
+      "days_left": 149,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1880,7 +1867,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 26,
+          "age_days": 31,
           "state": "fresh"
         },
         {
@@ -1888,7 +1875,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 26,
+          "age_days": 31,
           "state": "fresh"
         }
       ],
@@ -1905,10 +1892,10 @@
       "country": "芬兰",
       "file": "fi-look-for-work.json",
       "last_verified": "2026-11-11",
-      "age_days": 26,
+      "age_days": 31,
       "interval_days": 180,
       "due": "2027-05-10",
-      "days_left": 154,
+      "days_left": 149,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1917,7 +1904,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 26,
+          "age_days": 31,
           "state": "fresh"
         },
         {
@@ -1925,7 +1912,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 26,
+          "age_days": 31,
           "state": "fresh"
         }
       ],
@@ -1942,10 +1929,10 @@
       "country": "法国",
       "file": "fr-recherche-emploi.json",
       "last_verified": "2026-11-11",
-      "age_days": 26,
+      "age_days": 31,
       "interval_days": 180,
       "due": "2027-05-10",
-      "days_left": 154,
+      "days_left": 149,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1954,7 +1941,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 26,
+          "age_days": 31,
           "state": "fresh"
         },
         {
@@ -1962,7 +1949,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 26,
+          "age_days": 31,
           "state": "fresh"
         }
       ],
@@ -1979,10 +1966,10 @@
       "country": "爱尔兰",
       "file": "ie-third-level-graduate.json",
       "last_verified": "2026-11-11",
-      "age_days": 26,
+      "age_days": 31,
       "interval_days": 180,
       "due": "2027-05-10",
-      "days_left": 154,
+      "days_left": 149,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1991,7 +1978,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 26,
+          "age_days": 31,
           "state": "fresh"
         }
       ],
@@ -2008,10 +1995,10 @@
       "country": "冰岛",
       "file": "is-job-search-after-graduation.json",
       "last_verified": "2026-11-11",
-      "age_days": 26,
+      "age_days": 31,
       "interval_days": 180,
       "due": "2027-05-10",
-      "days_left": 154,
+      "days_left": 149,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -2020,7 +2007,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 26,
+          "age_days": 31,
           "state": "fresh"
         },
         {
@@ -2028,7 +2015,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 26,
+          "age_days": 31,
           "state": "fresh"
         }
       ],
@@ -2045,10 +2032,10 @@
       "country": "意大利",
       "file": "it-ricerca-lavoro.json",
       "last_verified": "2026-11-11",
-      "age_days": 26,
+      "age_days": 31,
       "interval_days": 180,
       "due": "2027-05-10",
-      "days_left": 154,
+      "days_left": 149,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -2057,7 +2044,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 26,
+          "age_days": 31,
           "state": "fresh"
         },
         {
@@ -2065,7 +2052,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 26,
+          "age_days": 31,
           "state": "fresh"
         }
       ],
@@ -2082,10 +2069,10 @@
       "country": "马耳他",
       "file": "mt-nomad-residence.json",
       "last_verified": "2026-11-11",
-      "age_days": 26,
+      "age_days": 31,
       "interval_days": 180,
       "due": "2027-05-10",
-      "days_left": 154,
+      "days_left": 149,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -2094,7 +2081,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 26,
+          "age_days": 31,
           "state": "fresh"
         },
         {
@@ -2102,7 +2089,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 26,
+          "age_days": 31,
           "state": "fresh"
         }
       ],
@@ -2119,10 +2106,10 @@
       "country": "新加坡",
       "file": "sg-employment-pass.json",
       "last_verified": "2026-11-11",
-      "age_days": 26,
+      "age_days": 31,
       "interval_days": 180,
       "due": "2027-05-10",
-      "days_left": 154,
+      "days_left": 149,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -2131,7 +2118,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 26,
+          "age_days": 31,
           "state": "fresh"
         }
       ],
@@ -2148,10 +2135,10 @@
       "country": "新加坡",
       "file": "sg-s-pass.json",
       "last_verified": "2026-11-11",
-      "age_days": 26,
+      "age_days": 31,
       "interval_days": 180,
       "due": "2027-05-10",
-      "days_left": 154,
+      "days_left": 149,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -2160,7 +2147,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 26,
+          "age_days": 31,
           "state": "fresh"
         },
         {
@@ -2168,7 +2155,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 26,
+          "age_days": 31,
           "state": "fresh"
         }
       ],
@@ -2176,7 +2163,7 @@
       "quota_status": "capped",
       "quota": 1,
       "quota_basis": "concurrent",
-      "quota_note": "这里记录的是「S Pass 受配额约束」这一事实，不是某个具体名额数字。官方原文：`You are limited by a quota and must pay the monthly foreign worker levy for each S Pass holder you employ.` 配额按**雇主**的在职员工总数计算比例（不是按申请人国籍分配年度名额），因此不存在「中国大陆每年 N 个」这样的数字。quota 字段填 1 仅表示「存在配额机制」；具体比例与征费金额见 MOM 的 Levy and quota requirements 页，本记录不填猜测值。这与「年度发放上限」是两种完全不同的配额口径，故 quota_basis 记为 concurrent。",
+      "quota_note": "本条记录的是「S Pass 受配额约束」这一事实，非名额数字。官方原文：`You are limited by a quota and must pay the monthly foreign worker levy for each S Pass holder you employ.` 配额按**雇主**员工总数比例计算（非按国籍分配），不存在「某国籍每年 N 个」数字；quota 填 1 仅表示存在配额机制，比例与征费见 MOM 的 Levy and quota requirements 页，不填猜测值。故 quota_basis 记为 concurrent（与年度发放上限是两种口径）。",
       "quota_source": "https://www.mom.gov.sg/passes-and-permits/s-pass/quota-and-levy"
     },
     {
@@ -2185,10 +2172,10 @@
       "country": "奥地利",
       "file": "at-ista-scientific-internship.json",
       "last_verified": "2026-12-07",
-      "age_days": 0,
+      "age_days": 5,
       "interval_days": 180,
       "due": "2027-06-05",
-      "days_left": 180,
+      "days_left": 175,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -2197,7 +2184,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-12-07",
-          "age_days": 0,
+          "age_days": 5,
           "state": "fresh"
         }
       ],
@@ -2207,6 +2194,51 @@
       "quota_basis": null,
       "quota_note": "无固定名额公布；各课题组按资金与名额逐个遴选。",
       "quota_source": "https://phd.pages.ista.ac.at/scientific-internships/"
+    },
+    {
+      "id": "ca-iec-working-holiday",
+      "name": "加拿大国际经验计划（IEC 打工度假）",
+      "country": "加拿大",
+      "file": "ca-iec-working-holiday.json",
+      "last_verified": "2026-12-12",
+      "age_days": 0,
+      "interval_days": 180,
+      "due": "2027-06-10",
+      "days_left": 180,
+      "state": "fresh",
+      "dated_window": false,
+      "sources": [
+        {
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec.html",
+          "type": "primary",
+          "grade": null,
+          "last_verified": "2026-12-12",
+          "age_days": 0,
+          "state": "fresh"
+        },
+        {
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility.html",
+          "type": "primary",
+          "grade": null,
+          "last_verified": "2026-11-03",
+          "age_days": 39,
+          "state": "fresh"
+        },
+        {
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility/eligibility-by-country.html",
+          "type": "primary",
+          "grade": null,
+          "last_verified": "2026-11-03",
+          "age_days": 39,
+          "state": "fresh"
+        }
+      ],
+      "quota_pending": false,
+      "quota_status": "no_quota",
+      "quota": null,
+      "quota_basis": null,
+      "quota_note": "中国大陆不在 IEC 青年流动协议名单内，本项目对中国大陆护照不分配名额（该护照资格为 not_eligible）。官方只按类别列出参与国/地区，不公布各参与方的年度配额；中国香港、中国台湾的具体名额由双方年度磋商确定，不在 canada.ca 上披露。",
+      "quota_source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility/eligibility-by-country.html"
     }
   ]
 }

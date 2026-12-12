@@ -29,7 +29,7 @@
     },
     "age": {
       "min": 0,
-      "max": null,
+      "max": 99,
       "note": "官方设有年龄相关的薪资分档（`benchmarked against the top one-third of the local associate professionals and technicians (APT) salaries by age`），即年龄越大、要求的月薪越高，但没有把年龄当作硬性排除条件。0–99 表示「无年龄门槛」，不是「未核实」。具体分档金额见 MOM 的 Self-Assessment Tool，本记录不逐档抄写，因为该表会调整。"
     },
     "education": {

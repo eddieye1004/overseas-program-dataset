@@ -1799,7 +1799,7 @@
     "recency_required": null,
     "category_required": false,
     "credential_required": null,
-    "place_constrained": false,
+    "place_constrained": true,
     "by_sponsor": false
    },
    "language": {
