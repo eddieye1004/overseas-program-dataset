@@ -1,0 +1,122 @@
+{
+  "schema_version": "0.1.0",
+  "program": {
+    "id": "sg-sipga",
+    "name": "新加坡国际本科前研究奖",
+    "name_en": "Singapore International Pre-Graduate Award (SIPGA)",
+    "country": "新加坡",
+    "country_code": "SG",
+    "region": "asia",
+    "program_type": "paid_internship",
+    "official_url": "https://www.a-star.edu.sg/sris/training-and-mentorship",
+    "authority": "Agency for Science, Technology and Research (A*STAR), Singapore（新加坡科技研究局）",
+    "summary": "A*STAR 官方培养页将 SIPGA 列在本科生国际学生项目下，官方研究文章称其为国际学生提供在 A*STAR 研究机构参与科研的机会；独立项目页已下线、现行国际奖项页未列 SIPGA 申请窗口，故按 program.active=false 收录为历史记录。",
+    "tags": [
+      "stem_friendly"
+    ],
+    "active": false
+  },
+  "eligibility": {
+    "passport_types": {
+      "mainland_china": "unknown",
+      "hong_kong_china": "unknown",
+      "taiwan_china": "unknown",
+      "note": "A*STAR 官网现行页面仅将 SIPGA 列为国际学生本科项目，未列可申请国家/地区名单；护照资格无法从官网核实，按 unknown 处理。"
+    },
+    "age": {
+      "min": null,
+      "max": null,
+      "note": "A*STAR 官网未公布年龄要求（未核实，不以 0–99 哨兵代替）。"
+    },
+    "education": {
+      "minimum_level": "bachelor_in_progress",
+      "major_restriction": [],
+      "note": "A*STAR 官方培养页将 SIPGA 列在 undergraduate programmes 的 international students 分组下，故以 bachelor_in_progress 记录；未查到 A*STAR 官方页面公布的年级、成绩或专业门槛，major_restriction 按惯例留空。"
+    },
+    "language": {
+      "required": false,
+      "tests": [],
+      "note": "A*STAR 官方页面未列语言考试或分数要求；按 schema 惯例留空数组。"
+    },
+    "funds": {
+      "required": false,
+      "note": "A*STAR 官方页面未公布资金证明金额或资助金额；按 schema 惯例不填金额对象。"
+    },
+    "other_requirements": []
+  },
+  "timeline": {
+    "mechanism": "annual_negotiation",
+    "quota_status": "unverified",
+    "quota": null,
+    "quota_note": "A*STAR 官网未公布 SIPGA 名额，无法核实是否设上限，按 unverified 处理。",
+    "schedule": {
+      "type": "no_window",
+      "status": "closed",
+      "date_confidence": "unknown",
+      "lead_time_days": 0,
+      "note": "A*STAR 官方培养页仍列 SIPGA 名称，但独立项目页与现行国际奖项页均未列申请窗口；2026-12-14 直读官方页面后无可确认的开放期，按 program.active=false 收录为历史记录。"
+    },
+    "windows": [
+      {
+        "year": 2025,
+        "status": "closed",
+        "note": "A*STAR 官方页面未逐届公布起止日；2026-12-14 直读时无开放窗口记录，故仅以年份标记历史状态，不填具体日期。"
+      }
+    ]
+  },
+  "documents": [
+    {
+      "name": "当前申请入口",
+      "required": false,
+      "note": "A*STAR 官方页面未公布 SIPGA 当前申请材料或递交入口；本项仅用于说明材料清单未核实，不构成可申请材料。"
+    }
+  ],
+  "steps": [
+    {
+      "step_no": 1,
+      "title": "核对当前状态",
+      "description": "A*STAR 官方培养页仍列 SIPGA 为国际学生本科项目，但独立项目页与现行国际奖项页均未列申请窗口；按不可申请的历史记录处理，递交前先向 A*STAR Graduate Academy 核对。"
+    }
+  ],
+  "sources": [
+    {
+      "type": "primary",
+      "name": "Training and mentorship — A*STAR Graduate Academy",
+      "url": "https://www.a-star.edu.sg/sris/training-and-mentorship",
+      "publisher": "Agency for Science, Technology and Research (A*STAR)",
+      "last_verified": "2026-12-14",
+      "verified_by": "dsh",
+      "claim": "本科项目下 International students: Singapore International Pre-Graduate Award (SIPGA)；研究生国际项目列 SINGA 与 ARAP。页面元数据 date_updated=2026-10-26。项目归属、本科层级称谓、现行页面未列申请窗口均据此页。"
+    },
+    {
+      "type": "primary",
+      "name": "Pathways to Impact — A*STAR Research",
+      "url": "https://research.a-star.edu.sg/articles/features/pathways-to-impact/",
+      "publisher": "A*STAR Research",
+      "last_verified": "2026-12-14",
+      "verified_by": "dsh",
+      "claim": "A*STAR 官方研究刊物原文称 SIPGA provides unique research opportunities for international students at various levels, enabling them to collaborate with our world-class research institutes；页面元数据 datePublished=2024-12-30。"
+    },
+    {
+      "type": "primary",
+      "name": "A*STAR Graduate Academy — Singapore Government Directory",
+      "url": "https://www.sgdi.gov.sg/ministries/meti/statutory-boards/a-star/departments/air/departments/a-ga",
+      "publisher": "Government of Singapore",
+      "last_verified": "2026-12-14",
+      "verified_by": "dsh",
+      "claim": "新加坡政府目录把 A*STAR Graduate Academy 列在 A*STAR 机构下，并设 Scholarships 分组；用于佐证 A*STAR / A*GA 为新加坡官方机构，支撑两条 A*STAR 官方来源的 primary 分级。"
+    }
+  ],
+  "last_verified": "2026-12-14",
+  "verified_by": "dsh",
+  "risks": [
+    {
+      "level": "critical",
+      "description": "A*STAR 官方培养页仍列 SIPGA 名称，但独立项目页与现行国际奖项页均未列申请窗口；本条目按 program.active=false 收录为历史记录，不作为可申项目。"
+    },
+    {
+      "level": "warning",
+      "description": "可查的 A*STAR 官方页面未列年龄、语言、资金、名额、资助金额与专业限制；这些字段按 schema 惯例留空，递交前须向 A*STAR Graduate Academy 核对。"
+    }
+  ]
+}
