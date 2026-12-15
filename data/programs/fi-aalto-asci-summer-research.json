@@ -126,6 +126,15 @@
       "type": "primary",
       "url": "https://www.aalto.fi/en/aalto-science-institute-asci/aalto-science-institute-international-summer-research-programme",
       "verified_by": "eddieye1004"
+    },
+    {
+      "claim": "2027 届窗口一手确认（2026-12-15 直读）：项目主页「Updates for the 2027 programme」专节载明申请期 2027-01-07 至 01-31、截止 2027-01-31 23:59 (UTC+2)、项目清单已于 2026-12-14 发布；12 周（2027 年 6–8 月）、薪资 2000+ EUR/月（按学习年限）、旅费奖金 €400/€800——与多伦多大学/香港大学转述逐项一致，2027 窗口 date_confidence 据此由 inferred 升 confirmed",
+      "last_verified": "2026-12-15",
+      "name": "AScI International Summer Research Programme — Aalto 大学官网项目主页 2027 专节（页脚 Updated: 14.12.2026）",
+      "publisher": "Aalto University",
+      "type": "primary",
+      "url": "https://www.aalto.fi/en/aalto-science-institute-asci/aalto-science-institute-international-summer-research-programme",
+      "verified_by": "eddieye1004"
     }
   ],
   "steps": [
@@ -171,9 +180,9 @@
     "quota_status": "not_published",
     "schedule": {
       "cycle_note": "2026 届（官网岗位页）：窗口 2026-01-07 至 01-31（截止 23:59 UTC+2），2 月面试；2027 届（多伦多大学、香港大学官方渠道转述 Aalto 当届通知）：2027-01-07 至 01-31，项目清单 2026 年 12 月中旬发布。",
-      "date_confidence": "inferred",
+      "date_confidence": "confirmed",
       "lead_time_days": 30,
-      "note": "窗口仅约 3.5 周且材料含推荐信，须在 12 月项目清单发布后立即备材料。2027 届日期尚未见 aalto.fi 官网页公布，故 date_confidence 记 inferred，具体日期只记在 windows 的当届记录并注明转述出处。",
+      "note": "窗口仅约 3.5 周且材料含推荐信，须在 12 月项目清单发布后立即备材料。2027 届日期原据多伦多大学/香港大学官方渠道转述、未见 aalto.fi 公布，故曾记 inferred；2026-12-15 复核：Aalto 官网项目主页已挂 2027 专节（页脚 Updated 14.12.2026）明文确认同一窗口（2027-01-07 至 01-31、截止 01-31 23:59 UTC+2、项目清单 2026-12-14 已发布），date_confidence 据此升 confirmed。",
       "status": "upcoming",
       "type": "annual_cycle"
     },
