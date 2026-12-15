@@ -67,11 +67,11 @@
     "quota_note": "中国大陆不在 IEC 青年流动协议名单内，本项目对中国大陆护照不分配名额（该护照资格为 not_eligible）。官方只按类别列出参与国/地区，不公布各参与方的年度配额；中国香港、中国台湾的具体名额由双方年度磋商确定，不在 canada.ca 上披露。",
     "schedule": {
       "type": "fixed_dates",
-      "status": "unknown",
+      "status": "closed",
       "date_confidence": "unknown",
       "next_window_hint": "中国大陆不在 IEC 参与名单内，本通道对中国大陆护照不开放，窗口无实际意义。",
       "lead_time_days": 0,
-      "note": "type 记 fixed_dates 是因为 IEC 按「季（season）」开放且每年时间不同（官方原文 `The pools for the 2026 season are closed`），但本记录服务的是中国大陆读者，该通道不适用，故 date_confidence=unknown、lead_time_days=0——不给人一个虚假的准备期。"
+      "note": "type 记 fixed_dates 是因为 IEC 按「季（season）」开放且每年时间不同。status 记 closed：官方原文 `The pools for the 2026 season are closed`（2026-12-15 复核），2027 季尚未开放、重开日期未公布，故 date_confidence 仍记 unknown。本记录服务的是中国大陆读者，该通道不适用，lead_time_days=0——不给人一个虚假的准备期。"
     },
     "windows": [
       {
