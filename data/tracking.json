@@ -1,5 +1,5 @@
 {
-  "generated_for": "2026-12-12",
+  "generated_for": "2026-12-15",
   "policy": {
     "interval_dated_window_days": 90,
     "interval_default_days": 180,
@@ -7,12 +7,12 @@
     "note": "windows 里写死了 open_date / close_date 的项目，一年只开一次窗口，错过就要再等一年；晚一天发现就等于让人白等一年，所以按 90 天核。 其余项目的资格条件、费用、材料不会因为跨年而失效，180 天足够，太勤只会把精力花在没变的东西上。"
   },
   "summary": {
-    "total": 47,
+    "total": 48,
     "overdue": 0,
     "due_soon": 0,
-    "fresh": 47,
+    "fresh": 48,
     "unknown": 0,
-    "quota_unverified": 2
+    "quota_unverified": 3
   },
   "quota_unverified": [
     {
@@ -26,6 +26,12 @@
       "name": "德国机会卡（求职居留许可）",
       "country": "德国",
       "quota_note": "§20a Abs.7 AufenthG 只作**授权**、本身不设数字：联邦政府被授权以行政法规（`durch Rechtsverordnung ... zu begrenzen`）按年或更短周期限制机会卡数量。排查结论（2026-11-11）：联邦法律库无机会卡配套条例，居留法实施条例（AufenthV）全文亦无相关条文——**截至核实日未有依该授权生效的数量限制法规**。仍记 unverified 而不记 no_quota：授权保留了随时颁布限额的可能，「现在没有」≠「制度上无上限」。BGBl 年度索引未覆盖，「至今未颁」的确证需另查该库。"
+    },
+    {
+      "id": "sg-sipga",
+      "name": "新加坡国际本科前研究奖",
+      "country": "新加坡",
+      "quota_note": "A*STAR 官网未公布 SIPGA 名额，无法核实是否设上限，按 unverified 处理。"
     }
   ],
   "programs": [
@@ -35,10 +41,10 @@
       "country": "新西兰",
       "file": "nz-china-whv.json",
       "last_verified": "2026-10-30",
-      "age_days": 43,
+      "age_days": 46,
       "interval_days": 90,
       "due": "2027-01-28",
-      "days_left": 47,
+      "days_left": 44,
       "state": "fresh",
       "dated_window": true,
       "sources": [
@@ -47,7 +53,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 43,
+          "age_days": 46,
           "state": "fresh"
         },
         {
@@ -55,7 +61,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-16",
-          "age_days": 57,
+          "age_days": 60,
           "state": "fresh"
         },
         {
@@ -63,7 +69,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         }
       ],
@@ -80,10 +86,10 @@
       "country": "日本",
       "file": "jp-working-holiday.json",
       "last_verified": "2026-11-08",
-      "age_days": 34,
+      "age_days": 37,
       "interval_days": 90,
       "due": "2027-02-06",
-      "days_left": 56,
+      "days_left": 53,
       "state": "fresh",
       "dated_window": true,
       "sources": [
@@ -92,7 +98,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         },
         {
@@ -100,7 +106,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         },
         {
@@ -108,7 +114,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -116,7 +122,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -124,7 +130,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         }
       ],
@@ -141,10 +147,10 @@
       "country": "奥地利",
       "file": "at-vbc-summer-school.json",
       "last_verified": "2026-12-07",
-      "age_days": 5,
+      "age_days": 8,
       "interval_days": 90,
       "due": "2027-03-07",
-      "days_left": 85,
+      "days_left": 82,
       "state": "fresh",
       "dated_window": true,
       "sources": [
@@ -153,7 +159,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-12-07",
-          "age_days": 5,
+          "age_days": 8,
           "state": "fresh"
         },
         {
@@ -161,7 +167,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-12-07",
-          "age_days": 5,
+          "age_days": 8,
           "state": "fresh"
         }
       ],
@@ -178,10 +184,10 @@
       "country": "加拿大",
       "file": "ca-mitacs-globalink-research-internship.json",
       "last_verified": "2026-12-07",
-      "age_days": 5,
+      "age_days": 8,
       "interval_days": 90,
       "due": "2027-03-07",
-      "days_left": 85,
+      "days_left": 82,
       "state": "fresh",
       "dated_window": true,
       "sources": [
@@ -190,7 +196,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-12-07",
-          "age_days": 5,
+          "age_days": 8,
           "state": "fresh"
         },
         {
@@ -198,7 +204,7 @@
           "type": "secondary",
           "grade": null,
           "last_verified": "2026-12-07",
-          "age_days": 5,
+          "age_days": 8,
           "state": "fresh"
         }
       ],
@@ -215,10 +221,10 @@
       "country": "中国香港",
       "file": "hk-hku-summer-research-programme.json",
       "last_verified": "2026-12-07",
-      "age_days": 5,
+      "age_days": 8,
       "interval_days": 90,
       "due": "2027-03-07",
-      "days_left": 85,
+      "days_left": 82,
       "state": "fresh",
       "dated_window": true,
       "sources": [
@@ -227,7 +233,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-12-07",
-          "age_days": 5,
+          "age_days": 8,
           "state": "fresh"
         }
       ],
@@ -244,10 +250,10 @@
       "country": "美国",
       "file": "us-caltech-surf.json",
       "last_verified": "2026-12-07",
-      "age_days": 5,
+      "age_days": 8,
       "interval_days": 90,
       "due": "2027-03-07",
-      "days_left": 85,
+      "days_left": 82,
       "state": "fresh",
       "dated_window": true,
       "sources": [
@@ -256,7 +262,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-12-07",
-          "age_days": 5,
+          "age_days": 8,
           "state": "fresh"
         },
         {
@@ -264,7 +270,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-12-07",
-          "age_days": 5,
+          "age_days": 8,
           "state": "fresh"
         },
         {
@@ -272,7 +278,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-12-07",
-          "age_days": 5,
+          "age_days": 8,
           "state": "fresh"
         }
       ],
@@ -289,10 +295,10 @@
       "country": "芬兰",
       "file": "fi-aalto-asci-summer-research.json",
       "last_verified": "2026-12-08",
-      "age_days": 4,
+      "age_days": 7,
       "interval_days": 90,
       "due": "2027-03-08",
-      "days_left": 86,
+      "days_left": 83,
       "state": "fresh",
       "dated_window": true,
       "sources": [
@@ -301,7 +307,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-12-07",
-          "age_days": 5,
+          "age_days": 8,
           "state": "fresh"
         },
         {
@@ -309,7 +315,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-12-07",
-          "age_days": 5,
+          "age_days": 8,
           "state": "fresh"
         },
         {
@@ -317,7 +323,7 @@
           "type": "secondary",
           "grade": null,
           "last_verified": "2026-12-07",
-          "age_days": 5,
+          "age_days": 8,
           "state": "fresh"
         },
         {
@@ -325,7 +331,7 @@
           "type": "secondary",
           "grade": null,
           "last_verified": "2026-12-07",
-          "age_days": 5,
+          "age_days": 8,
           "state": "fresh"
         },
         {
@@ -333,7 +339,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-12-07",
-          "age_days": 5,
+          "age_days": 8,
           "state": "fresh"
         },
         {
@@ -341,7 +347,15 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-12-08",
-          "age_days": 4,
+          "age_days": 7,
+          "state": "fresh"
+        },
+        {
+          "url": "https://www.aalto.fi/en/aalto-science-institute-asci/aalto-science-institute-international-summer-research-programme",
+          "type": "primary",
+          "grade": null,
+          "last_verified": "2026-12-15",
+          "age_days": 0,
           "state": "fresh"
         }
       ],
@@ -358,10 +372,10 @@
       "country": "澳大利亚",
       "file": "au-462-work-holiday.json",
       "last_verified": "2026-12-09",
-      "age_days": 3,
+      "age_days": 6,
       "interval_days": 90,
       "due": "2027-03-09",
-      "days_left": 87,
+      "days_left": 84,
       "state": "fresh",
       "dated_window": true,
       "sources": [
@@ -370,7 +384,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-16",
-          "age_days": 57,
+          "age_days": 60,
           "state": "fresh"
         },
         {
@@ -378,7 +392,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 43,
+          "age_days": 46,
           "state": "fresh"
         },
         {
@@ -386,7 +400,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 43,
+          "age_days": 46,
           "state": "fresh"
         },
         {
@@ -394,7 +408,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-12-09",
-          "age_days": 3,
+          "age_days": 6,
           "state": "fresh"
         },
         {
@@ -402,7 +416,7 @@
           "type": "secondary",
           "grade": null,
           "last_verified": "2026-10-16",
-          "age_days": 57,
+          "age_days": 60,
           "state": "fresh"
         }
       ],
@@ -419,10 +433,10 @@
       "country": "英国",
       "file": "uk-youth-mobility-scheme.json",
       "last_verified": "2026-12-12",
-      "age_days": 0,
+      "age_days": 3,
       "interval_days": 90,
       "due": "2027-03-12",
-      "days_left": 90,
+      "days_left": 87,
       "state": "fresh",
       "dated_window": true,
       "sources": [
@@ -431,7 +445,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -439,7 +453,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -447,7 +461,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -455,7 +469,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-31",
-          "age_days": 42,
+          "age_days": 45,
           "state": "fresh"
         },
         {
@@ -463,7 +477,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-12-12",
-          "age_days": 0,
+          "age_days": 3,
           "state": "fresh"
         }
       ],
@@ -480,10 +494,10 @@
       "country": "德国",
       "file": "de-16e-internship.json",
       "last_verified": "2026-10-30",
-      "age_days": 43,
+      "age_days": 46,
       "interval_days": 180,
       "due": "2027-04-28",
-      "days_left": 137,
+      "days_left": 134,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -492,7 +506,7 @@
           "type": "secondary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 43,
+          "age_days": 46,
           "state": "fresh"
         },
         {
@@ -500,7 +514,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 43,
+          "age_days": 46,
           "state": "fresh"
         },
         {
@@ -508,7 +522,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 43,
+          "age_days": 46,
           "state": "fresh"
         },
         {
@@ -516,7 +530,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 43,
+          "age_days": 46,
           "state": "fresh"
         },
         {
@@ -524,7 +538,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 43,
+          "age_days": 46,
           "state": "fresh"
         }
       ],
@@ -541,10 +555,10 @@
       "country": "美国",
       "file": "us-j1-summer-work-travel.json",
       "last_verified": "2026-10-30",
-      "age_days": 43,
+      "age_days": 46,
       "interval_days": 180,
       "due": "2027-04-28",
-      "days_left": 137,
+      "days_left": 134,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -553,7 +567,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 43,
+          "age_days": 46,
           "state": "fresh"
         },
         {
@@ -561,7 +575,7 @@
           "type": "secondary",
           "grade": null,
           "last_verified": "2026-10-16",
-          "age_days": 57,
+          "age_days": 60,
           "state": "fresh"
         }
       ],
@@ -578,10 +592,10 @@
       "country": "新加坡",
       "file": "sg-work-holiday-programme.json",
       "last_verified": "2026-11-03",
-      "age_days": 39,
+      "age_days": 42,
       "interval_days": 180,
       "due": "2027-05-02",
-      "days_left": 141,
+      "days_left": 138,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -590,7 +604,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         },
         {
@@ -598,7 +612,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         },
         {
@@ -606,7 +620,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         }
       ],
@@ -623,10 +637,10 @@
       "country": "英国",
       "file": "uk-graduate-visa.json",
       "last_verified": "2026-11-03",
-      "age_days": 39,
+      "age_days": 42,
       "interval_days": 180,
       "due": "2027-05-02",
-      "days_left": 141,
+      "days_left": 138,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -635,7 +649,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         },
         {
@@ -643,7 +657,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         }
       ],
@@ -660,10 +674,10 @@
       "country": "澳大利亚",
       "file": "au-485-graduate.json",
       "last_verified": "2026-11-08",
-      "age_days": 34,
+      "age_days": 37,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 146,
+      "days_left": 143,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -672,7 +686,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -680,7 +694,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -688,7 +702,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -696,7 +710,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -704,7 +718,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         }
       ],
@@ -721,10 +735,10 @@
       "country": "加拿大",
       "file": "ca-pgwp.json",
       "last_verified": "2026-11-08",
-      "age_days": 34,
+      "age_days": 37,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 146,
+      "days_left": 143,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -733,7 +747,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -741,7 +755,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -749,7 +763,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -757,7 +771,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -765,7 +779,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         }
       ],
@@ -782,10 +796,10 @@
       "country": "德国",
       "file": "de-20-job-search.json",
       "last_verified": "2026-11-08",
-      "age_days": 34,
+      "age_days": 37,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 146,
+      "days_left": 143,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -794,7 +808,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -802,7 +816,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -810,7 +824,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -818,7 +832,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         }
       ],
@@ -835,10 +849,10 @@
       "country": "德国",
       "file": "de-chancenkarte.json",
       "last_verified": "2026-11-08",
-      "age_days": 34,
+      "age_days": 37,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 146,
+      "days_left": 143,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -847,7 +861,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         },
         {
@@ -855,7 +869,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         },
         {
@@ -863,7 +877,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         },
         {
@@ -871,7 +885,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         },
         {
@@ -879,7 +893,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -887,7 +901,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         }
       ],
@@ -904,10 +918,10 @@
       "country": "全球（120+ 国家和地区）",
       "file": "global-aiesec-global-talent.json",
       "last_verified": "2026-11-08",
-      "age_days": 34,
+      "age_days": 37,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 146,
+      "days_left": 143,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -916,7 +930,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 43,
+          "age_days": 46,
           "state": "fresh"
         },
         {
@@ -924,7 +938,7 @@
           "type": "secondary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 43,
+          "age_days": 46,
           "state": "fresh"
         }
       ],
@@ -941,10 +955,10 @@
       "country": "全球（100+ 国家/地区）",
       "file": "global-iaeste.json",
       "last_verified": "2026-11-08",
-      "age_days": 34,
+      "age_days": 37,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 146,
+      "days_left": 143,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -953,7 +967,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 43,
+          "age_days": 46,
           "state": "fresh"
         },
         {
@@ -961,7 +975,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 43,
+          "age_days": 46,
           "state": "fresh"
         },
         {
@@ -969,7 +983,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 43,
+          "age_days": 46,
           "state": "fresh"
         },
         {
@@ -977,7 +991,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-09-17",
-          "age_days": 86,
+          "age_days": 89,
           "state": "fresh"
         },
         {
@@ -985,7 +999,7 @@
           "type": "secondary",
           "grade": null,
           "last_verified": "2026-09-17",
-          "age_days": 86,
+          "age_days": 89,
           "state": "fresh"
         },
         {
@@ -993,7 +1007,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 43,
+          "age_days": 46,
           "state": "fresh"
         }
       ],
@@ -1010,10 +1024,10 @@
       "country": "爱尔兰",
       "file": "ie-working-holiday-authorisation.json",
       "last_verified": "2026-11-08",
-      "age_days": 34,
+      "age_days": 37,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 146,
+      "days_left": 143,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1022,7 +1036,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -1030,7 +1044,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -1038,7 +1052,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -1046,7 +1060,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         }
       ],
@@ -1063,10 +1077,10 @@
       "country": "韩国",
       "file": "kr-h1-working-holiday.json",
       "last_verified": "2026-11-08",
-      "age_days": 34,
+      "age_days": 37,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 146,
+      "days_left": 143,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1075,7 +1089,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 43,
+          "age_days": 46,
           "state": "fresh"
         },
         {
@@ -1083,7 +1097,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 43,
+          "age_days": 46,
           "state": "fresh"
         },
         {
@@ -1091,7 +1105,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-10-30",
-          "age_days": 43,
+          "age_days": 46,
           "state": "fresh"
         },
         {
@@ -1099,7 +1113,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         }
       ],
@@ -1116,10 +1130,10 @@
       "country": "荷兰",
       "file": "nl-orientation-year.json",
       "last_verified": "2026-11-08",
-      "age_days": 34,
+      "age_days": 37,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 146,
+      "days_left": 143,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1128,7 +1142,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -1136,7 +1150,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -1144,7 +1158,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -1152,7 +1166,7 @@
           "type": "secondary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         }
       ],
@@ -1169,10 +1183,10 @@
       "country": "新西兰",
       "file": "nz-post-study-work.json",
       "last_verified": "2026-11-08",
-      "age_days": 34,
+      "age_days": 37,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 146,
+      "days_left": 143,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1181,7 +1195,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         }
       ],
@@ -1198,10 +1212,10 @@
       "country": "英国",
       "file": "uk-hpi-visa.json",
       "last_verified": "2026-11-08",
-      "age_days": 34,
+      "age_days": 37,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 146,
+      "days_left": 143,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1210,7 +1224,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -1218,7 +1232,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -1226,7 +1240,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -1234,7 +1248,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         }
       ],
@@ -1251,10 +1265,10 @@
       "country": "英国",
       "file": "uk-short-term-study-visa.json",
       "last_verified": "2026-11-08",
-      "age_days": 34,
+      "age_days": 37,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 146,
+      "days_left": 143,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1263,7 +1277,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-01",
-          "age_days": 41,
+          "age_days": 44,
           "state": "fresh"
         },
         {
@@ -1271,7 +1285,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-01",
-          "age_days": 41,
+          "age_days": 44,
           "state": "fresh"
         },
         {
@@ -1279,7 +1293,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-01",
-          "age_days": 41,
+          "age_days": 44,
           "state": "fresh"
         },
         {
@@ -1287,7 +1301,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-01",
-          "age_days": 41,
+          "age_days": 44,
           "state": "fresh"
         },
         {
@@ -1295,7 +1309,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-01",
-          "age_days": 41,
+          "age_days": 44,
           "state": "fresh"
         },
         {
@@ -1303,7 +1317,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-01",
-          "age_days": 41,
+          "age_days": 44,
           "state": "fresh"
         },
         {
@@ -1311,7 +1325,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-01",
-          "age_days": 41,
+          "age_days": 44,
           "state": "fresh"
         }
       ],
@@ -1328,10 +1342,10 @@
       "country": "美国",
       "file": "us-f1-opt.json",
       "last_verified": "2026-11-08",
-      "age_days": 34,
+      "age_days": 37,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 146,
+      "days_left": 143,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1340,7 +1354,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -1348,7 +1362,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -1356,7 +1370,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -1364,7 +1378,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         }
       ],
@@ -1381,10 +1395,10 @@
       "country": "美国",
       "file": "us-j1-camp-counselor.json",
       "last_verified": "2026-11-08",
-      "age_days": 34,
+      "age_days": 37,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 146,
+      "days_left": 143,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1393,7 +1407,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         },
         {
@@ -1401,7 +1415,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         },
         {
@@ -1409,7 +1423,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         },
         {
@@ -1417,7 +1431,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         },
         {
@@ -1425,7 +1439,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         },
         {
@@ -1433,7 +1447,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -1441,7 +1455,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         }
       ],
@@ -1458,10 +1472,10 @@
       "country": "美国",
       "file": "us-j1-intern.json",
       "last_verified": "2026-11-08",
-      "age_days": 34,
+      "age_days": 37,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 146,
+      "days_left": 143,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1470,7 +1484,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         },
         {
@@ -1478,7 +1492,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         },
         {
@@ -1486,7 +1500,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         },
         {
@@ -1494,7 +1508,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         },
         {
@@ -1502,7 +1516,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         }
       ],
@@ -1519,10 +1533,10 @@
       "country": "美国",
       "file": "us-j1-research-scholar.json",
       "last_verified": "2026-11-08",
-      "age_days": 34,
+      "age_days": 37,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 146,
+      "days_left": 143,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1531,7 +1545,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -1539,7 +1553,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -1547,7 +1561,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -1555,7 +1569,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         },
         {
@@ -1563,7 +1577,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-08",
-          "age_days": 34,
+          "age_days": 37,
           "state": "fresh"
         }
       ],
@@ -1580,10 +1594,10 @@
       "country": "美国",
       "file": "us-j1-trainee.json",
       "last_verified": "2026-11-08",
-      "age_days": 34,
+      "age_days": 37,
       "interval_days": 180,
       "due": "2027-05-07",
-      "days_left": 146,
+      "days_left": 143,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1592,7 +1606,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         },
         {
@@ -1600,7 +1614,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         },
         {
@@ -1608,7 +1622,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         },
         {
@@ -1616,7 +1630,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         },
         {
@@ -1624,7 +1638,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         }
       ],
@@ -1641,10 +1655,10 @@
       "country": "奥地利",
       "file": "at-rwr-card-vhq.json",
       "last_verified": "2026-11-09",
-      "age_days": 33,
+      "age_days": 36,
       "interval_days": 180,
       "due": "2027-05-08",
-      "days_left": 147,
+      "days_left": 144,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1653,7 +1667,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-09",
-          "age_days": 33,
+          "age_days": 36,
           "state": "fresh"
         },
         {
@@ -1661,7 +1675,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-09",
-          "age_days": 33,
+          "age_days": 36,
           "state": "fresh"
         }
       ],
@@ -1678,10 +1692,10 @@
       "country": "挪威",
       "file": "no-skilled-worker.json",
       "last_verified": "2026-11-10",
-      "age_days": 32,
+      "age_days": 35,
       "interval_days": 180,
       "due": "2027-05-09",
-      "days_left": 148,
+      "days_left": 145,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1690,7 +1704,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-10",
-          "age_days": 32,
+          "age_days": 35,
           "state": "fresh"
         },
         {
@@ -1698,7 +1712,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-10",
-          "age_days": 32,
+          "age_days": 35,
           "state": "fresh"
         },
         {
@@ -1706,7 +1720,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-10",
-          "age_days": 32,
+          "age_days": 35,
           "state": "fresh"
         }
       ],
@@ -1723,10 +1737,10 @@
       "country": "瑞典",
       "file": "se-look-for-work.json",
       "last_verified": "2026-11-10",
-      "age_days": 32,
+      "age_days": 35,
       "interval_days": 180,
       "due": "2027-05-09",
-      "days_left": 148,
+      "days_left": 145,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1735,7 +1749,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-10",
-          "age_days": 32,
+          "age_days": 35,
           "state": "fresh"
         },
         {
@@ -1743,7 +1757,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-10",
-          "age_days": 32,
+          "age_days": 35,
           "state": "fresh"
         },
         {
@@ -1751,7 +1765,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-10",
-          "age_days": 32,
+          "age_days": 35,
           "state": "fresh"
         }
       ],
@@ -1768,10 +1782,10 @@
       "country": "澳大利亚",
       "file": "au-407-training.json",
       "last_verified": "2026-11-11",
-      "age_days": 31,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-10",
-      "days_left": 149,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1780,7 +1794,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 31,
+          "age_days": 34,
           "state": "fresh"
         }
       ],
@@ -1797,10 +1811,10 @@
       "country": "澳大利亚",
       "file": "au-485-vocational.json",
       "last_verified": "2026-11-11",
-      "age_days": 31,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-10",
-      "days_left": 149,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1809,7 +1823,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 31,
+          "age_days": 34,
           "state": "fresh"
         }
       ],
@@ -1826,10 +1840,10 @@
       "country": "丹麦",
       "file": "dk-working-holiday.json",
       "last_verified": "2026-11-11",
-      "age_days": 31,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-10",
-      "days_left": 149,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1838,7 +1852,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 31,
+          "age_days": 34,
           "state": "fresh"
         }
       ],
@@ -1855,10 +1869,10 @@
       "country": "西班牙",
       "file": "es-busqueda-empleo.json",
       "last_verified": "2026-11-11",
-      "age_days": 31,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-10",
-      "days_left": 149,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1867,7 +1881,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 31,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -1875,7 +1889,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 31,
+          "age_days": 34,
           "state": "fresh"
         }
       ],
@@ -1892,10 +1906,10 @@
       "country": "芬兰",
       "file": "fi-look-for-work.json",
       "last_verified": "2026-11-11",
-      "age_days": 31,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-10",
-      "days_left": 149,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1904,7 +1918,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 31,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -1912,7 +1926,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 31,
+          "age_days": 34,
           "state": "fresh"
         }
       ],
@@ -1929,10 +1943,10 @@
       "country": "法国",
       "file": "fr-recherche-emploi.json",
       "last_verified": "2026-11-11",
-      "age_days": 31,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-10",
-      "days_left": 149,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1941,7 +1955,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 31,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -1949,7 +1963,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 31,
+          "age_days": 34,
           "state": "fresh"
         }
       ],
@@ -1966,10 +1980,10 @@
       "country": "爱尔兰",
       "file": "ie-third-level-graduate.json",
       "last_verified": "2026-11-11",
-      "age_days": 31,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-10",
-      "days_left": 149,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -1978,7 +1992,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 31,
+          "age_days": 34,
           "state": "fresh"
         }
       ],
@@ -1995,10 +2009,10 @@
       "country": "冰岛",
       "file": "is-job-search-after-graduation.json",
       "last_verified": "2026-11-11",
-      "age_days": 31,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-10",
-      "days_left": 149,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -2007,7 +2021,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 31,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -2015,7 +2029,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 31,
+          "age_days": 34,
           "state": "fresh"
         }
       ],
@@ -2032,10 +2046,10 @@
       "country": "意大利",
       "file": "it-ricerca-lavoro.json",
       "last_verified": "2026-11-11",
-      "age_days": 31,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-10",
-      "days_left": 149,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -2044,7 +2058,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 31,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -2052,7 +2066,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 31,
+          "age_days": 34,
           "state": "fresh"
         }
       ],
@@ -2069,10 +2083,10 @@
       "country": "马耳他",
       "file": "mt-nomad-residence.json",
       "last_verified": "2026-11-11",
-      "age_days": 31,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-10",
-      "days_left": 149,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -2081,7 +2095,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 31,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -2089,7 +2103,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 31,
+          "age_days": 34,
           "state": "fresh"
         }
       ],
@@ -2106,10 +2120,10 @@
       "country": "新加坡",
       "file": "sg-employment-pass.json",
       "last_verified": "2026-11-11",
-      "age_days": 31,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-10",
-      "days_left": 149,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -2118,7 +2132,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 31,
+          "age_days": 34,
           "state": "fresh"
         }
       ],
@@ -2135,10 +2149,10 @@
       "country": "新加坡",
       "file": "sg-s-pass.json",
       "last_verified": "2026-11-11",
-      "age_days": 31,
+      "age_days": 34,
       "interval_days": 180,
       "due": "2027-05-10",
-      "days_left": 149,
+      "days_left": 146,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -2147,7 +2161,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 31,
+          "age_days": 34,
           "state": "fresh"
         },
         {
@@ -2155,7 +2169,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-11",
-          "age_days": 31,
+          "age_days": 34,
           "state": "fresh"
         }
       ],
@@ -2172,10 +2186,10 @@
       "country": "奥地利",
       "file": "at-ista-scientific-internship.json",
       "last_verified": "2026-12-07",
-      "age_days": 5,
+      "age_days": 8,
       "interval_days": 180,
       "due": "2027-06-05",
-      "days_left": 175,
+      "days_left": 172,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -2184,7 +2198,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-12-07",
-          "age_days": 5,
+          "age_days": 8,
           "state": "fresh"
         }
       ],
@@ -2201,10 +2215,10 @@
       "country": "加拿大",
       "file": "ca-iec-working-holiday.json",
       "last_verified": "2026-12-12",
-      "age_days": 0,
+      "age_days": 3,
       "interval_days": 180,
       "due": "2027-06-10",
-      "days_left": 180,
+      "days_left": 177,
       "state": "fresh",
       "dated_window": false,
       "sources": [
@@ -2213,7 +2227,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-12-12",
-          "age_days": 0,
+          "age_days": 3,
           "state": "fresh"
         },
         {
@@ -2221,7 +2235,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         },
         {
@@ -2229,7 +2243,7 @@
           "type": "primary",
           "grade": null,
           "last_verified": "2026-11-03",
-          "age_days": 39,
+          "age_days": 42,
           "state": "fresh"
         }
       ],
@@ -2239,6 +2253,51 @@
       "quota_basis": null,
       "quota_note": "中国大陆不在 IEC 青年流动协议名单内，本项目对中国大陆护照不分配名额（该护照资格为 not_eligible）。官方只按类别列出参与国/地区，不公布各参与方的年度配额；中国香港、中国台湾的具体名额由双方年度磋商确定，不在 canada.ca 上披露。",
       "quota_source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility/eligibility-by-country.html"
+    },
+    {
+      "id": "sg-sipga",
+      "name": "新加坡国际本科前研究奖",
+      "country": "新加坡",
+      "file": "sg-sipga.json",
+      "last_verified": "2026-12-14",
+      "age_days": 1,
+      "interval_days": 180,
+      "due": "2027-06-12",
+      "days_left": 179,
+      "state": "fresh",
+      "dated_window": false,
+      "sources": [
+        {
+          "url": "https://www.a-star.edu.sg/sris/training-and-mentorship",
+          "type": "primary",
+          "grade": null,
+          "last_verified": "2026-12-14",
+          "age_days": 1,
+          "state": "fresh"
+        },
+        {
+          "url": "https://research.a-star.edu.sg/articles/features/pathways-to-impact/",
+          "type": "primary",
+          "grade": null,
+          "last_verified": "2026-12-14",
+          "age_days": 1,
+          "state": "fresh"
+        },
+        {
+          "url": "https://www.sgdi.gov.sg/ministries/meti/statutory-boards/a-star/departments/air/departments/a-ga",
+          "type": "primary",
+          "grade": null,
+          "last_verified": "2026-12-14",
+          "age_days": 1,
+          "state": "fresh"
+        }
+      ],
+      "quota_pending": true,
+      "quota_status": "unverified",
+      "quota": null,
+      "quota_basis": null,
+      "quota_note": "A*STAR 官网未公布 SIPGA 名额，无法核实是否设上限，按 unverified 处理。",
+      "quota_source": null
     }
   ]
 }

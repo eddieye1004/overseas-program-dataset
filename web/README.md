@@ -316,7 +316,7 @@ node scripts/smoke-test.mjs                        # PASS 128 / 128
 node scripts/e2e-check.mjs http://127.0.0.1:8099/  # PASS 184 / 184
 ```
 
-两套测试的条数从数据派生，不写死，所以加项目不会让它们变红。文档里出现的「41 个项目、可申 34 / 不可申 7、来源 136」是 2026-11-11 的取数，改 `data/programs/*.json` 后需重新取数。
+两套测试的条数从数据派生，不写死，所以加项目不会让它们变红。按 `program.active=true` 统计，截至 2026-12-18 有 44 个当前开放项目，大陆护照可申 40 / 不可申 4；重跑 `python scripts/gen_sources.py` 后，来源清单概览为 157 条来源（覆盖仓库全部 48 个项目记录）。改 `data/programs/*.json` 后需重新取数。
 
 ### 已知限制（不是缺陷）
 

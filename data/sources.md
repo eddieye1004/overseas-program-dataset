@@ -13,12 +13,12 @@
 
 | 指标 | 数值 |
 |---|---|
-| 项目数 | 47 |
-| 来源条目 | 153（primary 144 / secondary 9） |
-| 去重后的 URL 数 | 143（另有 47 个 `official_url` 入口） |
-| 最近一次核实 | 2026-12-12 |
+| 项目数 | 48 |
+| 来源条目 | 157（primary 148 / secondary 9） |
+| 去重后的 URL 数 | 146（另有 48 个 `official_url` 入口） |
+| 最近一次核实 | 2026-12-15 |
 | 最早一次核实 | 2026-09-17 |
-| 距今最久的来源 | `global-iaeste`（2026-09-17，距最近一次核实 86 天） |
+| 距今最久的来源 | `global-iaeste`（2026-09-17，距最近一次核实 89 天） |
 
 每张表里的「分级」列由 `scripts/validate.py` 的 `classify_source()` 现算，不是人工标注 —— 规则见文末。
 
@@ -212,6 +212,7 @@
 | 4 | secondary | Aalto AScI International Summer Research Programme 2027 — 香港大学国际事务处官方新闻页 | The University of Hong Kong | <https://intlaffairs.hku.hk/news/aalto-university-science-institute-international-summer-research-programme-2027> | B · 项目本体组织 | 2026-12-07 | 2027 届：12 周（2027 年 6–8 月）；薪资 €2,000+/月（按学习年限）；申请期 2027-01-07 至 01-31；项目清单 2026 年 12 月中旬发布 |
 | 5 | primary | AScI International Summer Research Programme FAQ — Aalto 大学官网（页首 Updated 27.12.2025） | Aalto University | <https://www.aalto.fi/en/aalto-university-science-institute-asci/faq> | B · 项目本体组织 | 2026-12-07 | 直读核实（2026-12-07）：现行 FAQ 全文未载任何具体薪资数字；仅 Other 条目称入选者以全职研究人员（full-time researcher）身份领取常规薪资（regular salary），旅费奖金与薪资须抵达芬兰并办完手续后才支付。项目主页、How to Apply 页、2026 届岗位页同样未载薪资数字 |
 | 6 | primary | AScI International Summer Research Programme — Aalto 大学官网项目主页（2027 届页面） | Aalto University | <https://www.aalto.fi/en/aalto-science-institute-asci/aalto-science-institute-international-summer-research-programme> | B · 项目本体组织 | 2026-12-08 | 直读复核（2026-12-08）：项目主页已换为 2027 届页面（申请期 2027-01-07 至 01-31），信息栏载明「Salary: 2000+ EUR/month depending on # of years of study」——薪资数字现已见载于官网主页，附条件为按学习年限而定；本条薪资标注据此由「官网未载、二级来源待复核」更新为「官网已载（2027 届页面），附条件：月薪 2000+ 欧，视学习年限而定」 |
+| 7 | primary | AScI International Summer Research Programme — Aalto 大学官网项目主页 2027 专节（页脚 Updated: 14.12.2026） | Aalto University | <https://www.aalto.fi/en/aalto-science-institute-asci/aalto-science-institute-international-summer-research-programme> | B · 项目本体组织 | 2026-12-15 | 2027 届窗口一手确认（2026-12-15 直读）：项目主页「Updates for the 2027 programme」专节载明申请期 2027-01-07 至 01-31、截止 2027-01-31 23:59 (UTC+2)、项目清单已于 2026-12-14 发布；12 周（2027 年 6–8 月）、薪资 2000+ EUR/月（按学习年限）、旅费奖金 €400/€800——与多伦多大学/香港大学转述逐项一致，2027 窗口 date_confidence 据此由 inferred 升 confirmed |
 
 ### 芬兰求职/创业居留（Residence permit to look for work or to start a business）
 
@@ -451,6 +452,16 @@
 |---|---|---|---|---|---|---|---|
 | 1 | primary | Eligibility for S Pass（新加坡人力部官方页） | Ministry of Manpower, Singapore | <https://www.mom.gov.sg/passes-and-permits/s-pass/eligibility> | A · 政府/法律 | 2026-11-11 | 面向所有国籍原文：`The S Pass is for foreign employees across all nationalities or citizenships who: Have a job offer in Singapore.`；薪资门槛 `Criteria include earning a salary of at least $3,300, which is benchmarked against the top one-third of the local associate professionals and technicians (APT) salaries by age.`；页面标注最后更新 2026-08-31。 |
 | 2 | primary | Quota and levy for S Pass（配额与劳工税） | Ministry of Manpower, Singapore | <https://www.mom.gov.sg/passes-and-permits/s-pass/quota-and-levy> | A · 政府/法律 | 2026-11-11 | 配额机制原文：`You are limited by a quota and must pay the monthly foreign worker levy for each S Pass holder you employ.` 该页把配额比例与征费金额拆到下一层页面（Levy and quota requirements），本记录未抄具体比例，避免写死一个会变的数字。页面标注最后更新 2026-07-08。 |
+
+### 新加坡国际本科前研究奖
+
+`sg-sipga` · 官方入口 <https://www.a-star.edu.sg/sris/training-and-mentorship>
+
+| # | 类型 | 名称 | 机构 | URL | 分级 | 核实日期 | 覆盖内容 |
+|---|---|---|---|---|---|---|---|
+| 1 | primary | Training and mentorship — A*STAR Graduate Academy | Agency for Science, Technology and Research (A*STAR) | <https://www.a-star.edu.sg/sris/training-and-mentorship> | C · 高校官网 | 2026-12-14 | 本科项目下 International students: Singapore International Pre-Graduate Award (SIPGA)；研究生国际项目列 SINGA 与 ARAP。页面元数据 date_updated=2026-10-26。项目归属、本科层级称谓、现行页面未列申请窗口均据此页。 |
+| 2 | primary | Pathways to Impact — A*STAR Research | A*STAR Research | <https://research.a-star.edu.sg/articles/features/pathways-to-impact/> | C · 高校官网 | 2026-12-14 | A*STAR 官方研究刊物原文称 SIPGA provides unique research opportunities for international students at various levels, enabling them to collaborate with our world-class research institutes；页面元数据 datePublished=2024-12-30。 |
+| 3 | primary | A*STAR Graduate Academy — Singapore Government Directory | Government of Singapore | <https://www.sgdi.gov.sg/ministries/meti/statutory-boards/a-star/departments/air/departments/a-ga> | A · 政府/法律 | 2026-12-14 | 新加坡政府目录把 A*STAR Graduate Academy 列在 A*STAR 机构下，并设 Scholarships 分组；用于佐证 A*STAR / A*GA 为新加坡官方机构，支撑两条 A*STAR 官方来源的 primary 分级。 |
 
 ### 新加坡打工度假计划
 
