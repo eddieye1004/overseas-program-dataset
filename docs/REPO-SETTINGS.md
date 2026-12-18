@@ -27,7 +27,7 @@ Open dataset of working-holiday, internship & exchange programs for students - w
 ### 建议值 · 中文
 
 ```
-面向中国大陆护照的海外打工度假 / 实习 / 毕业后工签数据集：41 个项目、136 条官方来源，每条资格可追溯并标注核实日期，CI 校验来源等级。
+面向中国大陆护照的海外打工度假 / 实习 / 毕业后工签数据集：47 个项目、157 条官方来源，每条资格可追溯并标注核实日期，CI 校验来源等级。
 ```
 
 字符数 74（按 Unicode 码点算）。取舍：先给「面向谁」，再说「多少个项目、多少条来源」，
@@ -36,7 +36,7 @@ Open dataset of working-holiday, internship & exchange programs for students - w
 ### 建议值 · 英文
 
 ```
-Working-holiday, internship and post-study work programs for mainland Chinese passport holders: 41 programs, 136 cited official sources, each claim traceable and dated. Source tiers and links checked in CI.
+Working-holiday, internship and post-study work programs for mainland Chinese passport holders: 47 programs, 157 cited official sources, each claim traceable and dated. Source tiers and links checked in CI.
 ```
 
 字符数 206。英文版比中文长是正常的——英文单词信息密度低，硬压到同样的字符数会丢「29 / 117」
@@ -47,6 +47,8 @@ Working-holiday, internship and post-study work programs for mainland Chinese pa
 
 About 只有一个字段，不能同时放两版。**建议填英文版**：GitHub 的 topics 与搜索面向英文世界，
 而中文读者从 README 与站点拿到同样的信息。若目标读者以中文社区为主，改填中文版。
+
+> **2026-12-18 数字复核**（Copilot 试点保鲜单）：项目数按 `data/programs/*.json` 中 `program.active=true` 计 **47**（文件共 48 个，`sg-sipga` 为 active=false）；来源数按各条目 `sources` 合计 **157**（2026-12-12 生成口径 153 + SIPGA 补录 3 + Aalto 12-15 补挂 1）。本节建议值已按此更新；仓库 About 本身仍需有人按 §1 贴一次才生效。
 
 ---
 
